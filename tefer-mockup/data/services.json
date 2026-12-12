@@ -1,0 +1,7327 @@
+[
+  {
+    "id": "SVC-00001",
+    "name": {
+      "bs": "Muško šišanje",
+      "en": "Men’s haircut"
+    },
+    "categoryIds": [
+      "CAT-01"
+    ],
+    "subcategoryIds": [
+      "CAT-01-01"
+    ],
+    "attributeIds": [
+      "ATTR-001",
+      "ATTR-002",
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00002",
+    "name": {
+      "bs": "Šišanje mašinicom",
+      "en": "Clipper haircut"
+    },
+    "categoryIds": [
+      "CAT-01"
+    ],
+    "subcategoryIds": [
+      "CAT-01-01"
+    ],
+    "attributeIds": [
+      "ATTR-001",
+      "ATTR-002",
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00003",
+    "name": {
+      "bs": "Šišanje makazama",
+      "en": "Scissor haircut"
+    },
+    "categoryIds": [
+      "CAT-01"
+    ],
+    "subcategoryIds": [
+      "CAT-01-01"
+    ],
+    "attributeIds": [
+      "ATTR-001",
+      "ATTR-002",
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00004",
+    "name": {
+      "bs": "Fade šišanje",
+      "en": "Fade haircut"
+    },
+    "categoryIds": [
+      "CAT-01"
+    ],
+    "subcategoryIds": [
+      "CAT-01-01"
+    ],
+    "attributeIds": [
+      "ATTR-001",
+      "ATTR-002",
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00005",
+    "name": {
+      "bs": "Skin Fade šišanje",
+      "en": "Skin Fade haircut"
+    },
+    "categoryIds": [
+      "CAT-01"
+    ],
+    "subcategoryIds": [
+      "CAT-01-01"
+    ],
+    "attributeIds": [
+      "ATTR-001",
+      "ATTR-002",
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00006",
+    "name": {
+      "bs": "Taper Fade šišanje",
+      "en": "Taper Fade haircut"
+    },
+    "categoryIds": [
+      "CAT-01"
+    ],
+    "subcategoryIds": [
+      "CAT-01-01"
+    ],
+    "attributeIds": [
+      "ATTR-001",
+      "ATTR-002",
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00007",
+    "name": {
+      "bs": "Šišanje na nulu",
+      "en": "Shaved haircut"
+    },
+    "categoryIds": [
+      "CAT-01"
+    ],
+    "subcategoryIds": [
+      "CAT-01-01"
+    ],
+    "attributeIds": [
+      "ATTR-001",
+      "ATTR-002",
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00008",
+    "name": {
+      "bs": "Skraćivanje brade",
+      "en": "Beard trim"
+    },
+    "categoryIds": [
+      "CAT-01"
+    ],
+    "subcategoryIds": [
+      "CAT-01-02"
+    ],
+    "attributeIds": [
+      "ATTR-001",
+      "ATTR-002",
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00009",
+    "name": {
+      "bs": "Oblikovanje brade",
+      "en": "Beard shaping"
+    },
+    "categoryIds": [
+      "CAT-01"
+    ],
+    "subcategoryIds": [
+      "CAT-01-02"
+    ],
+    "attributeIds": [
+      "ATTR-001",
+      "ATTR-002",
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00010",
+    "name": {
+      "bs": "Brijanje britvom",
+      "en": "Straight-razor shave"
+    },
+    "categoryIds": [
+      "CAT-01"
+    ],
+    "subcategoryIds": [
+      "CAT-01-02"
+    ],
+    "attributeIds": [
+      "ATTR-001",
+      "ATTR-002",
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00011",
+    "name": {
+      "bs": "Brijanje toplim peškirom",
+      "en": "Hot-towel shave"
+    },
+    "categoryIds": [
+      "CAT-01"
+    ],
+    "subcategoryIds": [
+      "CAT-01-02"
+    ],
+    "attributeIds": [
+      "ATTR-001",
+      "ATTR-002",
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00012",
+    "name": {
+      "bs": "Šišanje i uređivanje brade",
+      "en": "Haircut and beard grooming"
+    },
+    "categoryIds": [
+      "CAT-01"
+    ],
+    "subcategoryIds": [
+      "CAT-01-03"
+    ],
+    "attributeIds": [
+      "ATTR-001",
+      "ATTR-002",
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00013",
+    "name": {
+      "bs": "Šišanje i pranje kose",
+      "en": "Haircut and hair wash"
+    },
+    "categoryIds": [
+      "CAT-01"
+    ],
+    "subcategoryIds": [
+      "CAT-01-03"
+    ],
+    "attributeIds": [
+      "ATTR-001",
+      "ATTR-002",
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00014",
+    "name": {
+      "bs": "Pranje kose",
+      "en": "Hair wash"
+    },
+    "categoryIds": [
+      "CAT-01"
+    ],
+    "subcategoryIds": [
+      "CAT-01-04"
+    ],
+    "attributeIds": [
+      "ATTR-001",
+      "ATTR-002",
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00015",
+    "name": {
+      "bs": "Stilizovanje kose",
+      "en": "Hair styling"
+    },
+    "categoryIds": [
+      "CAT-01"
+    ],
+    "subcategoryIds": [
+      "CAT-01-04"
+    ],
+    "attributeIds": [
+      "ATTR-001",
+      "ATTR-002",
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00016",
+    "name": {
+      "bs": "Farbanje muške kose",
+      "en": "Men’s hair colouring"
+    },
+    "categoryIds": [
+      "CAT-01"
+    ],
+    "subcategoryIds": [
+      "CAT-01-05"
+    ],
+    "attributeIds": [
+      "ATTR-001",
+      "ATTR-002",
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00017",
+    "name": {
+      "bs": "Farbanje brade",
+      "en": "Beard colouring"
+    },
+    "categoryIds": [
+      "CAT-01"
+    ],
+    "subcategoryIds": [
+      "CAT-01-05"
+    ],
+    "attributeIds": [
+      "ATTR-001",
+      "ATTR-002",
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00018",
+    "name": {
+      "bs": "Tretman vlasišta",
+      "en": "Scalp treatment"
+    },
+    "categoryIds": [
+      "CAT-01"
+    ],
+    "subcategoryIds": [
+      "CAT-01-06"
+    ],
+    "attributeIds": [
+      "ATTR-001",
+      "ATTR-002",
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00019",
+    "name": {
+      "bs": "Tretman njege kose",
+      "en": "Hair-care treatment"
+    },
+    "categoryIds": [
+      "CAT-01"
+    ],
+    "subcategoryIds": [
+      "CAT-01-06"
+    ],
+    "attributeIds": [
+      "ATTR-001",
+      "ATTR-002",
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00020",
+    "name": {
+      "bs": "Tretman njege brade",
+      "en": "Beard-care treatment"
+    },
+    "categoryIds": [
+      "CAT-01"
+    ],
+    "subcategoryIds": [
+      "CAT-01-06"
+    ],
+    "attributeIds": [
+      "ATTR-001",
+      "ATTR-002",
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00021",
+    "name": {
+      "bs": "Šišanje dječaka",
+      "en": "Boys’ haircut"
+    },
+    "categoryIds": [
+      "CAT-01"
+    ],
+    "subcategoryIds": [
+      "CAT-01-07"
+    ],
+    "attributeIds": [
+      "ATTR-001",
+      "ATTR-002",
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00022",
+    "name": {
+      "bs": "Iscrtavanje linija na kosi",
+      "en": "Hair-line design"
+    },
+    "categoryIds": [
+      "CAT-01"
+    ],
+    "subcategoryIds": [
+      "CAT-01-08"
+    ],
+    "attributeIds": [
+      "ATTR-001",
+      "ATTR-002",
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00023",
+    "name": {
+      "bs": "Žensko šišanje",
+      "en": "Women’s haircut"
+    },
+    "categoryIds": [
+      "CAT-02"
+    ],
+    "subcategoryIds": [
+      "CAT-02-01"
+    ],
+    "attributeIds": [
+      "ATTR-001",
+      "ATTR-002",
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00024",
+    "name": {
+      "bs": "Šišanje šiški",
+      "en": "Fringe trim"
+    },
+    "categoryIds": [
+      "CAT-02"
+    ],
+    "subcategoryIds": [
+      "CAT-02-01"
+    ],
+    "attributeIds": [
+      "ATTR-001",
+      "ATTR-002",
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00025",
+    "name": {
+      "bs": "Šišanje vrhova",
+      "en": "Hair-end trim"
+    },
+    "categoryIds": [
+      "CAT-02"
+    ],
+    "subcategoryIds": [
+      "CAT-02-01"
+    ],
+    "attributeIds": [
+      "ATTR-001",
+      "ATTR-002",
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00026",
+    "name": {
+      "bs": "Ravno feniranje",
+      "en": "Straight blow dry"
+    },
+    "categoryIds": [
+      "CAT-02"
+    ],
+    "subcategoryIds": [
+      "CAT-02-02"
+    ],
+    "attributeIds": [
+      "ATTR-001",
+      "ATTR-002",
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00027",
+    "name": {
+      "bs": "Feniranje na volumen",
+      "en": "Volume blow dry"
+    },
+    "categoryIds": [
+      "CAT-02"
+    ],
+    "subcategoryIds": [
+      "CAT-02-02"
+    ],
+    "attributeIds": [
+      "ATTR-001",
+      "ATTR-002",
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00028",
+    "name": {
+      "bs": "Feniranje na lokne",
+      "en": "Curly blow dry"
+    },
+    "categoryIds": [
+      "CAT-02"
+    ],
+    "subcategoryIds": [
+      "CAT-02-02"
+    ],
+    "attributeIds": [
+      "ATTR-001",
+      "ATTR-002",
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00029",
+    "name": {
+      "bs": "Farbanje kose",
+      "en": "Hair colouring"
+    },
+    "categoryIds": [
+      "CAT-02"
+    ],
+    "subcategoryIds": [
+      "CAT-02-03"
+    ],
+    "attributeIds": [
+      "ATTR-001",
+      "ATTR-002",
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00030",
+    "name": {
+      "bs": "Farbanje izrasta",
+      "en": "Root colouring"
+    },
+    "categoryIds": [
+      "CAT-02"
+    ],
+    "subcategoryIds": [
+      "CAT-02-03"
+    ],
+    "attributeIds": [
+      "ATTR-001",
+      "ATTR-002",
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00031",
+    "name": {
+      "bs": "Toniranje kose",
+      "en": "Toning hair"
+    },
+    "categoryIds": [
+      "CAT-02"
+    ],
+    "subcategoryIds": [
+      "CAT-02-03"
+    ],
+    "attributeIds": [
+      "ATTR-001",
+      "ATTR-002",
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00032",
+    "name": {
+      "bs": "Korekcija boje",
+      "en": "Correction colour"
+    },
+    "categoryIds": [
+      "CAT-02"
+    ],
+    "subcategoryIds": [
+      "CAT-02-03"
+    ],
+    "attributeIds": [
+      "ATTR-001",
+      "ATTR-002",
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00033",
+    "name": {
+      "bs": "Blajhanje kose",
+      "en": "Bleaching hair"
+    },
+    "categoryIds": [
+      "CAT-02"
+    ],
+    "subcategoryIds": [
+      "CAT-02-03"
+    ],
+    "attributeIds": [
+      "ATTR-001",
+      "ATTR-002",
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00034",
+    "name": {
+      "bs": "Klasični pramenovi",
+      "en": "Classic highlights"
+    },
+    "categoryIds": [
+      "CAT-02"
+    ],
+    "subcategoryIds": [
+      "CAT-02-04"
+    ],
+    "attributeIds": [
+      "ATTR-001",
+      "ATTR-002",
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00035",
+    "name": {
+      "bs": "Balayage",
+      "en": "Balayage"
+    },
+    "categoryIds": [
+      "CAT-02"
+    ],
+    "subcategoryIds": [
+      "CAT-02-04"
+    ],
+    "attributeIds": [
+      "ATTR-001",
+      "ATTR-002",
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00036",
+    "name": {
+      "bs": "Ombre",
+      "en": "Ombre"
+    },
+    "categoryIds": [
+      "CAT-02"
+    ],
+    "subcategoryIds": [
+      "CAT-02-04"
+    ],
+    "attributeIds": [
+      "ATTR-001",
+      "ATTR-002",
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00037",
+    "name": {
+      "bs": "Sombre",
+      "en": "Sombre"
+    },
+    "categoryIds": [
+      "CAT-02"
+    ],
+    "subcategoryIds": [
+      "CAT-02-04"
+    ],
+    "attributeIds": [
+      "ATTR-001",
+      "ATTR-002",
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00038",
+    "name": {
+      "bs": "Babylights",
+      "en": "Babylights"
+    },
+    "categoryIds": [
+      "CAT-02"
+    ],
+    "subcategoryIds": [
+      "CAT-02-04"
+    ],
+    "attributeIds": [
+      "ATTR-001",
+      "ATTR-002",
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00039",
+    "name": {
+      "bs": "AirTouch",
+      "en": "AirTouch"
+    },
+    "categoryIds": [
+      "CAT-02"
+    ],
+    "subcategoryIds": [
+      "CAT-02-04"
+    ],
+    "attributeIds": [
+      "ATTR-001",
+      "ATTR-002",
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00040",
+    "name": {
+      "bs": "Lowlights",
+      "en": "Lowlights"
+    },
+    "categoryIds": [
+      "CAT-02"
+    ],
+    "subcategoryIds": [
+      "CAT-02-04"
+    ],
+    "attributeIds": [
+      "ATTR-001",
+      "ATTR-002",
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00041",
+    "name": {
+      "bs": "Svečana frizura",
+      "en": "Occasion hairstyle"
+    },
+    "categoryIds": [
+      "CAT-02"
+    ],
+    "subcategoryIds": [
+      "CAT-02-05"
+    ],
+    "attributeIds": [
+      "ATTR-001",
+      "ATTR-002",
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00042",
+    "name": {
+      "bs": "Svadbena frizura",
+      "en": "Bridal hairstyle"
+    },
+    "categoryIds": [
+      "CAT-02"
+    ],
+    "subcategoryIds": [
+      "CAT-02-05"
+    ],
+    "attributeIds": [
+      "ATTR-001",
+      "ATTR-002",
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00043",
+    "name": {
+      "bs": "Probna svadbena frizura",
+      "en": "Bridal hair trial"
+    },
+    "categoryIds": [
+      "CAT-02"
+    ],
+    "subcategoryIds": [
+      "CAT-02-05"
+    ],
+    "attributeIds": [
+      "ATTR-001",
+      "ATTR-002",
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00044",
+    "name": {
+      "bs": "Punđa",
+      "en": "Bun"
+    },
+    "categoryIds": [
+      "CAT-02"
+    ],
+    "subcategoryIds": [
+      "CAT-02-05"
+    ],
+    "attributeIds": [
+      "ATTR-001",
+      "ATTR-002",
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00045",
+    "name": {
+      "bs": "Pletenice",
+      "en": "Braids"
+    },
+    "categoryIds": [
+      "CAT-02"
+    ],
+    "subcategoryIds": [
+      "CAT-02-05"
+    ],
+    "attributeIds": [
+      "ATTR-001",
+      "ATTR-002",
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00046",
+    "name": {
+      "bs": "Lokne",
+      "en": "Curls"
+    },
+    "categoryIds": [
+      "CAT-02"
+    ],
+    "subcategoryIds": [
+      "CAT-02-05"
+    ],
+    "attributeIds": [
+      "ATTR-001",
+      "ATTR-002",
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00047",
+    "name": {
+      "bs": "Talasi",
+      "en": "Waves"
+    },
+    "categoryIds": [
+      "CAT-02"
+    ],
+    "subcategoryIds": [
+      "CAT-02-05"
+    ],
+    "attributeIds": [
+      "ATTR-001",
+      "ATTR-002",
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00048",
+    "name": {
+      "bs": "Keratinski tretman",
+      "en": "Keratinski treatment"
+    },
+    "categoryIds": [
+      "CAT-02"
+    ],
+    "subcategoryIds": [
+      "CAT-02-06"
+    ],
+    "attributeIds": [
+      "ATTR-001",
+      "ATTR-002",
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00049",
+    "name": {
+      "bs": "Botoks za kosu",
+      "en": "Botoks for kosu"
+    },
+    "categoryIds": [
+      "CAT-02"
+    ],
+    "subcategoryIds": [
+      "CAT-02-06"
+    ],
+    "attributeIds": [
+      "ATTR-001",
+      "ATTR-002",
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00050",
+    "name": {
+      "bs": "Olaplex tretman",
+      "en": "Olaplex treatment"
+    },
+    "categoryIds": [
+      "CAT-02"
+    ],
+    "subcategoryIds": [
+      "CAT-02-06"
+    ],
+    "attributeIds": [
+      "ATTR-001",
+      "ATTR-002",
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00051",
+    "name": {
+      "bs": "Hidratacija kose",
+      "en": "Hydration hair"
+    },
+    "categoryIds": [
+      "CAT-02"
+    ],
+    "subcategoryIds": [
+      "CAT-02-06"
+    ],
+    "attributeIds": [
+      "ATTR-001",
+      "ATTR-002",
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00052",
+    "name": {
+      "bs": "Regeneracija kose",
+      "en": "Restoration hair"
+    },
+    "categoryIds": [
+      "CAT-02"
+    ],
+    "subcategoryIds": [
+      "CAT-02-06"
+    ],
+    "attributeIds": [
+      "ATTR-001",
+      "ATTR-002",
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00053",
+    "name": {
+      "bs": "Dubinska njega kose",
+      "en": "Deep care hair"
+    },
+    "categoryIds": [
+      "CAT-02"
+    ],
+    "subcategoryIds": [
+      "CAT-02-06"
+    ],
+    "attributeIds": [
+      "ATTR-001",
+      "ATTR-002",
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00054",
+    "name": {
+      "bs": "Ugradnja ekstenzija",
+      "en": "Appfacialtion extensions"
+    },
+    "categoryIds": [
+      "CAT-02"
+    ],
+    "subcategoryIds": [
+      "CAT-02-07"
+    ],
+    "attributeIds": [
+      "ATTR-001",
+      "ATTR-002",
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00055",
+    "name": {
+      "bs": "Korekcija ekstenzija",
+      "en": "Correction extensions"
+    },
+    "categoryIds": [
+      "CAT-02"
+    ],
+    "subcategoryIds": [
+      "CAT-02-07"
+    ],
+    "attributeIds": [
+      "ATTR-001",
+      "ATTR-002",
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00056",
+    "name": {
+      "bs": "Uklanjanje ekstenzija",
+      "en": "Removal extensions"
+    },
+    "categoryIds": [
+      "CAT-02"
+    ],
+    "subcategoryIds": [
+      "CAT-02-07"
+    ],
+    "attributeIds": [
+      "ATTR-001",
+      "ATTR-002",
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00057",
+    "name": {
+      "bs": "Minival",
+      "en": "Perm"
+    },
+    "categoryIds": [
+      "CAT-02"
+    ],
+    "subcategoryIds": [
+      "CAT-02-08"
+    ],
+    "attributeIds": [
+      "ATTR-001",
+      "ATTR-002",
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00058",
+    "name": {
+      "bs": "Trajno ravnanje kose",
+      "en": "Permanent straightening hair"
+    },
+    "categoryIds": [
+      "CAT-02"
+    ],
+    "subcategoryIds": [
+      "CAT-02-08"
+    ],
+    "attributeIds": [
+      "ATTR-001",
+      "ATTR-002",
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00059",
+    "name": {
+      "bs": "Šišanje djevojčica",
+      "en": "Girls’ haircut"
+    },
+    "categoryIds": [
+      "CAT-02"
+    ],
+    "subcategoryIds": [
+      "CAT-02-09"
+    ],
+    "attributeIds": [
+      "ATTR-001",
+      "ATTR-002",
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00060",
+    "name": {
+      "bs": "Dječija frizura",
+      "en": "Children’s hairstyle"
+    },
+    "categoryIds": [
+      "CAT-02"
+    ],
+    "subcategoryIds": [
+      "CAT-02-09"
+    ],
+    "attributeIds": [
+      "ATTR-001",
+      "ATTR-002",
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00061",
+    "name": {
+      "bs": "Frizerske konsultacije",
+      "en": "Hair consultation"
+    },
+    "categoryIds": [
+      "CAT-02"
+    ],
+    "subcategoryIds": [
+      "CAT-02-10"
+    ],
+    "attributeIds": [
+      "ATTR-001",
+      "ATTR-002",
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00062",
+    "name": {
+      "bs": "Klasični manikir",
+      "en": "Classic manicure"
+    },
+    "categoryIds": [
+      "CAT-03"
+    ],
+    "subcategoryIds": [
+      "CAT-03-01"
+    ],
+    "attributeIds": [
+      "ATTR-006",
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00063",
+    "name": {
+      "bs": "Ruski manikir",
+      "en": "Russian manikir"
+    },
+    "categoryIds": [
+      "CAT-03"
+    ],
+    "subcategoryIds": [
+      "CAT-03-01"
+    ],
+    "attributeIds": [
+      "ATTR-006",
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00064",
+    "name": {
+      "bs": "Kombinovani manikir",
+      "en": "Combined manikir"
+    },
+    "categoryIds": [
+      "CAT-03"
+    ],
+    "subcategoryIds": [
+      "CAT-03-01"
+    ],
+    "attributeIds": [
+      "ATTR-006",
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00065",
+    "name": {
+      "bs": "Spa manikir",
+      "en": "Spa manicure"
+    },
+    "categoryIds": [
+      "CAT-03"
+    ],
+    "subcategoryIds": [
+      "CAT-03-01"
+    ],
+    "attributeIds": [
+      "ATTR-006",
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00066",
+    "name": {
+      "bs": "Klasično lakiranje",
+      "en": "Classic polish appfacialtion"
+    },
+    "categoryIds": [
+      "CAT-03"
+    ],
+    "subcategoryIds": [
+      "CAT-03-02"
+    ],
+    "attributeIds": [
+      "ATTR-006",
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00067",
+    "name": {
+      "bs": "Trajni lak",
+      "en": "Long-lasting lak"
+    },
+    "categoryIds": [
+      "CAT-03"
+    ],
+    "subcategoryIds": [
+      "CAT-03-02"
+    ],
+    "attributeIds": [
+      "ATTR-006",
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00068",
+    "name": {
+      "bs": "French manikir",
+      "en": "French manicure"
+    },
+    "categoryIds": [
+      "CAT-03"
+    ],
+    "subcategoryIds": [
+      "CAT-03-02"
+    ],
+    "attributeIds": [
+      "ATTR-006",
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00069",
+    "name": {
+      "bs": "Baby Boomer manikir",
+      "en": "Baby boomer manicure"
+    },
+    "categoryIds": [
+      "CAT-03"
+    ],
+    "subcategoryIds": [
+      "CAT-03-02"
+    ],
+    "attributeIds": [
+      "ATTR-006",
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00070",
+    "name": {
+      "bs": "Gel nadogradnja",
+      "en": "Gel extensions"
+    },
+    "categoryIds": [
+      "CAT-03"
+    ],
+    "subcategoryIds": [
+      "CAT-03-03"
+    ],
+    "attributeIds": [
+      "ATTR-006",
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00071",
+    "name": {
+      "bs": "Akrilna nadogradnja",
+      "en": "Acrylic extensions"
+    },
+    "categoryIds": [
+      "CAT-03"
+    ],
+    "subcategoryIds": [
+      "CAT-03-03"
+    ],
+    "attributeIds": [
+      "ATTR-006",
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00072",
+    "name": {
+      "bs": "Polygel nadogradnja",
+      "en": "Polygel extensions"
+    },
+    "categoryIds": [
+      "CAT-03"
+    ],
+    "subcategoryIds": [
+      "CAT-03-03"
+    ],
+    "attributeIds": [
+      "ATTR-006",
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00073",
+    "name": {
+      "bs": "Korekcija gel noktiju",
+      "en": "Correction gel nails"
+    },
+    "categoryIds": [
+      "CAT-03"
+    ],
+    "subcategoryIds": [
+      "CAT-03-04"
+    ],
+    "attributeIds": [
+      "ATTR-006",
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00074",
+    "name": {
+      "bs": "Korekcija akrilnih noktiju",
+      "en": "Correction acrylic nails"
+    },
+    "categoryIds": [
+      "CAT-03"
+    ],
+    "subcategoryIds": [
+      "CAT-03-04"
+    ],
+    "attributeIds": [
+      "ATTR-006",
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00075",
+    "name": {
+      "bs": "Korekcija polygel noktiju",
+      "en": "Correction polygel nails"
+    },
+    "categoryIds": [
+      "CAT-03"
+    ],
+    "subcategoryIds": [
+      "CAT-03-04"
+    ],
+    "attributeIds": [
+      "ATTR-006",
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00076",
+    "name": {
+      "bs": "Popravka nokta",
+      "en": "Repair nail"
+    },
+    "categoryIds": [
+      "CAT-03"
+    ],
+    "subcategoryIds": [
+      "CAT-03-04"
+    ],
+    "attributeIds": [
+      "ATTR-006",
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00077",
+    "name": {
+      "bs": "Ukrašavanje noktiju",
+      "en": "Decoration nails"
+    },
+    "categoryIds": [
+      "CAT-03"
+    ],
+    "subcategoryIds": [
+      "CAT-03-05"
+    ],
+    "attributeIds": [
+      "ATTR-006",
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00078",
+    "name": {
+      "bs": "Ručno crtanje na noktima",
+      "en": "Hand painting on nails"
+    },
+    "categoryIds": [
+      "CAT-03"
+    ],
+    "subcategoryIds": [
+      "CAT-03-05"
+    ],
+    "attributeIds": [
+      "ATTR-006",
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00079",
+    "name": {
+      "bs": "3D Nail Art",
+      "en": "3D Nail Art"
+    },
+    "categoryIds": [
+      "CAT-03"
+    ],
+    "subcategoryIds": [
+      "CAT-03-05"
+    ],
+    "attributeIds": [
+      "ATTR-006",
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00080",
+    "name": {
+      "bs": "Uklanjanje trajnog laka",
+      "en": "Removal long-lasting polish"
+    },
+    "categoryIds": [
+      "CAT-03"
+    ],
+    "subcategoryIds": [
+      "CAT-03-06"
+    ],
+    "attributeIds": [
+      "ATTR-006",
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00081",
+    "name": {
+      "bs": "Uklanjanje gela",
+      "en": "Removal gel"
+    },
+    "categoryIds": [
+      "CAT-03"
+    ],
+    "subcategoryIds": [
+      "CAT-03-06"
+    ],
+    "attributeIds": [
+      "ATTR-006",
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00082",
+    "name": {
+      "bs": "Uklanjanje akrila",
+      "en": "Removal acrylic"
+    },
+    "categoryIds": [
+      "CAT-03"
+    ],
+    "subcategoryIds": [
+      "CAT-03-06"
+    ],
+    "attributeIds": [
+      "ATTR-006",
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00083",
+    "name": {
+      "bs": "Uklanjanje polygela",
+      "en": "Removal polygel"
+    },
+    "categoryIds": [
+      "CAT-03"
+    ],
+    "subcategoryIds": [
+      "CAT-03-06"
+    ],
+    "attributeIds": [
+      "ATTR-006",
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00084",
+    "name": {
+      "bs": "Klasični pedikir",
+      "en": "Classic pedikir"
+    },
+    "categoryIds": [
+      "CAT-03"
+    ],
+    "subcategoryIds": [
+      "CAT-03-07"
+    ],
+    "attributeIds": [
+      "ATTR-006",
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00085",
+    "name": {
+      "bs": "Estetski pedikir",
+      "en": "Aesthetic pedikir"
+    },
+    "categoryIds": [
+      "CAT-03"
+    ],
+    "subcategoryIds": [
+      "CAT-03-07"
+    ],
+    "attributeIds": [
+      "ATTR-006",
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00086",
+    "name": {
+      "bs": "Medicinski pedikir",
+      "en": "Medical pedikir"
+    },
+    "categoryIds": [
+      "CAT-03"
+    ],
+    "subcategoryIds": [
+      "CAT-03-07"
+    ],
+    "attributeIds": [
+      "ATTR-006",
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00087",
+    "name": {
+      "bs": "Spa pedikir",
+      "en": "Spa pedicure"
+    },
+    "categoryIds": [
+      "CAT-03"
+    ],
+    "subcategoryIds": [
+      "CAT-03-07"
+    ],
+    "attributeIds": [
+      "ATTR-006",
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00088",
+    "name": {
+      "bs": "Uklanjanje zadebljale kože",
+      "en": "Removal callus"
+    },
+    "categoryIds": [
+      "CAT-03"
+    ],
+    "subcategoryIds": [
+      "CAT-03-08"
+    ],
+    "attributeIds": [
+      "ATTR-006",
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00089",
+    "name": {
+      "bs": "Njega peta",
+      "en": "Care heels"
+    },
+    "categoryIds": [
+      "CAT-03"
+    ],
+    "subcategoryIds": [
+      "CAT-03-08"
+    ],
+    "attributeIds": [
+      "ATTR-006",
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00090",
+    "name": {
+      "bs": "Piling stopala",
+      "en": "Exfoliation feet"
+    },
+    "categoryIds": [
+      "CAT-03"
+    ],
+    "subcategoryIds": [
+      "CAT-03-08"
+    ],
+    "attributeIds": [
+      "ATTR-006",
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00091",
+    "name": {
+      "bs": "Klasično lakiranje noktiju na nogama",
+      "en": "Classic polish appfacialtion nails on feet"
+    },
+    "categoryIds": [
+      "CAT-03"
+    ],
+    "subcategoryIds": [
+      "CAT-03-09"
+    ],
+    "attributeIds": [
+      "ATTR-006",
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00092",
+    "name": {
+      "bs": "Trajni lak na nogama",
+      "en": "Long-lasting lak on feet"
+    },
+    "categoryIds": [
+      "CAT-03"
+    ],
+    "subcategoryIds": [
+      "CAT-03-09"
+    ],
+    "attributeIds": [
+      "ATTR-006",
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00093",
+    "name": {
+      "bs": "French pedikir",
+      "en": "French pedicure"
+    },
+    "categoryIds": [
+      "CAT-03"
+    ],
+    "subcategoryIds": [
+      "CAT-03-09"
+    ],
+    "attributeIds": [
+      "ATTR-006",
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00094",
+    "name": {
+      "bs": "Parafinski tretman ruku",
+      "en": "Paraffin treatment hands"
+    },
+    "categoryIds": [
+      "CAT-03"
+    ],
+    "subcategoryIds": [
+      "CAT-03-10"
+    ],
+    "attributeIds": [
+      "ATTR-006",
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00095",
+    "name": {
+      "bs": "Piling ruku",
+      "en": "Exfoliation hands"
+    },
+    "categoryIds": [
+      "CAT-03"
+    ],
+    "subcategoryIds": [
+      "CAT-03-10"
+    ],
+    "attributeIds": [
+      "ATTR-006",
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00096",
+    "name": {
+      "bs": "Relaksacijska masaža",
+      "en": "Relaxation massage"
+    },
+    "categoryIds": [
+      "CAT-04"
+    ],
+    "subcategoryIds": [
+      "CAT-04-01"
+    ],
+    "attributeIds": [
+      "ATTR-003",
+      "ATTR-005",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00097",
+    "name": {
+      "bs": "Antistres masaža",
+      "en": "Anti-stress massage"
+    },
+    "categoryIds": [
+      "CAT-04"
+    ],
+    "subcategoryIds": [
+      "CAT-04-01"
+    ],
+    "attributeIds": [
+      "ATTR-003",
+      "ATTR-005",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00098",
+    "name": {
+      "bs": "Sportska masaža",
+      "en": "Sports massage"
+    },
+    "categoryIds": [
+      "CAT-04"
+    ],
+    "subcategoryIds": [
+      "CAT-04-02"
+    ],
+    "attributeIds": [
+      "ATTR-003",
+      "ATTR-005",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00099",
+    "name": {
+      "bs": "Terapeutska masaža",
+      "en": "Therapeutic massage"
+    },
+    "categoryIds": [
+      "CAT-04"
+    ],
+    "subcategoryIds": [
+      "CAT-04-03"
+    ],
+    "attributeIds": [
+      "ATTR-003",
+      "ATTR-005",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00100",
+    "name": {
+      "bs": "Dubinska masaža",
+      "en": "Deep-tissue massage"
+    },
+    "categoryIds": [
+      "CAT-04"
+    ],
+    "subcategoryIds": [
+      "CAT-04-03"
+    ],
+    "attributeIds": [
+      "ATTR-003",
+      "ATTR-005",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00101",
+    "name": {
+      "bs": "Trigger Point masaža",
+      "en": "Trigger Point massage"
+    },
+    "categoryIds": [
+      "CAT-04"
+    ],
+    "subcategoryIds": [
+      "CAT-04-03"
+    ],
+    "attributeIds": [
+      "ATTR-003",
+      "ATTR-005",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00102",
+    "name": {
+      "bs": "Miofascijalna masaža",
+      "en": "Myofascial massage"
+    },
+    "categoryIds": [
+      "CAT-04"
+    ],
+    "subcategoryIds": [
+      "CAT-04-03"
+    ],
+    "attributeIds": [
+      "ATTR-003",
+      "ATTR-005",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00103",
+    "name": {
+      "bs": "Masaža leđa",
+      "en": "Massage back"
+    },
+    "categoryIds": [
+      "CAT-04"
+    ],
+    "subcategoryIds": [
+      "CAT-04-04"
+    ],
+    "attributeIds": [
+      "ATTR-003",
+      "ATTR-005",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00104",
+    "name": {
+      "bs": "Masaža vrata",
+      "en": "Massage neck"
+    },
+    "categoryIds": [
+      "CAT-04"
+    ],
+    "subcategoryIds": [
+      "CAT-04-04"
+    ],
+    "attributeIds": [
+      "ATTR-003",
+      "ATTR-005",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00105",
+    "name": {
+      "bs": "Masaža ramena",
+      "en": "Massage shoulders"
+    },
+    "categoryIds": [
+      "CAT-04"
+    ],
+    "subcategoryIds": [
+      "CAT-04-04"
+    ],
+    "attributeIds": [
+      "ATTR-003",
+      "ATTR-005",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00106",
+    "name": {
+      "bs": "Masaža nogu",
+      "en": "Massage legs"
+    },
+    "categoryIds": [
+      "CAT-04"
+    ],
+    "subcategoryIds": [
+      "CAT-04-04"
+    ],
+    "attributeIds": [
+      "ATTR-003",
+      "ATTR-005",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00107",
+    "name": {
+      "bs": "Masaža stopala",
+      "en": "Massage feet"
+    },
+    "categoryIds": [
+      "CAT-04"
+    ],
+    "subcategoryIds": [
+      "CAT-04-04"
+    ],
+    "attributeIds": [
+      "ATTR-003",
+      "ATTR-005",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00108",
+    "name": {
+      "bs": "Masaža glave",
+      "en": "Massage head"
+    },
+    "categoryIds": [
+      "CAT-04"
+    ],
+    "subcategoryIds": [
+      "CAT-04-04"
+    ],
+    "attributeIds": [
+      "ATTR-003",
+      "ATTR-005",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00109",
+    "name": {
+      "bs": "Masaža ruku",
+      "en": "Massage hands"
+    },
+    "categoryIds": [
+      "CAT-04"
+    ],
+    "subcategoryIds": [
+      "CAT-04-04"
+    ],
+    "attributeIds": [
+      "ATTR-003",
+      "ATTR-005",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00110",
+    "name": {
+      "bs": "Tajlandska masaža",
+      "en": "Thai massage"
+    },
+    "categoryIds": [
+      "CAT-04"
+    ],
+    "subcategoryIds": [
+      "CAT-04-05"
+    ],
+    "attributeIds": [
+      "ATTR-003",
+      "ATTR-005",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00111",
+    "name": {
+      "bs": "Švedska masaža",
+      "en": "Swedish massage"
+    },
+    "categoryIds": [
+      "CAT-04"
+    ],
+    "subcategoryIds": [
+      "CAT-04-05"
+    ],
+    "attributeIds": [
+      "ATTR-003",
+      "ATTR-005",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00112",
+    "name": {
+      "bs": "Balinežanska masaža",
+      "en": "Balinese massage"
+    },
+    "categoryIds": [
+      "CAT-04"
+    ],
+    "subcategoryIds": [
+      "CAT-04-05"
+    ],
+    "attributeIds": [
+      "ATTR-003",
+      "ATTR-005",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00113",
+    "name": {
+      "bs": "Shiatsu",
+      "en": "Shiatsu"
+    },
+    "categoryIds": [
+      "CAT-04"
+    ],
+    "subcategoryIds": [
+      "CAT-04-05"
+    ],
+    "attributeIds": [
+      "ATTR-003",
+      "ATTR-005",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00114",
+    "name": {
+      "bs": "Lomi Lomi",
+      "en": "Lomi Lomi"
+    },
+    "categoryIds": [
+      "CAT-04"
+    ],
+    "subcategoryIds": [
+      "CAT-04-05"
+    ],
+    "attributeIds": [
+      "ATTR-003",
+      "ATTR-005",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00115",
+    "name": {
+      "bs": "Masaža toplim kamenjem",
+      "en": "Massage hot stone"
+    },
+    "categoryIds": [
+      "CAT-04"
+    ],
+    "subcategoryIds": [
+      "CAT-04-06"
+    ],
+    "attributeIds": [
+      "ATTR-003",
+      "ATTR-005",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00116",
+    "name": {
+      "bs": "Aromaterapijska masaža",
+      "en": "Aromatherapy massage"
+    },
+    "categoryIds": [
+      "CAT-04"
+    ],
+    "subcategoryIds": [
+      "CAT-04-06"
+    ],
+    "attributeIds": [
+      "ATTR-003",
+      "ATTR-005",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00117",
+    "name": {
+      "bs": "Masaža svijećama",
+      "en": "Massage candle"
+    },
+    "categoryIds": [
+      "CAT-04"
+    ],
+    "subcategoryIds": [
+      "CAT-04-06"
+    ],
+    "attributeIds": [
+      "ATTR-003",
+      "ATTR-005",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00118",
+    "name": {
+      "bs": "Masaža toplim uljem",
+      "en": "Massage hot oil"
+    },
+    "categoryIds": [
+      "CAT-04"
+    ],
+    "subcategoryIds": [
+      "CAT-04-06"
+    ],
+    "attributeIds": [
+      "ATTR-003",
+      "ATTR-005",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00119",
+    "name": {
+      "bs": "Manualna limfna drenaža",
+      "en": "Manual lymphatic drainage"
+    },
+    "categoryIds": [
+      "CAT-04"
+    ],
+    "subcategoryIds": [
+      "CAT-04-07"
+    ],
+    "attributeIds": [
+      "ATTR-003",
+      "ATTR-005",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00120",
+    "name": {
+      "bs": "Ručna anticelulitna masaža",
+      "en": "Manual anti-cellulite massage"
+    },
+    "categoryIds": [
+      "CAT-04"
+    ],
+    "subcategoryIds": [
+      "CAT-04-08"
+    ],
+    "attributeIds": [
+      "ATTR-003",
+      "ATTR-005",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00121",
+    "name": {
+      "bs": "Maderoterapija",
+      "en": "Wood therapy"
+    },
+    "categoryIds": [
+      "CAT-04"
+    ],
+    "subcategoryIds": [
+      "CAT-04-08"
+    ],
+    "attributeIds": [
+      "ATTR-003",
+      "ATTR-005",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00122",
+    "name": {
+      "bs": "Masaža za trudnice",
+      "en": "Massage prenatal"
+    },
+    "categoryIds": [
+      "CAT-04"
+    ],
+    "subcategoryIds": [
+      "CAT-04-09"
+    ],
+    "attributeIds": [
+      "ATTR-003",
+      "ATTR-005",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00123",
+    "name": {
+      "bs": "Masaža za parove",
+      "en": "Massage couples"
+    },
+    "categoryIds": [
+      "CAT-04"
+    ],
+    "subcategoryIds": [
+      "CAT-04-09"
+    ],
+    "attributeIds": [
+      "ATTR-003",
+      "ATTR-005",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00124",
+    "name": {
+      "bs": "Refleksologija",
+      "en": "Reflexology"
+    },
+    "categoryIds": [
+      "CAT-04"
+    ],
+    "subcategoryIds": [
+      "CAT-04-09"
+    ],
+    "attributeIds": [
+      "ATTR-003",
+      "ATTR-005",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00125",
+    "name": {
+      "bs": "Masaža lica",
+      "en": "Massage facial"
+    },
+    "categoryIds": [
+      "CAT-04"
+    ],
+    "subcategoryIds": [
+      "CAT-04-09"
+    ],
+    "attributeIds": [
+      "ATTR-003",
+      "ATTR-005",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00126",
+    "name": {
+      "bs": "Oblikovanje obrva pincetom",
+      "en": "Oblikovanje brows tweezers"
+    },
+    "categoryIds": [
+      "CAT-05"
+    ],
+    "subcategoryIds": [
+      "CAT-05-01"
+    ],
+    "attributeIds": [
+      "ATTR-007",
+      "ATTR-008",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00127",
+    "name": {
+      "bs": "Oblikovanje obrva koncem",
+      "en": "Oblikovanje brows threading"
+    },
+    "categoryIds": [
+      "CAT-05"
+    ],
+    "subcategoryIds": [
+      "CAT-05-01"
+    ],
+    "attributeIds": [
+      "ATTR-007",
+      "ATTR-008",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00128",
+    "name": {
+      "bs": "Oblikovanje obrva voskom",
+      "en": "Oblikovanje brows wax"
+    },
+    "categoryIds": [
+      "CAT-05"
+    ],
+    "subcategoryIds": [
+      "CAT-05-01"
+    ],
+    "attributeIds": [
+      "ATTR-007",
+      "ATTR-008",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00129",
+    "name": {
+      "bs": "Farbanje obrva",
+      "en": "Brow tint"
+    },
+    "categoryIds": [
+      "CAT-05"
+    ],
+    "subcategoryIds": [
+      "CAT-05-02"
+    ],
+    "attributeIds": [
+      "ATTR-007",
+      "ATTR-008",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00130",
+    "name": {
+      "bs": "Henna Brows",
+      "en": "Henna Brows"
+    },
+    "categoryIds": [
+      "CAT-05"
+    ],
+    "subcategoryIds": [
+      "CAT-05-02"
+    ],
+    "attributeIds": [
+      "ATTR-007",
+      "ATTR-008",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00131",
+    "name": {
+      "bs": "Hibridno farbanje obrva",
+      "en": "Hybrid colouring brows"
+    },
+    "categoryIds": [
+      "CAT-05"
+    ],
+    "subcategoryIds": [
+      "CAT-05-02"
+    ],
+    "attributeIds": [
+      "ATTR-007",
+      "ATTR-008",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00132",
+    "name": {
+      "bs": "Laminacija obrva",
+      "en": "Laminacija brows"
+    },
+    "categoryIds": [
+      "CAT-05"
+    ],
+    "subcategoryIds": [
+      "CAT-05-03"
+    ],
+    "attributeIds": [
+      "ATTR-007",
+      "ATTR-008",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00133",
+    "name": {
+      "bs": "Microblading",
+      "en": "Microblading"
+    },
+    "categoryIds": [
+      "CAT-05"
+    ],
+    "subcategoryIds": [
+      "CAT-05-04"
+    ],
+    "attributeIds": [
+      "ATTR-007",
+      "ATTR-008",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00134",
+    "name": {
+      "bs": "Puder obrve",
+      "en": "Puder brows"
+    },
+    "categoryIds": [
+      "CAT-05"
+    ],
+    "subcategoryIds": [
+      "CAT-05-04"
+    ],
+    "attributeIds": [
+      "ATTR-007",
+      "ATTR-008",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00135",
+    "name": {
+      "bs": "Ombre Brows",
+      "en": "Ombre Brows"
+    },
+    "categoryIds": [
+      "CAT-05"
+    ],
+    "subcategoryIds": [
+      "CAT-05-04"
+    ],
+    "attributeIds": [
+      "ATTR-007",
+      "ATTR-008",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00136",
+    "name": {
+      "bs": "Kombinovane obrve",
+      "en": "Kombinovane brows"
+    },
+    "categoryIds": [
+      "CAT-05"
+    ],
+    "subcategoryIds": [
+      "CAT-05-04"
+    ],
+    "attributeIds": [
+      "ATTR-007",
+      "ATTR-008",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00137",
+    "name": {
+      "bs": "Korekcija trajne šminke obrva",
+      "en": "Permanent brow makeup correction"
+    },
+    "categoryIds": [
+      "CAT-05"
+    ],
+    "subcategoryIds": [
+      "CAT-05-05"
+    ],
+    "attributeIds": [
+      "ATTR-007",
+      "ATTR-008",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00138",
+    "name": {
+      "bs": "Osvježavanje pigmenta obrva",
+      "en": "Refresh pigment brows"
+    },
+    "categoryIds": [
+      "CAT-05"
+    ],
+    "subcategoryIds": [
+      "CAT-05-05"
+    ],
+    "attributeIds": [
+      "ATTR-007",
+      "ATTR-008",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00139",
+    "name": {
+      "bs": "Klasična nadogradnja 1:1",
+      "en": "Classic extensions 1:1"
+    },
+    "categoryIds": [
+      "CAT-05"
+    ],
+    "subcategoryIds": [
+      "CAT-05-06"
+    ],
+    "attributeIds": [
+      "ATTR-007",
+      "ATTR-008",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00140",
+    "name": {
+      "bs": "2D nadogradnja",
+      "en": "2D extensions"
+    },
+    "categoryIds": [
+      "CAT-05"
+    ],
+    "subcategoryIds": [
+      "CAT-05-06"
+    ],
+    "attributeIds": [
+      "ATTR-007",
+      "ATTR-008",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00141",
+    "name": {
+      "bs": "3D nadogradnja",
+      "en": "3D extensions"
+    },
+    "categoryIds": [
+      "CAT-05"
+    ],
+    "subcategoryIds": [
+      "CAT-05-06"
+    ],
+    "attributeIds": [
+      "ATTR-007",
+      "ATTR-008",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00142",
+    "name": {
+      "bs": "4D nadogradnja",
+      "en": "4D extensions"
+    },
+    "categoryIds": [
+      "CAT-05"
+    ],
+    "subcategoryIds": [
+      "CAT-05-06"
+    ],
+    "attributeIds": [
+      "ATTR-007",
+      "ATTR-008",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00143",
+    "name": {
+      "bs": "Russian Volume",
+      "en": "Russian Volume"
+    },
+    "categoryIds": [
+      "CAT-05"
+    ],
+    "subcategoryIds": [
+      "CAT-05-06"
+    ],
+    "attributeIds": [
+      "ATTR-007",
+      "ATTR-008",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00144",
+    "name": {
+      "bs": "Mega Volume",
+      "en": "Mega Volume"
+    },
+    "categoryIds": [
+      "CAT-05"
+    ],
+    "subcategoryIds": [
+      "CAT-05-06"
+    ],
+    "attributeIds": [
+      "ATTR-007",
+      "ATTR-008",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00145",
+    "name": {
+      "bs": "Hybrid",
+      "en": "Hybrid"
+    },
+    "categoryIds": [
+      "CAT-05"
+    ],
+    "subcategoryIds": [
+      "CAT-05-06"
+    ],
+    "attributeIds": [
+      "ATTR-007",
+      "ATTR-008",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00146",
+    "name": {
+      "bs": "Wet Look",
+      "en": "Wet Look"
+    },
+    "categoryIds": [
+      "CAT-05"
+    ],
+    "subcategoryIds": [
+      "CAT-05-06"
+    ],
+    "attributeIds": [
+      "ATTR-007",
+      "ATTR-008",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00147",
+    "name": {
+      "bs": "Korekcija ekstenzija trepavica",
+      "en": "Correction extensions lashes"
+    },
+    "categoryIds": [
+      "CAT-05"
+    ],
+    "subcategoryIds": [
+      "CAT-05-07"
+    ],
+    "attributeIds": [
+      "ATTR-007",
+      "ATTR-008",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00148",
+    "name": {
+      "bs": "Lash Lift",
+      "en": "Lash Lift"
+    },
+    "categoryIds": [
+      "CAT-05"
+    ],
+    "subcategoryIds": [
+      "CAT-05-08"
+    ],
+    "attributeIds": [
+      "ATTR-007",
+      "ATTR-008",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00149",
+    "name": {
+      "bs": "Farbanje trepavica",
+      "en": "Lash tint"
+    },
+    "categoryIds": [
+      "CAT-05"
+    ],
+    "subcategoryIds": [
+      "CAT-05-08"
+    ],
+    "attributeIds": [
+      "ATTR-007",
+      "ATTR-008",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00150",
+    "name": {
+      "bs": "Lash Botox",
+      "en": "Lash Botox"
+    },
+    "categoryIds": [
+      "CAT-05"
+    ],
+    "subcategoryIds": [
+      "CAT-05-08"
+    ],
+    "attributeIds": [
+      "ATTR-007",
+      "ATTR-008",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00151",
+    "name": {
+      "bs": "Uklanjanje ekstenzija trepavica",
+      "en": "Removal extensions lashes"
+    },
+    "categoryIds": [
+      "CAT-05"
+    ],
+    "subcategoryIds": [
+      "CAT-05-09"
+    ],
+    "attributeIds": [
+      "ATTR-007",
+      "ATTR-008",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00152",
+    "name": {
+      "bs": "Klasično čišćenje lica",
+      "en": "Classic cleaning facial"
+    },
+    "categoryIds": [
+      "CAT-06"
+    ],
+    "subcategoryIds": [
+      "CAT-06-01"
+    ],
+    "attributeIds": [
+      "ATTR-005",
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00153",
+    "name": {
+      "bs": "Dubinsko čišćenje lica",
+      "en": "Deep cleaning facial"
+    },
+    "categoryIds": [
+      "CAT-06"
+    ],
+    "subcategoryIds": [
+      "CAT-06-01"
+    ],
+    "attributeIds": [
+      "ATTR-005",
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00154",
+    "name": {
+      "bs": "Ultrazvučno čišćenje lica",
+      "en": "Ultrasonic facial cleansing"
+    },
+    "categoryIds": [
+      "CAT-06"
+    ],
+    "subcategoryIds": [
+      "CAT-06-01"
+    ],
+    "attributeIds": [
+      "ATTR-005",
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00155",
+    "name": {
+      "bs": "Hidratantni tretman lica",
+      "en": "Hydrating facial"
+    },
+    "categoryIds": [
+      "CAT-06"
+    ],
+    "subcategoryIds": [
+      "CAT-06-02"
+    ],
+    "attributeIds": [
+      "ATTR-005",
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00156",
+    "name": {
+      "bs": "Hranjivi tretman lica",
+      "en": "Nourishing treatment facial"
+    },
+    "categoryIds": [
+      "CAT-06"
+    ],
+    "subcategoryIds": [
+      "CAT-06-02"
+    ],
+    "attributeIds": [
+      "ATTR-005",
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00157",
+    "name": {
+      "bs": "HydraFacial",
+      "en": "HydraFacial"
+    },
+    "categoryIds": [
+      "CAT-06"
+    ],
+    "subcategoryIds": [
+      "CAT-06-02"
+    ],
+    "attributeIds": [
+      "ATTR-005",
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00158",
+    "name": {
+      "bs": "Anti-age tretman lica",
+      "en": "Anti-age treatment facial"
+    },
+    "categoryIds": [
+      "CAT-06"
+    ],
+    "subcategoryIds": [
+      "CAT-06-03"
+    ],
+    "attributeIds": [
+      "ATTR-005",
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00159",
+    "name": {
+      "bs": "Lifting lica",
+      "en": "Lifting facial"
+    },
+    "categoryIds": [
+      "CAT-06"
+    ],
+    "subcategoryIds": [
+      "CAT-06-03"
+    ],
+    "attributeIds": [
+      "ATTR-005",
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00160",
+    "name": {
+      "bs": "Kolagenski tretman",
+      "en": "Collagen treatment"
+    },
+    "categoryIds": [
+      "CAT-06"
+    ],
+    "subcategoryIds": [
+      "CAT-06-03"
+    ],
+    "attributeIds": [
+      "ATTR-005",
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00161",
+    "name": {
+      "bs": "Tretman akni",
+      "en": "Treatment acne"
+    },
+    "categoryIds": [
+      "CAT-06"
+    ],
+    "subcategoryIds": [
+      "CAT-06-04"
+    ],
+    "attributeIds": [
+      "ATTR-005",
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00162",
+    "name": {
+      "bs": "Tretman masne kože",
+      "en": "Treatment oily skin"
+    },
+    "categoryIds": [
+      "CAT-06"
+    ],
+    "subcategoryIds": [
+      "CAT-06-04"
+    ],
+    "attributeIds": [
+      "ATTR-005",
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00163",
+    "name": {
+      "bs": "Tretman proširenih pora",
+      "en": "Treatment enlarged pores"
+    },
+    "categoryIds": [
+      "CAT-06"
+    ],
+    "subcategoryIds": [
+      "CAT-06-04"
+    ],
+    "attributeIds": [
+      "ATTR-005",
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00164",
+    "name": {
+      "bs": "Tretman mitesera",
+      "en": "Treatment blackheads"
+    },
+    "categoryIds": [
+      "CAT-06"
+    ],
+    "subcategoryIds": [
+      "CAT-06-04"
+    ],
+    "attributeIds": [
+      "ATTR-005",
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00165",
+    "name": {
+      "bs": "Mehanički piling",
+      "en": "Mechanical exfoliation"
+    },
+    "categoryIds": [
+      "CAT-06"
+    ],
+    "subcategoryIds": [
+      "CAT-06-05"
+    ],
+    "attributeIds": [
+      "ATTR-005",
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00166",
+    "name": {
+      "bs": "Enzimski piling",
+      "en": "Enzyme exfoliation"
+    },
+    "categoryIds": [
+      "CAT-06"
+    ],
+    "subcategoryIds": [
+      "CAT-06-05"
+    ],
+    "attributeIds": [
+      "ATTR-005",
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00167",
+    "name": {
+      "bs": "Hemijski piling",
+      "en": "Chemical exfoliation"
+    },
+    "categoryIds": [
+      "CAT-06"
+    ],
+    "subcategoryIds": [
+      "CAT-06-05"
+    ],
+    "attributeIds": [
+      "ATTR-005",
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00168",
+    "name": {
+      "bs": "Mikrodermoabrazija",
+      "en": "Microdermabrasion"
+    },
+    "categoryIds": [
+      "CAT-06"
+    ],
+    "subcategoryIds": [
+      "CAT-06-06"
+    ],
+    "attributeIds": [
+      "ATTR-005",
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00169",
+    "name": {
+      "bs": "Microneedling",
+      "en": "Microneedling"
+    },
+    "categoryIds": [
+      "CAT-06"
+    ],
+    "subcategoryIds": [
+      "CAT-06-06"
+    ],
+    "attributeIds": [
+      "ATTR-005",
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00170",
+    "name": {
+      "bs": "LED terapija lica",
+      "en": "LED therapy facial"
+    },
+    "categoryIds": [
+      "CAT-06"
+    ],
+    "subcategoryIds": [
+      "CAT-06-06"
+    ],
+    "attributeIds": [
+      "ATTR-005",
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00171",
+    "name": {
+      "bs": "Radiofrekvencija lica",
+      "en": "Radiofrequency facial"
+    },
+    "categoryIds": [
+      "CAT-06"
+    ],
+    "subcategoryIds": [
+      "CAT-06-06"
+    ],
+    "attributeIds": [
+      "ATTR-005",
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00172",
+    "name": {
+      "bs": "Oksigenacija lica",
+      "en": "Oxygenation facial"
+    },
+    "categoryIds": [
+      "CAT-06"
+    ],
+    "subcategoryIds": [
+      "CAT-06-06"
+    ],
+    "attributeIds": [
+      "ATTR-005",
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00173",
+    "name": {
+      "bs": "Tretman hiperpigmentacije",
+      "en": "Treatment hyperpigmenttion"
+    },
+    "categoryIds": [
+      "CAT-06"
+    ],
+    "subcategoryIds": [
+      "CAT-06-07"
+    ],
+    "attributeIds": [
+      "ATTR-005",
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00174",
+    "name": {
+      "bs": "Tretman ožiljaka na licu",
+      "en": "Treatment scars on licu"
+    },
+    "categoryIds": [
+      "CAT-06"
+    ],
+    "subcategoryIds": [
+      "CAT-06-07"
+    ],
+    "attributeIds": [
+      "ATTR-005",
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00175",
+    "name": {
+      "bs": "Gua Sha tretman",
+      "en": "Gua Sha treatment"
+    },
+    "categoryIds": [
+      "CAT-06"
+    ],
+    "subcategoryIds": [
+      "CAT-06-08"
+    ],
+    "attributeIds": [
+      "ATTR-005",
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00176",
+    "name": {
+      "bs": "Maska za lice",
+      "en": "Mask for lice"
+    },
+    "categoryIds": [
+      "CAT-06"
+    ],
+    "subcategoryIds": [
+      "CAT-06-08"
+    ],
+    "attributeIds": [
+      "ATTR-005",
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00177",
+    "name": {
+      "bs": "Analiza kože",
+      "en": "Skin analysis"
+    },
+    "categoryIds": [
+      "CAT-06"
+    ],
+    "subcategoryIds": [
+      "CAT-06-09"
+    ],
+    "attributeIds": [
+      "ATTR-005",
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00178",
+    "name": {
+      "bs": "Konsultacije za njegu kože",
+      "en": "Consultation for njegu skin"
+    },
+    "categoryIds": [
+      "CAT-06"
+    ],
+    "subcategoryIds": [
+      "CAT-06-09"
+    ],
+    "attributeIds": [
+      "ATTR-005",
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00179",
+    "name": {
+      "bs": "Dnevna šminka",
+      "en": "Daytime makeup"
+    },
+    "categoryIds": [
+      "CAT-07"
+    ],
+    "subcategoryIds": [
+      "CAT-07-01"
+    ],
+    "attributeIds": [
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00180",
+    "name": {
+      "bs": "Poslovna šminka",
+      "en": "Business makeup"
+    },
+    "categoryIds": [
+      "CAT-07"
+    ],
+    "subcategoryIds": [
+      "CAT-07-01"
+    ],
+    "attributeIds": [
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00181",
+    "name": {
+      "bs": "Večernja šminka",
+      "en": "Evening makeup"
+    },
+    "categoryIds": [
+      "CAT-07"
+    ],
+    "subcategoryIds": [
+      "CAT-07-02"
+    ],
+    "attributeIds": [
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00182",
+    "name": {
+      "bs": "Soft Glam",
+      "en": "Soft Glam"
+    },
+    "categoryIds": [
+      "CAT-07"
+    ],
+    "subcategoryIds": [
+      "CAT-07-02"
+    ],
+    "attributeIds": [
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00183",
+    "name": {
+      "bs": "Glam Makeup",
+      "en": "Glam Makeup"
+    },
+    "categoryIds": [
+      "CAT-07"
+    ],
+    "subcategoryIds": [
+      "CAT-07-02"
+    ],
+    "attributeIds": [
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00184",
+    "name": {
+      "bs": "Svečana šminka",
+      "en": "Occasion makeup"
+    },
+    "categoryIds": [
+      "CAT-07"
+    ],
+    "subcategoryIds": [
+      "CAT-07-03"
+    ],
+    "attributeIds": [
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00185",
+    "name": {
+      "bs": "Maturska šminka",
+      "en": "Prom makeup"
+    },
+    "categoryIds": [
+      "CAT-07"
+    ],
+    "subcategoryIds": [
+      "CAT-07-03"
+    ],
+    "attributeIds": [
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00186",
+    "name": {
+      "bs": "Šminka za mladu",
+      "en": "Bridal makeup"
+    },
+    "categoryIds": [
+      "CAT-07"
+    ],
+    "subcategoryIds": [
+      "CAT-07-04"
+    ],
+    "attributeIds": [
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00187",
+    "name": {
+      "bs": "Probna svadbena šminka",
+      "en": "Bridal makeup trial"
+    },
+    "categoryIds": [
+      "CAT-07"
+    ],
+    "subcategoryIds": [
+      "CAT-07-04"
+    ],
+    "attributeIds": [
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00188",
+    "name": {
+      "bs": "Šminka za fotografisanje",
+      "en": "Photography makeup"
+    },
+    "categoryIds": [
+      "CAT-07"
+    ],
+    "subcategoryIds": [
+      "CAT-07-05"
+    ],
+    "attributeIds": [
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00189",
+    "name": {
+      "bs": "Šminka za video snimanje",
+      "en": "Video makeup"
+    },
+    "categoryIds": [
+      "CAT-07"
+    ],
+    "subcategoryIds": [
+      "CAT-07-05"
+    ],
+    "attributeIds": [
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00190",
+    "name": {
+      "bs": "Šminka za modne revije",
+      "en": "Runway makeup"
+    },
+    "categoryIds": [
+      "CAT-07"
+    ],
+    "subcategoryIds": [
+      "CAT-07-05"
+    ],
+    "attributeIds": [
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00191",
+    "name": {
+      "bs": "Tematska šminka",
+      "en": "Themed makeup"
+    },
+    "categoryIds": [
+      "CAT-07"
+    ],
+    "subcategoryIds": [
+      "CAT-07-06"
+    ],
+    "attributeIds": [
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00192",
+    "name": {
+      "bs": "Scenska šminka",
+      "en": "Stage makeup"
+    },
+    "categoryIds": [
+      "CAT-07"
+    ],
+    "subcategoryIds": [
+      "CAT-07-06"
+    ],
+    "attributeIds": [
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00193",
+    "name": {
+      "bs": "SFX šminka",
+      "en": "SFX makeup"
+    },
+    "categoryIds": [
+      "CAT-07"
+    ],
+    "subcategoryIds": [
+      "CAT-07-06"
+    ],
+    "attributeIds": [
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00194",
+    "name": {
+      "bs": "Trajna šminka usana",
+      "en": "Permanent makeup lips"
+    },
+    "categoryIds": [
+      "CAT-07"
+    ],
+    "subcategoryIds": [
+      "CAT-07-07"
+    ],
+    "attributeIds": [
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00195",
+    "name": {
+      "bs": "Trajni eyeliner",
+      "en": "Long-lasting eyeliner"
+    },
+    "categoryIds": [
+      "CAT-07"
+    ],
+    "subcategoryIds": [
+      "CAT-07-07"
+    ],
+    "attributeIds": [
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00196",
+    "name": {
+      "bs": "Individualni čas šminkanja",
+      "en": "Individual makeup lesson"
+    },
+    "categoryIds": [
+      "CAT-07"
+    ],
+    "subcategoryIds": [
+      "CAT-07-08"
+    ],
+    "attributeIds": [
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00197",
+    "name": {
+      "bs": "Kurs šminkanja",
+      "en": "Makeup course"
+    },
+    "categoryIds": [
+      "CAT-07"
+    ],
+    "subcategoryIds": [
+      "CAT-07-08"
+    ],
+    "attributeIds": [
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00198",
+    "name": {
+      "bs": "Postavljanje umjetnih trepavica",
+      "en": "False lash application"
+    },
+    "categoryIds": [
+      "CAT-07"
+    ],
+    "subcategoryIds": [
+      "CAT-07-09"
+    ],
+    "attributeIds": [
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00199",
+    "name": {
+      "bs": "Horizontalni solarij",
+      "en": "Horizontal sunbed"
+    },
+    "categoryIds": [
+      "CAT-08"
+    ],
+    "subcategoryIds": [
+      "CAT-08-01"
+    ],
+    "attributeIds": [
+      "ATTR-003",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00200",
+    "name": {
+      "bs": "Vertikalni solarij",
+      "en": "Vertical sunbed"
+    },
+    "categoryIds": [
+      "CAT-08"
+    ],
+    "subcategoryIds": [
+      "CAT-08-02"
+    ],
+    "attributeIds": [
+      "ATTR-003",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00201",
+    "name": {
+      "bs": "Spray Tan cijelog tijela",
+      "en": "Spray Tan full body"
+    },
+    "categoryIds": [
+      "CAT-08"
+    ],
+    "subcategoryIds": [
+      "CAT-08-03"
+    ],
+    "attributeIds": [
+      "ATTR-003",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00202",
+    "name": {
+      "bs": "Parcijalni Spray Tan",
+      "en": "Partial Spray Tan"
+    },
+    "categoryIds": [
+      "CAT-08"
+    ],
+    "subcategoryIds": [
+      "CAT-08-03"
+    ],
+    "attributeIds": [
+      "ATTR-003",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00203",
+    "name": {
+      "bs": "Tretman samopotamnjivanja",
+      "en": "Treatment self-tanning"
+    },
+    "categoryIds": [
+      "CAT-08"
+    ],
+    "subcategoryIds": [
+      "CAT-08-04"
+    ],
+    "attributeIds": [
+      "ATTR-003",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00204",
+    "name": {
+      "bs": "Konsultacije za solarij",
+      "en": "Consultation for sunbed"
+    },
+    "categoryIds": [
+      "CAT-08"
+    ],
+    "subcategoryIds": [
+      "CAT-08-05"
+    ],
+    "attributeIds": [
+      "ATTR-003",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00205",
+    "name": {
+      "bs": "Depilacija voskom",
+      "en": "Hair removal wax"
+    },
+    "categoryIds": [
+      "CAT-09"
+    ],
+    "subcategoryIds": [
+      "CAT-09-01"
+    ],
+    "attributeIds": [
+      "ATTR-005",
+      "ATTR-023",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00206",
+    "name": {
+      "bs": "Depilacija šećernom pastom",
+      "en": "Hair removal sugar paste"
+    },
+    "categoryIds": [
+      "CAT-09"
+    ],
+    "subcategoryIds": [
+      "CAT-09-02"
+    ],
+    "attributeIds": [
+      "ATTR-005",
+      "ATTR-023",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00207",
+    "name": {
+      "bs": "Laserska epilacija",
+      "en": "Laser epilation"
+    },
+    "categoryIds": [
+      "CAT-09"
+    ],
+    "subcategoryIds": [
+      "CAT-09-03"
+    ],
+    "attributeIds": [
+      "ATTR-005",
+      "ATTR-023",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00208",
+    "name": {
+      "bs": "IPL epilacija",
+      "en": "IPL epilation"
+    },
+    "categoryIds": [
+      "CAT-09"
+    ],
+    "subcategoryIds": [
+      "CAT-09-04"
+    ],
+    "attributeIds": [
+      "ATTR-005",
+      "ATTR-023",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00209",
+    "name": {
+      "bs": "Kavitacija",
+      "en": "Cavitation"
+    },
+    "categoryIds": [
+      "CAT-09"
+    ],
+    "subcategoryIds": [
+      "CAT-09-05"
+    ],
+    "attributeIds": [
+      "ATTR-005",
+      "ATTR-023",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00210",
+    "name": {
+      "bs": "Radiofrekvencija tijela",
+      "en": "Radiofrequency body"
+    },
+    "categoryIds": [
+      "CAT-09"
+    ],
+    "subcategoryIds": [
+      "CAT-09-05"
+    ],
+    "attributeIds": [
+      "ATTR-005",
+      "ATTR-023",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00211",
+    "name": {
+      "bs": "Kriolipoliza",
+      "en": "Cryolipolysis"
+    },
+    "categoryIds": [
+      "CAT-09"
+    ],
+    "subcategoryIds": [
+      "CAT-09-05"
+    ],
+    "attributeIds": [
+      "ATTR-005",
+      "ATTR-023",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00212",
+    "name": {
+      "bs": "EMS tretman",
+      "en": "EMS treatment"
+    },
+    "categoryIds": [
+      "CAT-09"
+    ],
+    "subcategoryIds": [
+      "CAT-09-05"
+    ],
+    "attributeIds": [
+      "ATTR-005",
+      "ATTR-023",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00213",
+    "name": {
+      "bs": "Vakuumski tretman",
+      "en": "Vacuum treatment"
+    },
+    "categoryIds": [
+      "CAT-09"
+    ],
+    "subcategoryIds": [
+      "CAT-09-05"
+    ],
+    "attributeIds": [
+      "ATTR-005",
+      "ATTR-023",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00214",
+    "name": {
+      "bs": "Endermologie",
+      "en": "Endermologie"
+    },
+    "categoryIds": [
+      "CAT-09"
+    ],
+    "subcategoryIds": [
+      "CAT-09-06"
+    ],
+    "attributeIds": [
+      "ATTR-005",
+      "ATTR-023",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00215",
+    "name": {
+      "bs": "Vakuumski anticelulitni tretman",
+      "en": "Vacuum anticelulitni treatment"
+    },
+    "categoryIds": [
+      "CAT-09"
+    ],
+    "subcategoryIds": [
+      "CAT-09-06"
+    ],
+    "attributeIds": [
+      "ATTR-005",
+      "ATTR-023",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00216",
+    "name": {
+      "bs": "Presoterapija",
+      "en": "Pressotherapy"
+    },
+    "categoryIds": [
+      "CAT-09"
+    ],
+    "subcategoryIds": [
+      "CAT-09-07"
+    ],
+    "attributeIds": [
+      "ATTR-005",
+      "ATTR-023",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00217",
+    "name": {
+      "bs": "Piling tijela",
+      "en": "Exfoliation body"
+    },
+    "categoryIds": [
+      "CAT-09"
+    ],
+    "subcategoryIds": [
+      "CAT-09-08"
+    ],
+    "attributeIds": [
+      "ATTR-005",
+      "ATTR-023",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00218",
+    "name": {
+      "bs": "Hidratacija tijela",
+      "en": "Body hydration"
+    },
+    "categoryIds": [
+      "CAT-09"
+    ],
+    "subcategoryIds": [
+      "CAT-09-08"
+    ],
+    "attributeIds": [
+      "ATTR-005",
+      "ATTR-023",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00219",
+    "name": {
+      "bs": "Body Wrap",
+      "en": "Body Wrap"
+    },
+    "categoryIds": [
+      "CAT-09"
+    ],
+    "subcategoryIds": [
+      "CAT-09-08"
+    ],
+    "attributeIds": [
+      "ATTR-005",
+      "ATTR-023",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00220",
+    "name": {
+      "bs": "Dubinsko čišćenje leđa",
+      "en": "Deep cleaning back"
+    },
+    "categoryIds": [
+      "CAT-09"
+    ],
+    "subcategoryIds": [
+      "CAT-09-09"
+    ],
+    "attributeIds": [
+      "ATTR-005",
+      "ATTR-023",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00221",
+    "name": {
+      "bs": "Piling leđa",
+      "en": "Exfoliation back"
+    },
+    "categoryIds": [
+      "CAT-09"
+    ],
+    "subcategoryIds": [
+      "CAT-09-09"
+    ],
+    "attributeIds": [
+      "ATTR-005",
+      "ATTR-023",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00222",
+    "name": {
+      "bs": "Sauna",
+      "en": "Sauna"
+    },
+    "categoryIds": [
+      "CAT-09"
+    ],
+    "subcategoryIds": [
+      "CAT-09-10"
+    ],
+    "attributeIds": [
+      "ATTR-005",
+      "ATTR-023",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00223",
+    "name": {
+      "bs": "Infracrvena sauna",
+      "en": "Infrared sauna"
+    },
+    "categoryIds": [
+      "CAT-09"
+    ],
+    "subcategoryIds": [
+      "CAT-09-10"
+    ],
+    "attributeIds": [
+      "ATTR-005",
+      "ATTR-023",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00224",
+    "name": {
+      "bs": "Parno kupatilo",
+      "en": "Steam room"
+    },
+    "categoryIds": [
+      "CAT-09"
+    ],
+    "subcategoryIds": [
+      "CAT-09-10"
+    ],
+    "attributeIds": [
+      "ATTR-005",
+      "ATTR-023",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00225",
+    "name": {
+      "bs": "Spa ritual",
+      "en": "Spa ritual"
+    },
+    "categoryIds": [
+      "CAT-09"
+    ],
+    "subcategoryIds": [
+      "CAT-09-10"
+    ],
+    "attributeIds": [
+      "ATTR-005",
+      "ATTR-023",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00226",
+    "name": {
+      "bs": "Tretman strija",
+      "en": "Treatment stretch marks"
+    },
+    "categoryIds": [
+      "CAT-09"
+    ],
+    "subcategoryIds": [
+      "CAT-09-11"
+    ],
+    "attributeIds": [
+      "ATTR-005",
+      "ATTR-023",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00227",
+    "name": {
+      "bs": "Tretman ožiljaka na tijelu",
+      "en": "Treatment scars on tijelu"
+    },
+    "categoryIds": [
+      "CAT-09"
+    ],
+    "subcategoryIds": [
+      "CAT-09-11"
+    ],
+    "attributeIds": [
+      "ATTR-005",
+      "ATTR-023",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00228",
+    "name": {
+      "bs": "Tretman zatezanja kože",
+      "en": "Treatment skin tightening"
+    },
+    "categoryIds": [
+      "CAT-09"
+    ],
+    "subcategoryIds": [
+      "CAT-09-11"
+    ],
+    "attributeIds": [
+      "ATTR-005",
+      "ATTR-023",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00229",
+    "name": {
+      "bs": "Konsultacije za tjelesne tretmane",
+      "en": "Consultation for tjelesne treatmente"
+    },
+    "categoryIds": [
+      "CAT-09"
+    ],
+    "subcategoryIds": [
+      "CAT-09-12"
+    ],
+    "attributeIds": [
+      "ATTR-005",
+      "ATTR-023",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00230",
+    "name": {
+      "bs": "Tetoviranje",
+      "en": "Tattooing"
+    },
+    "categoryIds": [
+      "CAT-10"
+    ],
+    "subcategoryIds": [
+      "CAT-10-01"
+    ],
+    "attributeIds": [
+      "ATTR-009",
+      "ATTR-010",
+      "ATTR-021",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00231",
+    "name": {
+      "bs": "Izrada dizajna tetovaže",
+      "en": "Tattoo design"
+    },
+    "categoryIds": [
+      "CAT-10"
+    ],
+    "subcategoryIds": [
+      "CAT-10-02"
+    ],
+    "attributeIds": [
+      "ATTR-009",
+      "ATTR-010",
+      "ATTR-021",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00232",
+    "name": {
+      "bs": "Korekcija tetovaže",
+      "en": "Correction tattoo"
+    },
+    "categoryIds": [
+      "CAT-10"
+    ],
+    "subcategoryIds": [
+      "CAT-10-03"
+    ],
+    "attributeIds": [
+      "ATTR-009",
+      "ATTR-010",
+      "ATTR-021",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00233",
+    "name": {
+      "bs": "Osvježavanje tetovaže",
+      "en": "Refresh tattoo"
+    },
+    "categoryIds": [
+      "CAT-10"
+    ],
+    "subcategoryIds": [
+      "CAT-10-03"
+    ],
+    "attributeIds": [
+      "ATTR-009",
+      "ATTR-010",
+      "ATTR-021",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00234",
+    "name": {
+      "bs": "Prekrivanje postojeće tetovaže",
+      "en": "Tattoo cover-up"
+    },
+    "categoryIds": [
+      "CAT-10"
+    ],
+    "subcategoryIds": [
+      "CAT-10-04"
+    ],
+    "attributeIds": [
+      "ATTR-009",
+      "ATTR-010",
+      "ATTR-021",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00235",
+    "name": {
+      "bs": "Lasersko uklanjanje tetovaže",
+      "en": "Laser removal tattoo"
+    },
+    "categoryIds": [
+      "CAT-10"
+    ],
+    "subcategoryIds": [
+      "CAT-10-05"
+    ],
+    "attributeIds": [
+      "ATTR-009",
+      "ATTR-010",
+      "ATTR-021",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00236",
+    "name": {
+      "bs": "Piercing uha",
+      "en": "Piercing ear"
+    },
+    "categoryIds": [
+      "CAT-10"
+    ],
+    "subcategoryIds": [
+      "CAT-10-06"
+    ],
+    "attributeIds": [
+      "ATTR-009",
+      "ATTR-010",
+      "ATTR-021",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00237",
+    "name": {
+      "bs": "Piercing lica",
+      "en": "Piercing facial"
+    },
+    "categoryIds": [
+      "CAT-10"
+    ],
+    "subcategoryIds": [
+      "CAT-10-07"
+    ],
+    "attributeIds": [
+      "ATTR-009",
+      "ATTR-010",
+      "ATTR-021",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00238",
+    "name": {
+      "bs": "Piercing tijela",
+      "en": "Piercing body"
+    },
+    "categoryIds": [
+      "CAT-10"
+    ],
+    "subcategoryIds": [
+      "CAT-10-08"
+    ],
+    "attributeIds": [
+      "ATTR-009",
+      "ATTR-010",
+      "ATTR-021",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00239",
+    "name": {
+      "bs": "Zamjena piercing nakita",
+      "en": "Zamjena piercing jewellery"
+    },
+    "categoryIds": [
+      "CAT-10"
+    ],
+    "subcategoryIds": [
+      "CAT-10-09"
+    ],
+    "attributeIds": [
+      "ATTR-009",
+      "ATTR-010",
+      "ATTR-021",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00240",
+    "name": {
+      "bs": "Kontrola zarastanja piercinga",
+      "en": "Healing check piercinga"
+    },
+    "categoryIds": [
+      "CAT-10"
+    ],
+    "subcategoryIds": [
+      "CAT-10-09"
+    ],
+    "attributeIds": [
+      "ATTR-009",
+      "ATTR-010",
+      "ATTR-021",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00241",
+    "name": {
+      "bs": "Konsultacije za tetovažu",
+      "en": "Tattoo consultation"
+    },
+    "categoryIds": [
+      "CAT-10"
+    ],
+    "subcategoryIds": [
+      "CAT-10-10"
+    ],
+    "attributeIds": [
+      "ATTR-009",
+      "ATTR-010",
+      "ATTR-021",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00242",
+    "name": {
+      "bs": "Konsultacije za piercing",
+      "en": "Consultation for piercing"
+    },
+    "categoryIds": [
+      "CAT-10"
+    ],
+    "subcategoryIds": [
+      "CAT-10-10"
+    ],
+    "attributeIds": [
+      "ATTR-009",
+      "ATTR-010",
+      "ATTR-021",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00243",
+    "name": {
+      "bs": "Prvi stomatološki pregled",
+      "en": "Initial dental examination"
+    },
+    "categoryIds": [
+      "CAT-11"
+    ],
+    "subcategoryIds": [
+      "CAT-11-01"
+    ],
+    "attributeIds": [
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00244",
+    "name": {
+      "bs": "Redovni stomatološki pregled",
+      "en": "Routine dental examination"
+    },
+    "categoryIds": [
+      "CAT-11"
+    ],
+    "subcategoryIds": [
+      "CAT-11-01"
+    ],
+    "attributeIds": [
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00245",
+    "name": {
+      "bs": "Kontrolni pregled",
+      "en": "Follow-up examination"
+    },
+    "categoryIds": [
+      "CAT-11"
+    ],
+    "subcategoryIds": [
+      "CAT-11-01"
+    ],
+    "attributeIds": [
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00246",
+    "name": {
+      "bs": "RTG zuba",
+      "en": "RTG teeth"
+    },
+    "categoryIds": [
+      "CAT-11"
+    ],
+    "subcategoryIds": [
+      "CAT-11-02"
+    ],
+    "attributeIds": [
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00247",
+    "name": {
+      "bs": "Ortopan",
+      "en": "Panoramic dental X-ray"
+    },
+    "categoryIds": [
+      "CAT-11"
+    ],
+    "subcategoryIds": [
+      "CAT-11-02"
+    ],
+    "attributeIds": [
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00248",
+    "name": {
+      "bs": "CBCT snimanje",
+      "en": "CBCT scan"
+    },
+    "categoryIds": [
+      "CAT-11"
+    ],
+    "subcategoryIds": [
+      "CAT-11-02"
+    ],
+    "attributeIds": [
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00249",
+    "name": {
+      "bs": "Digitalno skeniranje zuba",
+      "en": "Digital scanning teeth"
+    },
+    "categoryIds": [
+      "CAT-11"
+    ],
+    "subcategoryIds": [
+      "CAT-11-02"
+    ],
+    "attributeIds": [
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00250",
+    "name": {
+      "bs": "Uklanjanje kamenca",
+      "en": "Removal tartar"
+    },
+    "categoryIds": [
+      "CAT-11"
+    ],
+    "subcategoryIds": [
+      "CAT-11-03"
+    ],
+    "attributeIds": [
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00251",
+    "name": {
+      "bs": "Pjeskarenje zuba",
+      "en": "Air polishing teeth"
+    },
+    "categoryIds": [
+      "CAT-11"
+    ],
+    "subcategoryIds": [
+      "CAT-11-03"
+    ],
+    "attributeIds": [
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00252",
+    "name": {
+      "bs": "Poliranje zuba",
+      "en": "Polishing teeth"
+    },
+    "categoryIds": [
+      "CAT-11"
+    ],
+    "subcategoryIds": [
+      "CAT-11-03"
+    ],
+    "attributeIds": [
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00253",
+    "name": {
+      "bs": "Izbjeljivanje zuba",
+      "en": "Whitening teeth"
+    },
+    "categoryIds": [
+      "CAT-11"
+    ],
+    "subcategoryIds": [
+      "CAT-11-04"
+    ],
+    "attributeIds": [
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00254",
+    "name": {
+      "bs": "Kompozitne fasete",
+      "en": "Composite veneers"
+    },
+    "categoryIds": [
+      "CAT-11"
+    ],
+    "subcategoryIds": [
+      "CAT-11-04"
+    ],
+    "attributeIds": [
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00255",
+    "name": {
+      "bs": "Keramičke fasete",
+      "en": "Ceramic veneers"
+    },
+    "categoryIds": [
+      "CAT-11"
+    ],
+    "subcategoryIds": [
+      "CAT-11-04"
+    ],
+    "attributeIds": [
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00256",
+    "name": {
+      "bs": "Popravka zuba",
+      "en": "Repair teeth"
+    },
+    "categoryIds": [
+      "CAT-11"
+    ],
+    "subcategoryIds": [
+      "CAT-11-05"
+    ],
+    "attributeIds": [
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00257",
+    "name": {
+      "bs": "Zamjena plombe",
+      "en": "Filling replacement"
+    },
+    "categoryIds": [
+      "CAT-11"
+    ],
+    "subcategoryIds": [
+      "CAT-11-05"
+    ],
+    "attributeIds": [
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00258",
+    "name": {
+      "bs": "Liječenje korijenskog kanala",
+      "en": "Root canal treatment"
+    },
+    "categoryIds": [
+      "CAT-11"
+    ],
+    "subcategoryIds": [
+      "CAT-11-06"
+    ],
+    "attributeIds": [
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00259",
+    "name": {
+      "bs": "Revizija liječenja korijenskog kanala",
+      "en": "Root canal retreatment"
+    },
+    "categoryIds": [
+      "CAT-11"
+    ],
+    "subcategoryIds": [
+      "CAT-11-06"
+    ],
+    "attributeIds": [
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00260",
+    "name": {
+      "bs": "Vađenje zuba",
+      "en": "Extraction teeth"
+    },
+    "categoryIds": [
+      "CAT-11"
+    ],
+    "subcategoryIds": [
+      "CAT-11-07"
+    ],
+    "attributeIds": [
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00261",
+    "name": {
+      "bs": "Hirurško vađenje zuba",
+      "en": "Surgical extraction teeth"
+    },
+    "categoryIds": [
+      "CAT-11"
+    ],
+    "subcategoryIds": [
+      "CAT-11-07"
+    ],
+    "attributeIds": [
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00262",
+    "name": {
+      "bs": "Vađenje umnjaka",
+      "en": "Wisdom-tooth extraction"
+    },
+    "categoryIds": [
+      "CAT-11"
+    ],
+    "subcategoryIds": [
+      "CAT-11-07"
+    ],
+    "attributeIds": [
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00263",
+    "name": {
+      "bs": "Apikotomija",
+      "en": "Apicoectomy"
+    },
+    "categoryIds": [
+      "CAT-11"
+    ],
+    "subcategoryIds": [
+      "CAT-11-07"
+    ],
+    "attributeIds": [
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00264",
+    "name": {
+      "bs": "Ugradnja implantata",
+      "en": "Implant placement"
+    },
+    "categoryIds": [
+      "CAT-11"
+    ],
+    "subcategoryIds": [
+      "CAT-11-08"
+    ],
+    "attributeIds": [
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00265",
+    "name": {
+      "bs": "Kontrola implantata",
+      "en": "Implant check"
+    },
+    "categoryIds": [
+      "CAT-11"
+    ],
+    "subcategoryIds": [
+      "CAT-11-08"
+    ],
+    "attributeIds": [
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00266",
+    "name": {
+      "bs": "Zubna krunica",
+      "en": "Dental crown"
+    },
+    "categoryIds": [
+      "CAT-11"
+    ],
+    "subcategoryIds": [
+      "CAT-11-09"
+    ],
+    "attributeIds": [
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00267",
+    "name": {
+      "bs": "Zubni most",
+      "en": "Dental bridge"
+    },
+    "categoryIds": [
+      "CAT-11"
+    ],
+    "subcategoryIds": [
+      "CAT-11-09"
+    ],
+    "attributeIds": [
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00268",
+    "name": {
+      "bs": "Totalna proteza",
+      "en": "Full denture"
+    },
+    "categoryIds": [
+      "CAT-11"
+    ],
+    "subcategoryIds": [
+      "CAT-11-09"
+    ],
+    "attributeIds": [
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00269",
+    "name": {
+      "bs": "Parcijalna proteza",
+      "en": "Partial denture"
+    },
+    "categoryIds": [
+      "CAT-11"
+    ],
+    "subcategoryIds": [
+      "CAT-11-09"
+    ],
+    "attributeIds": [
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00270",
+    "name": {
+      "bs": "Popravka proteze",
+      "en": "Repair denture"
+    },
+    "categoryIds": [
+      "CAT-11"
+    ],
+    "subcategoryIds": [
+      "CAT-11-09"
+    ],
+    "attributeIds": [
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00271",
+    "name": {
+      "bs": "Ortodontski pregled",
+      "en": "Orthodontic examination"
+    },
+    "categoryIds": [
+      "CAT-11"
+    ],
+    "subcategoryIds": [
+      "CAT-11-10"
+    ],
+    "attributeIds": [
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00272",
+    "name": {
+      "bs": "Ugradnja fiksnog aparatića",
+      "en": "Fixed brace fitting"
+    },
+    "categoryIds": [
+      "CAT-11"
+    ],
+    "subcategoryIds": [
+      "CAT-11-10"
+    ],
+    "attributeIds": [
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00273",
+    "name": {
+      "bs": "Mobilni aparatić",
+      "en": "Removable braces"
+    },
+    "categoryIds": [
+      "CAT-11"
+    ],
+    "subcategoryIds": [
+      "CAT-11-10"
+    ],
+    "attributeIds": [
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00274",
+    "name": {
+      "bs": "Prozirni aligneri",
+      "en": "Clear aligners"
+    },
+    "categoryIds": [
+      "CAT-11"
+    ],
+    "subcategoryIds": [
+      "CAT-11-10"
+    ],
+    "attributeIds": [
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00275",
+    "name": {
+      "bs": "Kontrola aparatića",
+      "en": "Brace check"
+    },
+    "categoryIds": [
+      "CAT-11"
+    ],
+    "subcategoryIds": [
+      "CAT-11-10"
+    ],
+    "attributeIds": [
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00276",
+    "name": {
+      "bs": "Dječiji stomatološki pregled",
+      "en": "Children’s dental pregled"
+    },
+    "categoryIds": [
+      "CAT-11"
+    ],
+    "subcategoryIds": [
+      "CAT-11-11"
+    ],
+    "attributeIds": [
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00277",
+    "name": {
+      "bs": "Popravka mliječnog zuba",
+      "en": "Repair baby tooth"
+    },
+    "categoryIds": [
+      "CAT-11"
+    ],
+    "subcategoryIds": [
+      "CAT-11-11"
+    ],
+    "attributeIds": [
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00278",
+    "name": {
+      "bs": "Vađenje mliječnog zuba",
+      "en": "Extraction baby tooth"
+    },
+    "categoryIds": [
+      "CAT-11"
+    ],
+    "subcategoryIds": [
+      "CAT-11-11"
+    ],
+    "attributeIds": [
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00279",
+    "name": {
+      "bs": "Fluoridacija",
+      "en": "Fluoride treatment"
+    },
+    "categoryIds": [
+      "CAT-11"
+    ],
+    "subcategoryIds": [
+      "CAT-11-11"
+    ],
+    "attributeIds": [
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00280",
+    "name": {
+      "bs": "Zalijevanje fisura",
+      "en": "Fissure sealing"
+    },
+    "categoryIds": [
+      "CAT-11"
+    ],
+    "subcategoryIds": [
+      "CAT-11-11"
+    ],
+    "attributeIds": [
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00281",
+    "name": {
+      "bs": "Parodontološki pregled",
+      "en": "Periodontal examination"
+    },
+    "categoryIds": [
+      "CAT-11"
+    ],
+    "subcategoryIds": [
+      "CAT-11-12"
+    ],
+    "attributeIds": [
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00282",
+    "name": {
+      "bs": "Liječenje desni",
+      "en": "Gum treatment"
+    },
+    "categoryIds": [
+      "CAT-11"
+    ],
+    "subcategoryIds": [
+      "CAT-11-12"
+    ],
+    "attributeIds": [
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00283",
+    "name": {
+      "bs": "Dubinsko čišćenje desni",
+      "en": "Deep gum cleaning"
+    },
+    "categoryIds": [
+      "CAT-11"
+    ],
+    "subcategoryIds": [
+      "CAT-11-12"
+    ],
+    "attributeIds": [
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00284",
+    "name": {
+      "bs": "Hitni stomatološki pregled",
+      "en": "Emergency dental examination"
+    },
+    "categoryIds": [
+      "CAT-11"
+    ],
+    "subcategoryIds": [
+      "CAT-11-13"
+    ],
+    "attributeIds": [
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00285",
+    "name": {
+      "bs": "Stomatološke konsultacije",
+      "en": "Dental consultation"
+    },
+    "categoryIds": [
+      "CAT-11"
+    ],
+    "subcategoryIds": [
+      "CAT-11-14"
+    ],
+    "attributeIds": [
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00286",
+    "name": {
+      "bs": "Kupanje kućnog ljubimca",
+      "en": "Pet bathing"
+    },
+    "categoryIds": [
+      "CAT-12"
+    ],
+    "subcategoryIds": [
+      "CAT-12-01"
+    ],
+    "attributeIds": [
+      "ATTR-011",
+      "ATTR-012",
+      "ATTR-013",
+      "ATTR-014",
+      "ATTR-015",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00287",
+    "name": {
+      "bs": "Šišanje ljubimca mašinicom",
+      "en": "Pet clipper haircut"
+    },
+    "categoryIds": [
+      "CAT-12"
+    ],
+    "subcategoryIds": [
+      "CAT-12-02"
+    ],
+    "attributeIds": [
+      "ATTR-011",
+      "ATTR-012",
+      "ATTR-013",
+      "ATTR-014",
+      "ATTR-015",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00288",
+    "name": {
+      "bs": "Šišanje ljubimca makazama",
+      "en": "Pet scissor haircut"
+    },
+    "categoryIds": [
+      "CAT-12"
+    ],
+    "subcategoryIds": [
+      "CAT-12-02"
+    ],
+    "attributeIds": [
+      "ATTR-011",
+      "ATTR-012",
+      "ATTR-013",
+      "ATTR-014",
+      "ATTR-015",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00289",
+    "name": {
+      "bs": "Šišanje prema standardu pasmine",
+      "en": "Breed-standard pet haircut"
+    },
+    "categoryIds": [
+      "CAT-12"
+    ],
+    "subcategoryIds": [
+      "CAT-12-02"
+    ],
+    "attributeIds": [
+      "ATTR-011",
+      "ATTR-012",
+      "ATTR-013",
+      "ATTR-014",
+      "ATTR-015",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00290",
+    "name": {
+      "bs": "Higijensko šišanje",
+      "en": "Hygiene trim"
+    },
+    "categoryIds": [
+      "CAT-12"
+    ],
+    "subcategoryIds": [
+      "CAT-12-02"
+    ],
+    "attributeIds": [
+      "ATTR-011",
+      "ATTR-012",
+      "ATTR-013",
+      "ATTR-014",
+      "ATTR-015",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00291",
+    "name": {
+      "bs": "Kompletan grooming kućnog ljubimca",
+      "en": "Full pet grooming"
+    },
+    "categoryIds": [
+      "CAT-12"
+    ],
+    "subcategoryIds": [
+      "CAT-12-03"
+    ],
+    "attributeIds": [
+      "ATTR-011",
+      "ATTR-012",
+      "ATTR-013",
+      "ATTR-014",
+      "ATTR-015",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00292",
+    "name": {
+      "bs": "Češljanje dlake",
+      "en": "Coat brushing"
+    },
+    "categoryIds": [
+      "CAT-12"
+    ],
+    "subcategoryIds": [
+      "CAT-12-04"
+    ],
+    "attributeIds": [
+      "ATTR-011",
+      "ATTR-012",
+      "ATTR-013",
+      "ATTR-014",
+      "ATTR-015",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00293",
+    "name": {
+      "bs": "Raščešljavanje dlake",
+      "en": "Coat detangling"
+    },
+    "categoryIds": [
+      "CAT-12"
+    ],
+    "subcategoryIds": [
+      "CAT-12-04"
+    ],
+    "attributeIds": [
+      "ATTR-011",
+      "ATTR-012",
+      "ATTR-013",
+      "ATTR-014",
+      "ATTR-015",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00294",
+    "name": {
+      "bs": "Uklanjanje poddlake",
+      "en": "Removal undercoat"
+    },
+    "categoryIds": [
+      "CAT-12"
+    ],
+    "subcategoryIds": [
+      "CAT-12-04"
+    ],
+    "attributeIds": [
+      "ATTR-011",
+      "ATTR-012",
+      "ATTR-013",
+      "ATTR-014",
+      "ATTR-015",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00295",
+    "name": {
+      "bs": "Hand Stripping",
+      "en": "Hand Stripping"
+    },
+    "categoryIds": [
+      "CAT-12"
+    ],
+    "subcategoryIds": [
+      "CAT-12-04"
+    ],
+    "attributeIds": [
+      "ATTR-011",
+      "ATTR-012",
+      "ATTR-013",
+      "ATTR-014",
+      "ATTR-015",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00296",
+    "name": {
+      "bs": "Skraćivanje noktiju",
+      "en": "Nail clipping"
+    },
+    "categoryIds": [
+      "CAT-12"
+    ],
+    "subcategoryIds": [
+      "CAT-12-05"
+    ],
+    "attributeIds": [
+      "ATTR-011",
+      "ATTR-012",
+      "ATTR-013",
+      "ATTR-014",
+      "ATTR-015",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00297",
+    "name": {
+      "bs": "Turpijanje noktiju",
+      "en": "Nail filing"
+    },
+    "categoryIds": [
+      "CAT-12"
+    ],
+    "subcategoryIds": [
+      "CAT-12-05"
+    ],
+    "attributeIds": [
+      "ATTR-011",
+      "ATTR-012",
+      "ATTR-013",
+      "ATTR-014",
+      "ATTR-015",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00298",
+    "name": {
+      "bs": "Čišćenje ušiju",
+      "en": "Ear cleaning"
+    },
+    "categoryIds": [
+      "CAT-12"
+    ],
+    "subcategoryIds": [
+      "CAT-12-06"
+    ],
+    "attributeIds": [
+      "ATTR-011",
+      "ATTR-012",
+      "ATTR-013",
+      "ATTR-014",
+      "ATTR-015",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00299",
+    "name": {
+      "bs": "Čišćenje područja oko očiju",
+      "en": "Eye-area cleaning"
+    },
+    "categoryIds": [
+      "CAT-12"
+    ],
+    "subcategoryIds": [
+      "CAT-12-06"
+    ],
+    "attributeIds": [
+      "ATTR-011",
+      "ATTR-012",
+      "ATTR-013",
+      "ATTR-014",
+      "ATTR-015",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00300",
+    "name": {
+      "bs": "Higijenska njega šapa",
+      "en": "Paw hygiene care"
+    },
+    "categoryIds": [
+      "CAT-12"
+    ],
+    "subcategoryIds": [
+      "CAT-12-06"
+    ],
+    "attributeIds": [
+      "ATTR-011",
+      "ATTR-012",
+      "ATTR-013",
+      "ATTR-014",
+      "ATTR-015",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00301",
+    "name": {
+      "bs": "Hidratacija dlake",
+      "en": "Coat hydration"
+    },
+    "categoryIds": [
+      "CAT-12"
+    ],
+    "subcategoryIds": [
+      "CAT-12-07"
+    ],
+    "attributeIds": [
+      "ATTR-011",
+      "ATTR-012",
+      "ATTR-013",
+      "ATTR-014",
+      "ATTR-015",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00302",
+    "name": {
+      "bs": "Spa tretman za kućne ljubimce",
+      "en": "Spa treatment for pets"
+    },
+    "categoryIds": [
+      "CAT-12"
+    ],
+    "subcategoryIds": [
+      "CAT-12-07"
+    ],
+    "attributeIds": [
+      "ATTR-011",
+      "ATTR-012",
+      "ATTR-013",
+      "ATTR-014",
+      "ATTR-015",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00303",
+    "name": {
+      "bs": "Privikavanje na grooming",
+      "en": "Grooming familiarisation"
+    },
+    "categoryIds": [
+      "CAT-12"
+    ],
+    "subcategoryIds": [
+      "CAT-12-08"
+    ],
+    "attributeIds": [
+      "ATTR-011",
+      "ATTR-012",
+      "ATTR-013",
+      "ATTR-014",
+      "ATTR-015",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00304",
+    "name": {
+      "bs": "Njega jastučića šapa",
+      "en": "Paw-pad care"
+    },
+    "categoryIds": [
+      "CAT-12"
+    ],
+    "subcategoryIds": [
+      "CAT-12-09"
+    ],
+    "attributeIds": [
+      "ATTR-011",
+      "ATTR-012",
+      "ATTR-013",
+      "ATTR-014",
+      "ATTR-015",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00305",
+    "name": {
+      "bs": "Parfemisanje kućnog ljubimca",
+      "en": "Pet fragrance"
+    },
+    "categoryIds": [
+      "CAT-12"
+    ],
+    "subcategoryIds": [
+      "CAT-12-09"
+    ],
+    "attributeIds": [
+      "ATTR-011",
+      "ATTR-012",
+      "ATTR-013",
+      "ATTR-014",
+      "ATTR-015",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00306",
+    "name": {
+      "bs": "Ručno vanjsko pranje",
+      "en": "Hand exterior wash"
+    },
+    "categoryIds": [
+      "CAT-13"
+    ],
+    "subcategoryIds": [
+      "CAT-13-01"
+    ],
+    "attributeIds": [
+      "ATTR-016",
+      "ATTR-017",
+      "ATTR-018",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00307",
+    "name": {
+      "bs": "Beskontaktno pranje",
+      "en": "Touchless wash"
+    },
+    "categoryIds": [
+      "CAT-13"
+    ],
+    "subcategoryIds": [
+      "CAT-13-01"
+    ],
+    "attributeIds": [
+      "ATTR-016",
+      "ATTR-017",
+      "ATTR-018",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00308",
+    "name": {
+      "bs": "Automatsko pranje",
+      "en": "Automatic car wash"
+    },
+    "categoryIds": [
+      "CAT-13"
+    ],
+    "subcategoryIds": [
+      "CAT-13-01"
+    ],
+    "attributeIds": [
+      "ATTR-016",
+      "ATTR-017",
+      "ATTR-018",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00309",
+    "name": {
+      "bs": "Pranje felgi",
+      "en": "Wash wheels"
+    },
+    "categoryIds": [
+      "CAT-13"
+    ],
+    "subcategoryIds": [
+      "CAT-13-01"
+    ],
+    "attributeIds": [
+      "ATTR-016",
+      "ATTR-017",
+      "ATTR-018",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00310",
+    "name": {
+      "bs": "Usisavanje vozila",
+      "en": "Vehicle vacuuming"
+    },
+    "categoryIds": [
+      "CAT-13"
+    ],
+    "subcategoryIds": [
+      "CAT-13-02"
+    ],
+    "attributeIds": [
+      "ATTR-016",
+      "ATTR-017",
+      "ATTR-018",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00311",
+    "name": {
+      "bs": "Čišćenje plastike",
+      "en": "Cleaning plastic"
+    },
+    "categoryIds": [
+      "CAT-13"
+    ],
+    "subcategoryIds": [
+      "CAT-13-02"
+    ],
+    "attributeIds": [
+      "ATTR-016",
+      "ATTR-017",
+      "ATTR-018",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00312",
+    "name": {
+      "bs": "Čišćenje stakala",
+      "en": "Cleaning glass"
+    },
+    "categoryIds": [
+      "CAT-13"
+    ],
+    "subcategoryIds": [
+      "CAT-13-02"
+    ],
+    "attributeIds": [
+      "ATTR-016",
+      "ATTR-017",
+      "ATTR-018",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00313",
+    "name": {
+      "bs": "Čišćenje patosnica",
+      "en": "Cleaning floor mats"
+    },
+    "categoryIds": [
+      "CAT-13"
+    ],
+    "subcategoryIds": [
+      "CAT-13-02"
+    ],
+    "attributeIds": [
+      "ATTR-016",
+      "ATTR-017",
+      "ATTR-018",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00314",
+    "name": {
+      "bs": "Unutrašnje i vanjsko pranje vozila",
+      "en": "Interior and exterior car wash"
+    },
+    "categoryIds": [
+      "CAT-13"
+    ],
+    "subcategoryIds": [
+      "CAT-13-03"
+    ],
+    "attributeIds": [
+      "ATTR-016",
+      "ATTR-017",
+      "ATTR-018",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00315",
+    "name": {
+      "bs": "Dubinsko čišćenje sjedišta",
+      "en": "Deep cleaning seats"
+    },
+    "categoryIds": [
+      "CAT-13"
+    ],
+    "subcategoryIds": [
+      "CAT-13-04"
+    ],
+    "attributeIds": [
+      "ATTR-016",
+      "ATTR-017",
+      "ATTR-018",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00316",
+    "name": {
+      "bs": "Dubinsko čišćenje tepiha",
+      "en": "Deep cleaning carpets"
+    },
+    "categoryIds": [
+      "CAT-13"
+    ],
+    "subcategoryIds": [
+      "CAT-13-04"
+    ],
+    "attributeIds": [
+      "ATTR-016",
+      "ATTR-017",
+      "ATTR-018",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00317",
+    "name": {
+      "bs": "Dubinsko čišćenje krova",
+      "en": "Deep cleaning headliner"
+    },
+    "categoryIds": [
+      "CAT-13"
+    ],
+    "subcategoryIds": [
+      "CAT-13-04"
+    ],
+    "attributeIds": [
+      "ATTR-016",
+      "ATTR-017",
+      "ATTR-018",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00318",
+    "name": {
+      "bs": "Dubinsko čišćenje gepeka",
+      "en": "Deep cleaning boot"
+    },
+    "categoryIds": [
+      "CAT-13"
+    ],
+    "subcategoryIds": [
+      "CAT-13-04"
+    ],
+    "attributeIds": [
+      "ATTR-016",
+      "ATTR-017",
+      "ATTR-018",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00319",
+    "name": {
+      "bs": "Kompletno dubinsko čišćenje",
+      "en": "Complete deep cleaning"
+    },
+    "categoryIds": [
+      "CAT-13"
+    ],
+    "subcategoryIds": [
+      "CAT-13-04"
+    ],
+    "attributeIds": [
+      "ATTR-016",
+      "ATTR-017",
+      "ATTR-018",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00320",
+    "name": {
+      "bs": "Poliranje vozila",
+      "en": "Polishing vehicle"
+    },
+    "categoryIds": [
+      "CAT-13"
+    ],
+    "subcategoryIds": [
+      "CAT-13-05"
+    ],
+    "attributeIds": [
+      "ATTR-016",
+      "ATTR-017",
+      "ATTR-018",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00321",
+    "name": {
+      "bs": "Poliranje farova",
+      "en": "Polishing headlights"
+    },
+    "categoryIds": [
+      "CAT-13"
+    ],
+    "subcategoryIds": [
+      "CAT-13-05"
+    ],
+    "attributeIds": [
+      "ATTR-016",
+      "ATTR-017",
+      "ATTR-018",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00322",
+    "name": {
+      "bs": "Voskiranje vozila",
+      "en": "Waxing vehicle"
+    },
+    "categoryIds": [
+      "CAT-13"
+    ],
+    "subcategoryIds": [
+      "CAT-13-06"
+    ],
+    "attributeIds": [
+      "ATTR-016",
+      "ATTR-017",
+      "ATTR-018",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00323",
+    "name": {
+      "bs": "Keramička zaštita",
+      "en": "Ceramic coating"
+    },
+    "categoryIds": [
+      "CAT-13"
+    ],
+    "subcategoryIds": [
+      "CAT-13-06"
+    ],
+    "attributeIds": [
+      "ATTR-016",
+      "ATTR-017",
+      "ATTR-018",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00324",
+    "name": {
+      "bs": "Nano zaštita",
+      "en": "Nano protection"
+    },
+    "categoryIds": [
+      "CAT-13"
+    ],
+    "subcategoryIds": [
+      "CAT-13-06"
+    ],
+    "attributeIds": [
+      "ATTR-016",
+      "ATTR-017",
+      "ATTR-018",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00325",
+    "name": {
+      "bs": "Zaštitna folija PPF",
+      "en": "Paint protection film (PPF)"
+    },
+    "categoryIds": [
+      "CAT-13"
+    ],
+    "subcategoryIds": [
+      "CAT-13-06"
+    ],
+    "attributeIds": [
+      "ATTR-016",
+      "ATTR-017",
+      "ATTR-018",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00326",
+    "name": {
+      "bs": "Interior Detailing",
+      "en": "Interior Detailing"
+    },
+    "categoryIds": [
+      "CAT-13"
+    ],
+    "subcategoryIds": [
+      "CAT-13-07"
+    ],
+    "attributeIds": [
+      "ATTR-016",
+      "ATTR-017",
+      "ATTR-018",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00327",
+    "name": {
+      "bs": "Exterior Detailing",
+      "en": "Exterior Detailing"
+    },
+    "categoryIds": [
+      "CAT-13"
+    ],
+    "subcategoryIds": [
+      "CAT-13-07"
+    ],
+    "attributeIds": [
+      "ATTR-016",
+      "ATTR-017",
+      "ATTR-018",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00328",
+    "name": {
+      "bs": "Full Detailing",
+      "en": "Full Detailing"
+    },
+    "categoryIds": [
+      "CAT-13"
+    ],
+    "subcategoryIds": [
+      "CAT-13-07"
+    ],
+    "attributeIds": [
+      "ATTR-016",
+      "ATTR-017",
+      "ATTR-018",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00329",
+    "name": {
+      "bs": "Dekontaminacija laka",
+      "en": "Dekontaminacija polish"
+    },
+    "categoryIds": [
+      "CAT-13"
+    ],
+    "subcategoryIds": [
+      "CAT-13-07"
+    ],
+    "attributeIds": [
+      "ATTR-016",
+      "ATTR-017",
+      "ATTR-018",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00330",
+    "name": {
+      "bs": "Čišćenje kožnih sjedišta",
+      "en": "Leather seat cleaning"
+    },
+    "categoryIds": [
+      "CAT-13"
+    ],
+    "subcategoryIds": [
+      "CAT-13-08"
+    ],
+    "attributeIds": [
+      "ATTR-016",
+      "ATTR-017",
+      "ATTR-018",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00331",
+    "name": {
+      "bs": "Hidratacija kože",
+      "en": "Hydration skin"
+    },
+    "categoryIds": [
+      "CAT-13"
+    ],
+    "subcategoryIds": [
+      "CAT-13-08"
+    ],
+    "attributeIds": [
+      "ATTR-016",
+      "ATTR-017",
+      "ATTR-018",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00332",
+    "name": {
+      "bs": "Zaštita kože",
+      "en": "Leather protection"
+    },
+    "categoryIds": [
+      "CAT-13"
+    ],
+    "subcategoryIds": [
+      "CAT-13-08"
+    ],
+    "attributeIds": [
+      "ATTR-016",
+      "ATTR-017",
+      "ATTR-018",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00333",
+    "name": {
+      "bs": "Ozonizacija vozila",
+      "en": "Ozone treatment vehicle"
+    },
+    "categoryIds": [
+      "CAT-13"
+    ],
+    "subcategoryIds": [
+      "CAT-13-09"
+    ],
+    "attributeIds": [
+      "ATTR-016",
+      "ATTR-017",
+      "ATTR-018",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00334",
+    "name": {
+      "bs": "Dezinfekcija enterijera",
+      "en": "Interior disinfection"
+    },
+    "categoryIds": [
+      "CAT-13"
+    ],
+    "subcategoryIds": [
+      "CAT-13-09"
+    ],
+    "attributeIds": [
+      "ATTR-016",
+      "ATTR-017",
+      "ATTR-018",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00335",
+    "name": {
+      "bs": "Uklanjanje neugodnih mirisa",
+      "en": "Odour removal"
+    },
+    "categoryIds": [
+      "CAT-13"
+    ],
+    "subcategoryIds": [
+      "CAT-13-09"
+    ],
+    "attributeIds": [
+      "ATTR-016",
+      "ATTR-017",
+      "ATTR-018",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00336",
+    "name": {
+      "bs": "Pranje motora",
+      "en": "Wash engine"
+    },
+    "categoryIds": [
+      "CAT-13"
+    ],
+    "subcategoryIds": [
+      "CAT-13-10"
+    ],
+    "attributeIds": [
+      "ATTR-016",
+      "ATTR-017",
+      "ATTR-018",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00337",
+    "name": {
+      "bs": "Pranje podvozja",
+      "en": "Wash undercarriage"
+    },
+    "categoryIds": [
+      "CAT-13"
+    ],
+    "subcategoryIds": [
+      "CAT-13-10"
+    ],
+    "attributeIds": [
+      "ATTR-016",
+      "ATTR-017",
+      "ATTR-018",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00338",
+    "name": {
+      "bs": "Uklanjanje životinjskih dlaka",
+      "en": "Removal pet hair"
+    },
+    "categoryIds": [
+      "CAT-13"
+    ],
+    "subcategoryIds": [
+      "CAT-13-10"
+    ],
+    "attributeIds": [
+      "ATTR-016",
+      "ATTR-017",
+      "ATTR-018",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00339",
+    "name": {
+      "bs": "Uklanjanje smole",
+      "en": "Removal tree sap"
+    },
+    "categoryIds": [
+      "CAT-13"
+    ],
+    "subcategoryIds": [
+      "CAT-13-10"
+    ],
+    "attributeIds": [
+      "ATTR-016",
+      "ATTR-017",
+      "ATTR-018",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00340",
+    "name": {
+      "bs": "Uklanjanje katrana",
+      "en": "Removal tar"
+    },
+    "categoryIds": [
+      "CAT-13"
+    ],
+    "subcategoryIds": [
+      "CAT-13-10"
+    ],
+    "attributeIds": [
+      "ATTR-016",
+      "ATTR-017",
+      "ATTR-018",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00341",
+    "name": {
+      "bs": "Feniranje",
+      "en": "Blow dry"
+    },
+    "categoryIds": [
+      "CAT-02"
+    ],
+    "subcategoryIds": [
+      "CAT-02-02"
+    ],
+    "attributeIds": [
+      "ATTR-001",
+      "ATTR-002",
+      "ATTR-004",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00342",
+    "name": {
+      "bs": "Gel manikir",
+      "en": "Gel manicure"
+    },
+    "categoryIds": [
+      "CAT-03"
+    ],
+    "subcategoryIds": [
+      "CAT-03-01"
+    ],
+    "attributeIds": [
+      "ATTR-006",
+      "ATTR-007",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00343",
+    "name": {
+      "bs": "Masaža leđa i vrata",
+      "en": "Back and neck massage"
+    },
+    "categoryIds": [
+      "CAT-04"
+    ],
+    "subcategoryIds": [
+      "CAT-04-04"
+    ],
+    "attributeIds": [
+      "ATTR-003",
+      "ATTR-005",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  },
+  {
+    "id": "SVC-00344",
+    "name": {
+      "bs": "Wellness tretman",
+      "en": "Wellness treatment"
+    },
+    "categoryIds": [
+      "CAT-09"
+    ],
+    "subcategoryIds": [
+      "CAT-09-10"
+    ],
+    "attributeIds": [
+      "ATTR-005",
+      "ATTR-023",
+      "ATTR-019",
+      "ATTR-022"
+    ],
+    "status": "active",
+    "mergedInto": null
+  }
+]

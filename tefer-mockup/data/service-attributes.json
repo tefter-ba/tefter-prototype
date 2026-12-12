@@ -1,0 +1,903 @@
+[
+  {
+    "id": "ATTR-001",
+    "name": {
+      "bs": "Dužina kose",
+      "en": "Hair length"
+    },
+    "type": "select",
+    "values": [
+      {
+        "id": "ATTR-001-V01",
+        "name": {
+          "bs": "Kratka",
+          "en": "Short"
+        }
+      },
+      {
+        "id": "ATTR-001-V02",
+        "name": {
+          "bs": "srednja",
+          "en": "Medium"
+        }
+      },
+      {
+        "id": "ATTR-001-V03",
+        "name": {
+          "bs": "duga",
+          "en": "Long"
+        }
+      },
+      {
+        "id": "ATTR-001-V04",
+        "name": {
+          "bs": "ekstra duga",
+          "en": "Extra long"
+        }
+      }
+    ],
+    "active": true
+  },
+  {
+    "id": "ATTR-002",
+    "name": {
+      "bs": "Gustoća kose",
+      "en": "Hair density"
+    },
+    "type": "select",
+    "values": [
+      {
+        "id": "ATTR-002-V01",
+        "name": {
+          "bs": "Rijetka",
+          "en": "Thin"
+        }
+      },
+      {
+        "id": "ATTR-002-V02",
+        "name": {
+          "bs": "normalna",
+          "en": "Normal"
+        }
+      },
+      {
+        "id": "ATTR-002-V03",
+        "name": {
+          "bs": "gusta",
+          "en": "Thick"
+        }
+      }
+    ],
+    "active": true
+  },
+  {
+    "id": "ATTR-003",
+    "name": {
+      "bs": "Trajanje",
+      "en": "Duration"
+    },
+    "type": "number",
+    "values": [],
+    "active": true
+  },
+  {
+    "id": "ATTR-004",
+    "name": {
+      "bs": "Dobna grupa",
+      "en": "Age group"
+    },
+    "type": "select",
+    "values": [
+      {
+        "id": "ATTR-004-V01",
+        "name": {
+          "bs": "Dijete",
+          "en": "Child"
+        }
+      },
+      {
+        "id": "ATTR-004-V02",
+        "name": {
+          "bs": "odrasla osoba",
+          "en": "Adult"
+        }
+      },
+      {
+        "id": "ATTR-004-V03",
+        "name": {
+          "bs": "senior",
+          "en": "Senior"
+        }
+      }
+    ],
+    "active": true
+  },
+  {
+    "id": "ATTR-005",
+    "name": {
+      "bs": "Regija tijela",
+      "en": "Body area"
+    },
+    "type": "select",
+    "values": [
+      {
+        "id": "ATTR-005-V01",
+        "name": {
+          "bs": "Lice",
+          "en": "Face"
+        }
+      },
+      {
+        "id": "ATTR-005-V02",
+        "name": {
+          "bs": "vrat",
+          "en": "Neck"
+        }
+      },
+      {
+        "id": "ATTR-005-V03",
+        "name": {
+          "bs": "pazuh",
+          "en": "Underarms"
+        }
+      },
+      {
+        "id": "ATTR-005-V04",
+        "name": {
+          "bs": "ruke",
+          "en": "Arms"
+        }
+      },
+      {
+        "id": "ATTR-005-V05",
+        "name": {
+          "bs": "noge",
+          "en": "Legs"
+        }
+      },
+      {
+        "id": "ATTR-005-V06",
+        "name": {
+          "bs": "leđa",
+          "en": "Back"
+        }
+      },
+      {
+        "id": "ATTR-005-V07",
+        "name": {
+          "bs": "prsa",
+          "en": "Chest"
+        }
+      },
+      {
+        "id": "ATTR-005-V08",
+        "name": {
+          "bs": "stomak",
+          "en": "Abdomen"
+        }
+      },
+      {
+        "id": "ATTR-005-V09",
+        "name": {
+          "bs": "bikini",
+          "en": "Bikini"
+        }
+      },
+      {
+        "id": "ATTR-005-V10",
+        "name": {
+          "bs": "cijelo tijelo",
+          "en": "Full body"
+        }
+      }
+    ],
+    "active": true
+  },
+  {
+    "id": "ATTR-006",
+    "name": {
+      "bs": "Dužina noktiju",
+      "en": "Nail length"
+    },
+    "type": "select",
+    "values": [
+      {
+        "id": "ATTR-006-V01",
+        "name": {
+          "bs": "Kratki",
+          "en": "Short"
+        }
+      },
+      {
+        "id": "ATTR-006-V02",
+        "name": {
+          "bs": "srednji",
+          "en": "Medium"
+        }
+      },
+      {
+        "id": "ATTR-006-V03",
+        "name": {
+          "bs": "dugi",
+          "en": "Long"
+        }
+      },
+      {
+        "id": "ATTR-006-V04",
+        "name": {
+          "bs": "ekstra dugi",
+          "en": "Extra long"
+        }
+      }
+    ],
+    "active": true
+  },
+  {
+    "id": "ATTR-007",
+    "name": {
+      "bs": "Kompleksnost",
+      "en": "Complexity"
+    },
+    "type": "select",
+    "values": [
+      {
+        "id": "ATTR-007-V01",
+        "name": {
+          "bs": "Jednostavna",
+          "en": "Simple"
+        }
+      },
+      {
+        "id": "ATTR-007-V02",
+        "name": {
+          "bs": "srednja",
+          "en": "Medium"
+        }
+      },
+      {
+        "id": "ATTR-007-V03",
+        "name": {
+          "bs": "kompleksna",
+          "en": "Complex"
+        }
+      }
+    ],
+    "active": true
+  },
+  {
+    "id": "ATTR-008",
+    "name": {
+      "bs": "Broj sedmica od prethodnog tretmana",
+      "en": "Weeks since previous treatment"
+    },
+    "type": "number",
+    "values": [],
+    "active": true
+  },
+  {
+    "id": "ATTR-009",
+    "name": {
+      "bs": "Veličina tetovaže",
+      "en": "Tattoo size"
+    },
+    "type": "select",
+    "values": [
+      {
+        "id": "ATTR-009-V01",
+        "name": {
+          "bs": "Mala",
+          "en": "Small"
+        }
+      },
+      {
+        "id": "ATTR-009-V02",
+        "name": {
+          "bs": "srednja",
+          "en": "Medium"
+        }
+      },
+      {
+        "id": "ATTR-009-V03",
+        "name": {
+          "bs": "velika",
+          "en": "Large"
+        }
+      }
+    ],
+    "active": true
+  },
+  {
+    "id": "ATTR-010",
+    "name": {
+      "bs": "Stil tetovaže",
+      "en": "Tattoo style"
+    },
+    "type": "select",
+    "values": [
+      {
+        "id": "ATTR-010-V01",
+        "name": {
+          "bs": "Fine Line",
+          "en": "Fine Line"
+        }
+      },
+      {
+        "id": "ATTR-010-V02",
+        "name": {
+          "bs": "Realism",
+          "en": "Realism"
+        }
+      },
+      {
+        "id": "ATTR-010-V03",
+        "name": {
+          "bs": "Traditional",
+          "en": "Traditional"
+        }
+      },
+      {
+        "id": "ATTR-010-V04",
+        "name": {
+          "bs": "Minimalist",
+          "en": "Minimalist"
+        }
+      },
+      {
+        "id": "ATTR-010-V05",
+        "name": {
+          "bs": "Black & Grey",
+          "en": "Black & Grey"
+        }
+      },
+      {
+        "id": "ATTR-010-V06",
+        "name": {
+          "bs": "Geometric",
+          "en": "Geometric"
+        }
+      },
+      {
+        "id": "ATTR-010-V07",
+        "name": {
+          "bs": "Dotwork",
+          "en": "Dotwork"
+        }
+      },
+      {
+        "id": "ATTR-010-V08",
+        "name": {
+          "bs": "Watercolor",
+          "en": "Watercolor"
+        }
+      },
+      {
+        "id": "ATTR-010-V09",
+        "name": {
+          "bs": "Tribal",
+          "en": "Tribal"
+        }
+      },
+      {
+        "id": "ATTR-010-V10",
+        "name": {
+          "bs": "Lettering",
+          "en": "Lettering"
+        }
+      }
+    ],
+    "active": true
+  },
+  {
+    "id": "ATTR-011",
+    "name": {
+      "bs": "Vrsta ljubimca",
+      "en": "Pet species"
+    },
+    "type": "select",
+    "values": [
+      {
+        "id": "ATTR-011-V01",
+        "name": {
+          "bs": "Pas",
+          "en": "Dog"
+        }
+      },
+      {
+        "id": "ATTR-011-V02",
+        "name": {
+          "bs": "mačka",
+          "en": "Cat"
+        }
+      },
+      {
+        "id": "ATTR-011-V03",
+        "name": {
+          "bs": "ostalo",
+          "en": "Other"
+        }
+      }
+    ],
+    "active": true
+  },
+  {
+    "id": "ATTR-012",
+    "name": {
+      "bs": "Veličina ljubimca",
+      "en": "Pet size"
+    },
+    "type": "select",
+    "values": [
+      {
+        "id": "ATTR-012-V01",
+        "name": {
+          "bs": "Mali",
+          "en": "Small"
+        }
+      },
+      {
+        "id": "ATTR-012-V02",
+        "name": {
+          "bs": "srednji",
+          "en": "Medium"
+        }
+      },
+      {
+        "id": "ATTR-012-V03",
+        "name": {
+          "bs": "veliki",
+          "en": "Large"
+        }
+      },
+      {
+        "id": "ATTR-012-V04",
+        "name": {
+          "bs": "ekstra veliki",
+          "en": "Extra large"
+        }
+      }
+    ],
+    "active": true
+  },
+  {
+    "id": "ATTR-013",
+    "name": {
+      "bs": "Težina ljubimca",
+      "en": "Pet weight"
+    },
+    "type": "number",
+    "values": [],
+    "active": true
+  },
+  {
+    "id": "ATTR-014",
+    "name": {
+      "bs": "Dužina dlake",
+      "en": "Coat length"
+    },
+    "type": "select",
+    "values": [
+      {
+        "id": "ATTR-014-V01",
+        "name": {
+          "bs": "Kratka",
+          "en": "Short"
+        }
+      },
+      {
+        "id": "ATTR-014-V02",
+        "name": {
+          "bs": "srednja",
+          "en": "Medium"
+        }
+      },
+      {
+        "id": "ATTR-014-V03",
+        "name": {
+          "bs": "duga",
+          "en": "Long"
+        }
+      }
+    ],
+    "active": true
+  },
+  {
+    "id": "ATTR-015",
+    "name": {
+      "bs": "Pasmina",
+      "en": "Breed"
+    },
+    "type": "select",
+    "values": [
+      {
+        "id": "ATTR-015-V01",
+        "name": {
+          "bs": "Labrador",
+          "en": "Labrador"
+        }
+      },
+      {
+        "id": "ATTR-015-V02",
+        "name": {
+          "bs": "Pudlica",
+          "en": "Poodle"
+        }
+      },
+      {
+        "id": "ATTR-015-V03",
+        "name": {
+          "bs": "Maltezer",
+          "en": "Maltese"
+        }
+      },
+      {
+        "id": "ATTR-015-V04",
+        "name": {
+          "bs": "Mješanac",
+          "en": "Mixed breed"
+        }
+      },
+      {
+        "id": "ATTR-015-V05",
+        "name": {
+          "bs": "Ostalo",
+          "en": "Other"
+        }
+      }
+    ],
+    "active": true
+  },
+  {
+    "id": "ATTR-016",
+    "name": {
+      "bs": "Tip vozila",
+      "en": "Vehicle type"
+    },
+    "type": "select",
+    "values": [
+      {
+        "id": "ATTR-016-V01",
+        "name": {
+          "bs": "Malo gradsko vozilo",
+          "en": "Small city car"
+        }
+      },
+      {
+        "id": "ATTR-016-V02",
+        "name": {
+          "bs": "limuzina",
+          "en": "Sedan"
+        }
+      },
+      {
+        "id": "ATTR-016-V03",
+        "name": {
+          "bs": "hatchback",
+          "en": "Hatchback"
+        }
+      },
+      {
+        "id": "ATTR-016-V04",
+        "name": {
+          "bs": "karavan",
+          "en": "Estate"
+        }
+      },
+      {
+        "id": "ATTR-016-V05",
+        "name": {
+          "bs": "SUV",
+          "en": "SUV"
+        }
+      },
+      {
+        "id": "ATTR-016-V06",
+        "name": {
+          "bs": "kombi",
+          "en": "Van"
+        }
+      },
+      {
+        "id": "ATTR-016-V07",
+        "name": {
+          "bs": "motocikl",
+          "en": "Motorcycle"
+        }
+      },
+      {
+        "id": "ATTR-016-V08",
+        "name": {
+          "bs": "kamper",
+          "en": "Camper van"
+        }
+      }
+    ],
+    "active": true
+  },
+  {
+    "id": "ATTR-017",
+    "name": {
+      "bs": "Stanje vozila",
+      "en": "Vehicle condition"
+    },
+    "type": "select",
+    "values": [
+      {
+        "id": "ATTR-017-V01",
+        "name": {
+          "bs": "Standardno",
+          "en": "Standard"
+        }
+      },
+      {
+        "id": "ATTR-017-V02",
+        "name": {
+          "bs": "zaprljano",
+          "en": "Dirty"
+        }
+      },
+      {
+        "id": "ATTR-017-V03",
+        "name": {
+          "bs": "izrazito zaprljano",
+          "en": "Heavily soiled"
+        }
+      }
+    ],
+    "active": true
+  },
+  {
+    "id": "ATTR-018",
+    "name": {
+      "bs": "Broj faza poliranja",
+      "en": "Polishing stages"
+    },
+    "type": "select",
+    "values": [
+      {
+        "id": "ATTR-018-V01",
+        "name": {
+          "bs": "Jednostepeno",
+          "en": "Single stage"
+        }
+      },
+      {
+        "id": "ATTR-018-V02",
+        "name": {
+          "bs": "dvostepeno",
+          "en": "Two stage"
+        }
+      },
+      {
+        "id": "ATTR-018-V03",
+        "name": {
+          "bs": "višestepeno",
+          "en": "Multiple stages"
+        }
+      }
+    ],
+    "active": true
+  },
+  {
+    "id": "ATTR-019",
+    "name": {
+      "bs": "Lokacija usluge",
+      "en": "Service location"
+    },
+    "type": "select",
+    "values": [
+      {
+        "id": "ATTR-019-V01",
+        "name": {
+          "bs": "Poslovni objekat",
+          "en": "At the business"
+        }
+      },
+      {
+        "id": "ATTR-019-V02",
+        "name": {
+          "bs": "adresa klijenta",
+          "en": "Customer address"
+        }
+      },
+      {
+        "id": "ATTR-019-V03",
+        "name": {
+          "bs": "online",
+          "en": "Online"
+        }
+      }
+    ],
+    "active": true
+  },
+  {
+    "id": "ATTR-020",
+    "name": {
+      "bs": "Tip termina",
+      "en": "Appointment type"
+    },
+    "type": "select",
+    "values": [
+      {
+        "id": "ATTR-020-V01",
+        "name": {
+          "bs": "Individualni",
+          "en": "Individual"
+        }
+      },
+      {
+        "id": "ATTR-020-V02",
+        "name": {
+          "bs": "grupni",
+          "en": "Group"
+        }
+      }
+    ],
+    "active": true
+  },
+  {
+    "id": "ATTR-021",
+    "name": {
+      "bs": "Pozicija piercinga",
+      "en": "Piercing placement"
+    },
+    "type": "select",
+    "values": [
+      {
+        "id": "ATTR-021-V01",
+        "name": {
+          "bs": "Lobe",
+          "en": "Lobe"
+        }
+      },
+      {
+        "id": "ATTR-021-V02",
+        "name": {
+          "bs": "Helix",
+          "en": "Helix"
+        }
+      },
+      {
+        "id": "ATTR-021-V03",
+        "name": {
+          "bs": "Tragus",
+          "en": "Tragus"
+        }
+      },
+      {
+        "id": "ATTR-021-V04",
+        "name": {
+          "bs": "Daith",
+          "en": "Daith"
+        }
+      },
+      {
+        "id": "ATTR-021-V05",
+        "name": {
+          "bs": "Rook",
+          "en": "Rook"
+        }
+      },
+      {
+        "id": "ATTR-021-V06",
+        "name": {
+          "bs": "Industrial",
+          "en": "Industrial"
+        }
+      },
+      {
+        "id": "ATTR-021-V07",
+        "name": {
+          "bs": "Conch",
+          "en": "Conch"
+        }
+      },
+      {
+        "id": "ATTR-021-V08",
+        "name": {
+          "bs": "nos",
+          "en": "Nose"
+        }
+      },
+      {
+        "id": "ATTR-021-V09",
+        "name": {
+          "bs": "Septum",
+          "en": "Septum"
+        }
+      },
+      {
+        "id": "ATTR-021-V10",
+        "name": {
+          "bs": "obrva",
+          "en": "Eyebrow"
+        }
+      },
+      {
+        "id": "ATTR-021-V11",
+        "name": {
+          "bs": "usna",
+          "en": "Lip"
+        }
+      },
+      {
+        "id": "ATTR-021-V12",
+        "name": {
+          "bs": "jezik",
+          "en": "Tongue"
+        }
+      },
+      {
+        "id": "ATTR-021-V13",
+        "name": {
+          "bs": "pupak",
+          "en": "Navel"
+        }
+      }
+    ],
+    "active": true
+  },
+  {
+    "id": "ATTR-022",
+    "name": {
+      "bs": "Način naplate",
+      "en": "Pricing method"
+    },
+    "type": "select",
+    "values": [
+      {
+        "id": "ATTR-022-V01",
+        "name": {
+          "bs": "Po terminu",
+          "en": "Per appointment"
+        }
+      },
+      {
+        "id": "ATTR-022-V02",
+        "name": {
+          "bs": "po minuti",
+          "en": "Per minute"
+        }
+      },
+      {
+        "id": "ATTR-022-V03",
+        "name": {
+          "bs": "po satu",
+          "en": "Per hour"
+        }
+      },
+      {
+        "id": "ATTR-022-V04",
+        "name": {
+          "bs": "po jedinici",
+          "en": "Per unit"
+        }
+      }
+    ],
+    "active": true
+  },
+  {
+    "id": "ATTR-023",
+    "name": {
+      "bs": "Veličina regije tijela",
+      "en": "Treatment area size"
+    },
+    "type": "select",
+    "values": [
+      {
+        "id": "ATTR-023-V01",
+        "name": {
+          "bs": "Parcijalna",
+          "en": "Partial"
+        }
+      },
+      {
+        "id": "ATTR-023-V02",
+        "name": {
+          "bs": "kompletna",
+          "en": "Full"
+        }
+      }
+    ],
+    "active": true
+  }
+]

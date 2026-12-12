@@ -1,0 +1,51 @@
+const fs=require('node:fs'),vm=require('node:vm'),path=require('node:path');
+process.chdir(path.resolve(__dirname,'..'));
+eval(fs.readFileSync('tests/check-tefer.cjs','utf8').split('vm.runInContext(`')[0].replace('const ctx=','global.ctx='));
+vm.runInContext(`
+toast=()=>{};let checks=0;const check=(v,m)=>{if(!v)throw Error(m);checks++;console.log('PASS',m)};
+check(['Sarajevo','Tuzla','Mostar','Zenica','Banja Luka'].every(city=>state.venues.some(v=>v.city===city&&v.status==='Active')),'Active demo businesses in all five cities');
+check(state.venues.length===16&&state.services.length>30,'Expanded business types and service offerings');
+check(state.venues.filter(v=>v.id.startsWith('v20')||v.id==='v210').every(v=>state.promotions.some(p=>p.venue===v.id)),'New businesses have service promotions');
+const oldCount=state.venues.length;seedOperations();check(state.venues.length===oldCount,'Additive demo migration is idempotent');
+state.bookings=[];state.notifications=[];state.changeLog=[];role='customer';businessId='v1';const s=service('s1'),s2=service('s3'),v=venue('v1');s.staffIds=['t1','t2'];s2.staffIds=['t1','t2'];
+journalBaseline=journalProjection();draft={venue:'v1',items:[newSelection('s1','t1'),newSelection('s3','t2')],date:nextOpenDate('v1',4),time:'09:00',benefit:'offer'};rescheduleId=null;confirmBooking();let b=state.bookings.at(-1);
+check(b.status==='Pending'&&Object.keys(b.approvals.professionals).length===2,'Online multi-service visit requests business and each professional approval');
+check(state.changeLog.filter(e=>e.entity==='booking'&&e.entityId===b.id).length===1,'Creation generates one booking change record');
+check(['admin:platform','business:v1','professional:t1','professional:t2','customer:self'].every(key=>state.notifications.some(n=>n.bookingId===b.id&&n.recipients.includes(key))),'Booking notifications reach all participating roles');
+check(!canScheduleLines(bookingItems(b),b.date,b.time,'v1'),'Pending requests reserve staff time');
+role='business';businessId='v2';check(!decideVisit(b.id,'accept').ok,'Another business cannot accept the request');businessId='v1';check(decideVisit(b.id,'accept').ok&&b.status==='Pending','Business acceptance alone does not confirm all professionals');
+role='professional';professionalId='t1';check(decideVisit(b.id,'accept').ok&&b.status==='Pending','First professional acceptance waits for remaining professional');
+check(!decideVisit(b.id,'accept').ok,'Repeated acceptance does not replay a decision');professionalId='t2';check(decideVisit(b.id,'accept').ok&&b.status==='Confirmed','Final professional acceptance confirms visit');
+const initialBalance=balance('v1'),initialVisits=clientStats('self','v1').visits;role='customer';handleAction('complete',{dataset:{id:b.id}});check(b.status==='Confirmed','Customer cannot complete own appointment');
+role='business';businessId='v1';handleAction('complete',{dataset:{id:b.id}});check(b.status==='Completed'&&balance('v1')===initialBalance+1&&clientStats('self','v1').visits===initialVisits+1,'Completion updates visits and stamps once');
+check(clientStats('self','v2').visits===0,'Client visit counts stay isolated by business');
+role='customer';draft={venue:'v1',items:[newSelection('s1','t1')],date:nextOpenDate('v1',5),time:'10:00',benefit:'code',code:'ZIMA10'};const used=state.codes[0].used;confirmBooking();b=state.bookings.at(-1);check(state.codes[0].used===used+1,'Pending code booking reserves one code use');
+role='professional';professionalId='t1';check(!decideVisit(b.id,'decline','').ok,'Decline requires a reason');check(decideVisit(b.id,'decline','Not available').ok&&b.status==='Declined'&&state.codes[0].used===used,'Decline restores code usage and records reason');
+check(canScheduleLines(bookingItems(b),b.date,b.time,'v1'),'Decline releases reserved time');check(!decideVisit(b.id,'decline','Again').ok&&state.codes[0].used===used,'Decline cannot restore benefits twice');
+role='customer';draft={venue:'v1',items:[newSelection('s1','t1')],date:nextOpenDate('v1',6),time:'10:00',benefit:'offer'};confirmBooking();b=state.bookings.at(-1);const revision=b.revision;role='admin';decideVisit(b.id,'accept');const snap=JSON.stringify(b.items);role='customer';rescheduleId=b.id;draft={venue:b.venue,date:nextOpenDate('v1',8),time:'12:00',snapshots:deepCopy(b.items)};confirmBooking();check(b.status==='Pending'&&b.revision>revision&&JSON.stringify(b.items)===snap,'Reschedule resets approval and retains pricing snapshots');
+role='admin';decideVisit(b.id,'accept');check(b.status==='Confirmed','Admin can explicitly confirm every participant');
+role='business';businessId='v1';const customer=state.clients.find(c=>c.id==='self');const baseMissed=clientStats('self','v1').noShows;
+for(let i=0;i<2;i++){const x={...deepCopy(b),id:'miss-'+i,status:'Confirmed',date:nextOpenDate('v1',10+i)};state.bookings.push(x);handleAction('no-show',{dataset:{id:x.id}});}
+check(clientStats('self','v1').noShows===baseMissed+2&&customer.blockedVenues.includes('v1'),'No-show threshold blocks only that business');check(!customer.blockedVenues.includes('v2'),'No-show block does not spread to another business');
+check(clientsPage().includes('Telefon')&&clientsPage().includes('Nedolasci')&&clientsPage().includes('Pečati'),'Client directory exposes requested columns');
+const journalCount=state.changeLog.length;save();save();check(state.changeLog.length===journalCount,'Saving unchanged data creates no duplicate activity');
+const offer=service('s11');offer.price+=1;save();check(state.changeLog.some(e=>e.entityId===offer.id&&e.fields.includes('price')),'Configuration edits automatically record changed fields');
+state.services.push({...deepCopy(offer),id:'removal-test'});save();state.services=state.services.filter(s=>s.id!=='removal-test');save();check(state.changeLog.some(e=>e.entityId==='removal-test'&&e.action==='Removed'),'Entity removals appear in the activity log');
+role='professional';professionalId='team-v2';check(!scopedNotifications().some(n=>n.bookingId===b.id),'Unassigned professionals do not see another booking notifications');
+professionalId='t1';const unread=scopedNotifications().filter(n=>!n.readBy.includes(actorKey())).length;handleAction('notifications-read-all',{dataset:{}});check(unread>0&&scopedNotifications().every(n=>n.readBy.includes(actorKey())),'Notification read state persists per recipient');role='customer';check(scopedNotifications().some(n=>!n.readBy.includes(actorKey())),'Professional reading does not clear customer unread state');
+role='business';businessId='v1';for(const mode of ['day','week','month']){calendarMode=mode;calDate='2026-12-31';check(calendar().includes('calendar-toolbar')&&calendarDates().length===({day:1,week:7,month:42})[mode],'Calendar renders '+mode+' with correct range');}
+calendarMode='month';handleAction('calendar-next',{dataset:{}});check(calDate==='2027-01-01','Month navigation crosses the year boundary');
+check(calendarVisitButton(b).includes('data-id="'+b.id+'"'),'Every session button targets its own booking options');
+check(notificationsPage().length>100&&changeLogPage().includes('Preuzmi JSON'),'Notification and activity screens render');
+state.bookings.push({...deepCopy(b),id:'pending-tab-test',status:'Pending',mine:true});role='customer';bookingTab='Past & cancelled';check(!myBookings().includes('data-id="pending-tab-test"'),'Pending requests do not appear in past appointments');save();check(JSON.parse(localStorage.getItem('tefer-demo-v1')).notifications.length===state.notifications.length,'Notifications serialize with browser state');
+role='admin';handleAction('confirm-reset',{dataset:{}});check(state.venues.length===16&&new Set(state.venues.map(v=>v.id)).size===16,'Reset recreates complete unique demo businesses');check(state.changeLog.length===0&&state.notifications.length===0,'Explicit demo reset clears local activity and notifications');
+role='business';businessId='v1';const template=deepCopy(state.bookings[0]);const needsOwner={...deepCopy(template),id:'pending-owner-fixture',client:'Needs Owner Fixture',status:'Pending',date:nextOpenDate('v1',8),approvals:{business:{status:'Pending'},professionals:{t1:{status:'Pending'}}}};const waitsForPro={...deepCopy(template),id:'pending-pro-fixture',client:'Waits Professional Fixture',status:'Pending',date:nextOpenDate('v1',2),approvals:{business:{status:'Accepted'},professionals:{t1:{status:'Pending'}}}};const otherShop={...deepCopy(needsOwner),id:'other-shop-pending',venue:'v2',client:'Other Shop Fixture'};state.bookings.push(waitsForPro,needsOwner,otherShop);
+check(pendingBusinessVisits().length===2&&pendingBusinessVisits()[0].id===needsOwner.id,'Pending queue scopes by business and prioritizes its required response');
+let html=workspaceShell(appointments());check(html.includes('Appointments · 2 čeka potvrdu')&&html.includes('pending-nav-badge'),'Business appointments menu displays its pending count');
+bookingFilter='Confirmed';listQuery='Unmatched search';html=appointments();check(html.includes(needsOwner.client)&&html.indexOf('pending-appointments-title')<html.indexOf('class="toolbar"'),'Pending requests stay pinned above ordinary filters');
+check((html.match(/Needs Owner Fixture/g)||[]).length===1&&html.includes('Čeka potvrdu profesionalaca'),'Pending section shows each request once and distinguishes professional approval');
+businessId='v2';html=workspaceShell(appointments());check(html.includes('Appointments · 1 čeka potvrdu')&&!html.includes(needsOwner.client),'Switching business updates badge and queue without exposing another business request');
+businessId='v1';needsOwner.status='Confirmed';check(pendingBusinessVisits().length===1,'Confirmed appointment leaves the pending count');waitsForPro.status='Cancelled';html=workspaceShell(appointments());check(pendingBusinessVisits().length===0&&!html.includes('pending-nav-badge')&&!html.includes('pending-appointments-title'),'Badge and pending section disappear when the business has no pending requests');
+console.log('Operations checks:',checks);
+`,ctx);
+

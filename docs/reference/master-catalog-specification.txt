@@ -1,0 +1,239 @@
+# TEFTER.BA – Master Service Catalog
+
+Implement a centralized Master Service Catalog for the Tefter.ba appointment booking platform.
+
+## Project context
+
+The current project is a functional frontend prototype used to validate the platform's structure, features, business logic and user experience before production development.
+
+Technology restrictions:
+
+- HTML5
+- Vanilla CSS
+- Vanilla JavaScript
+- SVG
+- JSON
+- LocalStorage
+
+Do not introduce React, Vue, Angular, backend services, databases or external frameworks.
+
+Review the existing project structure and design system before implementing any changes. Preserve existing functionality.
+
+## 1. Catalog hierarchy
+
+Implement the following hierarchy:
+
+Category → Subcategory → Master Service → Service Variants
+
+Use the provided list of 13 categories, their subcategories and standardized services as the initial catalog.
+
+Every category, subcategory and master service must have a unique and permanent ID.
+
+Master Service IDs must remain unchanged even if their names, translations or category assignments are updated.
+
+## 2. Single source of truth
+
+The Master Service Catalog must be the single source of truth for standardized services across the platform.
+
+Do not allow business owners to independently create new standardized services.
+
+Different commercial names, translations, spelling variations and synonyms must not create duplicate Master Services.
+
+Implement a service alias system that maps alternative names to the correct Master Service ID.
+
+A Master Service may be referenced by multiple categories or subcategories when relevant, but it must not be duplicated.
+
+## 3. Business Service Catalog
+
+Allow business owners to select services from the Master Service Catalog and configure their own:
+
+- Commercial display name
+- Description
+- Price
+- Pricing type
+- Duration
+- Preparation and cleanup time
+- Service variants
+- Optional add-ons
+- Assigned employees
+- Required resources
+- Images
+- Online booking availability
+- Service location
+- Active or inactive status
+
+Every Business Service must reference a valid Master Service ID.
+
+Changing the commercial display name must never change the underlying Master Service ID.
+
+## 4. Service attributes and variants
+
+Implement reusable, standardized service attributes.
+
+Examples include hair length, hair density, massage duration, body area, nail length, vehicle type, pet size, pet breed, tattoo size and tattoo style.
+
+Each Master Service must define which attributes are applicable.
+
+Business owners must be able to configure different prices and durations for each service variant.
+
+Do not create separate Master Services for variations that can be represented through attributes.
+
+## 5. Platform Admin Panel
+
+Create a dedicated Master Service Catalog section in the Platform Admin Panel.
+
+Include:
+
+- Category management
+- Subcategory management
+- Master Service management
+- Service attribute management
+- Service alias management
+- Duplicate detection
+- Service merge functionality
+- New service requests
+- Active and inactive services
+- Catalog search and filtering
+- Catalog change history
+- JSON import and export
+
+Only platform administrators can create, modify, approve, merge or deactivate Master Services.
+
+Do not permanently delete Master Services that are referenced by existing bookings or historical records.
+
+When merging duplicate services, retain historical records and map deprecated IDs to the canonical Master Service ID.
+
+## 6. Business Dashboard
+
+Create a Service Management section where business owners can browse categories, search the Master Service Catalog, select services and configure their Business Service Catalog.
+
+Allow businesses to select services from multiple categories.
+
+If a required service does not exist, allow the business owner to submit a new service request.
+
+Service request statuses:
+
+- Pending
+- Under Review
+- Approved
+- Rejected
+- Merged with Existing Service
+
+Prevent the creation of duplicate Master Services during the approval process.
+
+## 7. Customer Marketplace
+
+Allow customers to discover businesses using standardized service categories, subcategories and Master Services.
+
+Support searching by standardized names, commercial names, aliases and translations.
+
+Search results must resolve to the correct Master Service ID.
+
+Include filters for location, price, availability, rating and applicable service attributes.
+
+## 8. Booking data
+
+Every booking must store:
+
+- Booking ID
+- Business ID
+- Business Service ID
+- Master Service ID
+- Selected service variant
+- Selected service attributes
+- Employee ID
+- Booking date and time
+- Booking status
+- Final price
+- Currency
+- Service duration
+- Historical service name
+- Category and subcategory at the time of booking
+
+Preserve historical booking information when services are renamed, repriced, deactivated or merged.
+
+## 9. Analytics and reporting
+
+Implement a Service Analytics section in the Platform Admin Panel.
+
+All service-level reporting must aggregate data using the permanent Master Service ID and canonical ID mapping, never the commercial display name.
+
+Include:
+
+- Total bookings per service
+- Completed bookings per service
+- Cancelled bookings per service
+- No-show bookings
+- Revenue from completed bookings
+- Average service price
+- Average service duration
+- Number of businesses offering each service
+- Most popular services
+- Most popular categories
+- Monthly growth
+- Category and subcategory performance
+- Service performance by city
+- Service performance by business
+
+Support filtering by date range, category, subcategory, Master Service, city, business and booking status.
+
+## 10. Localization
+
+Support Bosnian and English names for categories, subcategories, services and attributes.
+
+Bosnian must be the default customer-facing language.
+
+Search must support Bosnian characters and their non-diacritic equivalents.
+
+For example:
+
+- Šišanje / Sisanje
+- Čišćenje / Ciscenje
+- Muško / Musko
+
+These variations must resolve to the same Master Service ID.
+
+## 11. Data files
+
+Create and maintain the following JSON files:
+
+- categories.json
+- subcategories.json
+- services.json
+- service-attributes.json
+- service-aliases.json
+- business-services.json
+- service-requests.json
+
+Use JSON as the initial seed data and LocalStorage for prototype modifications and persistence.
+
+Implement functionality to reset prototype data to its original state.
+
+## 12. Documentation
+
+Create docs/MASTER_SERVICE_CATALOG.md.
+
+Document:
+
+- Catalog architecture
+- Data models
+- ID conventions
+- Service relationships
+- Service attributes
+- Business Service configuration
+- Service approval workflow
+- Duplicate prevention
+- Service merging
+- Historical data preservation
+- Analytics aggregation logic
+- Future database migration considerations
+
+## 13. Acceptance criteria
+
+The implementation is successful when two different businesses can offer the same standardized service under different commercial names and prices, while the Platform Admin Panel correctly aggregates both businesses' bookings under one Master Service ID.
+
+All prototype functionality must be interactive and testable.
+
+Do not create placeholder buttons without functionality.
+
+Before implementation, review the existing repository and prepare an implementation plan. Identify potential conflicts with existing components and avoid unnecessary changes to unrelated functionality.

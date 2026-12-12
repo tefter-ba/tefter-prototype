@@ -1,0 +1,36 @@
+PASS Report accepts dates inside the three-month window
+PASS Report rejects dates before three months
+PASS Report rejects future dates
+PASS Report rejects a reversed range
+PASS Date validation and month subtraction handle short months
+PASS Income uses completed final amounts only and excludes other business/currency
+PASS Visit counts distinguish no-shows, pending, cancelled and declined
+PASS New platform clients exclude returning clients and known opening-history visits
+PASS Ratings use visible in-range reviews for the selected business
+PASS Realized discounts preserve funding source and exclude reservations
+PASS Daily report includes days with no activity
+PASS Daily and source revenue reconcile exactly
+PASS Service and team line allocations reconcile to visit income
+PASS Multi-service visits count once but retain service-line counts
+PASS Heatmap counts one start per visit
+PASS Weekday averages divide by all calendar occurrences, including empty days
+PASS Promo-code statistics distinguish completed and reserved uses
+PASS Recorded promo snapshot survives later code edits
+PASS Currencies are reported separately without conversion
+PASS Overlapping professional intervals are unioned rather than counted twice
+PASS Completed service-line offsets contribute to assigned professional occupancy
+PASS Capacity counts opening hours on Mon–Sat only
+PASS Capacity respects recorded membership dates
+PASS Source filter applies to visits, money and linked feedback
+PASS Illustrative three-month data is populated and isolated from saved state
+PASS Illustrative data produces income and promo report sections
+PASS Comparison does not extend beyond the allowed history
+PASS Comparison uses the immediately preceding equal-length period
+PASS Growth avoids dividing by zero
+PASS Service allocation preserves the final cent
+PASS Empty reports show zero income and unavailable rating
+PASS CSV text escapes spreadsheet formulas
+PASS CSV includes financial, promo and heatmap details with explicit cent units
+PASS Dashboard exposes the requested detailed panels and example label
+PASS Dashboard contains no invalid numeric output
+Detailed business report checks: 35

@@ -1,0 +1,1118 @@
+[
+  {
+    "id": "CAT-01-01",
+    "categoryId": "CAT-01",
+    "name": {
+      "bs": "Šišanje",
+      "en": "Haircut"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-01-02",
+    "categoryId": "CAT-01",
+    "name": {
+      "bs": "Brada i brijanje",
+      "en": "Beard and shaving"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-01-03",
+    "categoryId": "CAT-01",
+    "name": {
+      "bs": "Kombinovane usluge",
+      "en": "Combined services"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-01-04",
+    "categoryId": "CAT-01",
+    "name": {
+      "bs": "Stilizovanje kose",
+      "en": "Hair styling"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-01-05",
+    "categoryId": "CAT-01",
+    "name": {
+      "bs": "Farbanje",
+      "en": "Colouring"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-01-06",
+    "categoryId": "CAT-01",
+    "name": {
+      "bs": "Njega kose i brade",
+      "en": "Care hair and beard"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-01-07",
+    "categoryId": "CAT-01",
+    "name": {
+      "bs": "Dječije šišanje",
+      "en": "Children’s haircut"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-01-08",
+    "categoryId": "CAT-01",
+    "name": {
+      "bs": "Dodatne usluge",
+      "en": "Additional services"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-02-01",
+    "categoryId": "CAT-02",
+    "name": {
+      "bs": "Šišanje",
+      "en": "Haircut"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-02-02",
+    "categoryId": "CAT-02",
+    "name": {
+      "bs": "Feniranje",
+      "en": "Blow dry"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-02-03",
+    "categoryId": "CAT-02",
+    "name": {
+      "bs": "Farbanje",
+      "en": "Colouring"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-02-04",
+    "categoryId": "CAT-02",
+    "name": {
+      "bs": "Pramenovi",
+      "en": "Highlights"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-02-05",
+    "categoryId": "CAT-02",
+    "name": {
+      "bs": "Frizure",
+      "en": "Frizure"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-02-06",
+    "categoryId": "CAT-02",
+    "name": {
+      "bs": "Tretmani kose",
+      "en": "Treatments hair"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-02-07",
+    "categoryId": "CAT-02",
+    "name": {
+      "bs": "Ekstenzije",
+      "en": "Extensions"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-02-08",
+    "categoryId": "CAT-02",
+    "name": {
+      "bs": "Trajno oblikovanje",
+      "en": "Permanent oblikovanje"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-02-09",
+    "categoryId": "CAT-02",
+    "name": {
+      "bs": "Dječije frizure",
+      "en": "Children’s hairstyles"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-02-10",
+    "categoryId": "CAT-02",
+    "name": {
+      "bs": "Konsultacije",
+      "en": "Consultation"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-03-01",
+    "categoryId": "CAT-03",
+    "name": {
+      "bs": "Manikir",
+      "en": "Manikir"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-03-02",
+    "categoryId": "CAT-03",
+    "name": {
+      "bs": "Lakiranje noktiju",
+      "en": "Polish appfacialtion nails"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-03-03",
+    "categoryId": "CAT-03",
+    "name": {
+      "bs": "Nadogradnja noktiju",
+      "en": "Extensions nails"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-03-04",
+    "categoryId": "CAT-03",
+    "name": {
+      "bs": "Korekcija noktiju",
+      "en": "Correction nails"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-03-05",
+    "categoryId": "CAT-03",
+    "name": {
+      "bs": "Nail Art",
+      "en": "Nail Art"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-03-06",
+    "categoryId": "CAT-03",
+    "name": {
+      "bs": "Uklanjanje materijala",
+      "en": "Removal product"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-03-07",
+    "categoryId": "CAT-03",
+    "name": {
+      "bs": "Pedikir",
+      "en": "Pedikir"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-03-08",
+    "categoryId": "CAT-03",
+    "name": {
+      "bs": "Njega stopala",
+      "en": "Care feet"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-03-09",
+    "categoryId": "CAT-03",
+    "name": {
+      "bs": "Lakiranje noktiju na nogama",
+      "en": "Polish appfacialtion nails on feet"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-03-10",
+    "categoryId": "CAT-03",
+    "name": {
+      "bs": "Njega ruku",
+      "en": "Hand care"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-04-01",
+    "categoryId": "CAT-04",
+    "name": {
+      "bs": "Relaksacijske masaže",
+      "en": "Relaksacijske massage"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-04-02",
+    "categoryId": "CAT-04",
+    "name": {
+      "bs": "Sportske masaže",
+      "en": "Sports massage"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-04-03",
+    "categoryId": "CAT-04",
+    "name": {
+      "bs": "Terapeutske masaže",
+      "en": "Terapeutske massage"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-04-04",
+    "categoryId": "CAT-04",
+    "name": {
+      "bs": "Parcijalne masaže",
+      "en": "Partial massage"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-04-05",
+    "categoryId": "CAT-04",
+    "name": {
+      "bs": "Tradicionalne masaže",
+      "en": "Traditional massage"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-04-06",
+    "categoryId": "CAT-04",
+    "name": {
+      "bs": "Spa masaže",
+      "en": "Spa massage"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-04-07",
+    "categoryId": "CAT-04",
+    "name": {
+      "bs": "Limfna drenaža",
+      "en": "Lymphatic drainage"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-04-08",
+    "categoryId": "CAT-04",
+    "name": {
+      "bs": "Anticelulitne masaže",
+      "en": "Anti-cellulite massage"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-04-09",
+    "categoryId": "CAT-04",
+    "name": {
+      "bs": "Specijalne masaže",
+      "en": "Special massage"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-05-01",
+    "categoryId": "CAT-05",
+    "name": {
+      "bs": "Oblikovanje obrva",
+      "en": "Oblikovanje brows"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-05-02",
+    "categoryId": "CAT-05",
+    "name": {
+      "bs": "Farbanje obrva",
+      "en": "Brow tint"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-05-03",
+    "categoryId": "CAT-05",
+    "name": {
+      "bs": "Laminacija obrva",
+      "en": "Laminacija brows"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-05-04",
+    "categoryId": "CAT-05",
+    "name": {
+      "bs": "Trajna šminka obrva",
+      "en": "Permanent makeup brows"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-05-05",
+    "categoryId": "CAT-05",
+    "name": {
+      "bs": "Korekcija trajne šminke",
+      "en": "Permanent makeup correction"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-05-06",
+    "categoryId": "CAT-05",
+    "name": {
+      "bs": "Nadogradnja trepavica",
+      "en": "Extensions lashes"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-05-07",
+    "categoryId": "CAT-05",
+    "name": {
+      "bs": "Korekcija trepavica",
+      "en": "Correction lashes"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-05-08",
+    "categoryId": "CAT-05",
+    "name": {
+      "bs": "Njega prirodnih trepavica",
+      "en": "Care natural lashes"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-05-09",
+    "categoryId": "CAT-05",
+    "name": {
+      "bs": "Uklanjanje trepavica",
+      "en": "Removal lashes"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-06-01",
+    "categoryId": "CAT-06",
+    "name": {
+      "bs": "Čišćenje lica",
+      "en": "Cleaning facial"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-06-02",
+    "categoryId": "CAT-06",
+    "name": {
+      "bs": "Hidratacija kože",
+      "en": "Hydration skin"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-06-03",
+    "categoryId": "CAT-06",
+    "name": {
+      "bs": "Anti-age tretmani",
+      "en": "Anti-age treatments"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-06-04",
+    "categoryId": "CAT-06",
+    "name": {
+      "bs": "Problematična koža",
+      "en": "Problem skin"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-06-05",
+    "categoryId": "CAT-06",
+    "name": {
+      "bs": "Piling lica",
+      "en": "Exfoliation facial"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-06-06",
+    "categoryId": "CAT-06",
+    "name": {
+      "bs": "Aparativni tretmani",
+      "en": "Aparativni treatments"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-06-07",
+    "categoryId": "CAT-06",
+    "name": {
+      "bs": "Pigmentacija",
+      "en": "Pigmentcija"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-06-08",
+    "categoryId": "CAT-06",
+    "name": {
+      "bs": "Njega lica",
+      "en": "Care facial"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-06-09",
+    "categoryId": "CAT-06",
+    "name": {
+      "bs": "Konsultacije",
+      "en": "Consultation"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-07-01",
+    "categoryId": "CAT-07",
+    "name": {
+      "bs": "Dnevna šminka",
+      "en": "Daytime makeup"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-07-02",
+    "categoryId": "CAT-07",
+    "name": {
+      "bs": "Večernja šminka",
+      "en": "Evening makeup"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-07-03",
+    "categoryId": "CAT-07",
+    "name": {
+      "bs": "Svečana šminka",
+      "en": "Occasion makeup"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-07-04",
+    "categoryId": "CAT-07",
+    "name": {
+      "bs": "Svadbena šminka",
+      "en": "Svadbena makeup"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-07-05",
+    "categoryId": "CAT-07",
+    "name": {
+      "bs": "Profesionalna šminka",
+      "en": "Profesionalna makeup"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-07-06",
+    "categoryId": "CAT-07",
+    "name": {
+      "bs": "Kreativna šminka",
+      "en": "Kreativna makeup"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-07-07",
+    "categoryId": "CAT-07",
+    "name": {
+      "bs": "Trajna šminka",
+      "en": "Permanent makeup"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-07-08",
+    "categoryId": "CAT-07",
+    "name": {
+      "bs": "Edukacija",
+      "en": "Edukacija"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-07-09",
+    "categoryId": "CAT-07",
+    "name": {
+      "bs": "Dodatne usluge",
+      "en": "Additional services"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-08-01",
+    "categoryId": "CAT-08",
+    "name": {
+      "bs": "Horizontalni solarij",
+      "en": "Horizontal sunbed"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-08-02",
+    "categoryId": "CAT-08",
+    "name": {
+      "bs": "Vertikalni solarij",
+      "en": "Vertical sunbed"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-08-03",
+    "categoryId": "CAT-08",
+    "name": {
+      "bs": "Spray Tan",
+      "en": "Spray Tan"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-08-04",
+    "categoryId": "CAT-08",
+    "name": {
+      "bs": "Samopotamnjivanje",
+      "en": "Samopotamnjivanje"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-08-05",
+    "categoryId": "CAT-08",
+    "name": {
+      "bs": "Konsultacije",
+      "en": "Consultation"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-09-01",
+    "categoryId": "CAT-09",
+    "name": {
+      "bs": "Depilacija voskom",
+      "en": "Hair removal wax"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-09-02",
+    "categoryId": "CAT-09",
+    "name": {
+      "bs": "Šećerna depilacija",
+      "en": "Sugaring"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-09-03",
+    "categoryId": "CAT-09",
+    "name": {
+      "bs": "Laserska epilacija",
+      "en": "Laser epilation"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-09-04",
+    "categoryId": "CAT-09",
+    "name": {
+      "bs": "IPL epilacija",
+      "en": "IPL epilation"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-09-05",
+    "categoryId": "CAT-09",
+    "name": {
+      "bs": "Oblikovanje tijela",
+      "en": "Oblikovanje body"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-09-06",
+    "categoryId": "CAT-09",
+    "name": {
+      "bs": "Anticelulitni tretmani",
+      "en": "Anticelulitni treatments"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-09-07",
+    "categoryId": "CAT-09",
+    "name": {
+      "bs": "Aparativna limfna drenaža",
+      "en": "Device-assisted lymphatic drainage"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-09-08",
+    "categoryId": "CAT-09",
+    "name": {
+      "bs": "Njega tijela",
+      "en": "Care body"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-09-09",
+    "categoryId": "CAT-09",
+    "name": {
+      "bs": "Njega leđa",
+      "en": "Care back"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-09-10",
+    "categoryId": "CAT-09",
+    "name": {
+      "bs": "Spa i wellness",
+      "en": "Spa and wellness"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-09-11",
+    "categoryId": "CAT-09",
+    "name": {
+      "bs": "Estetski tretmani",
+      "en": "Aesthetic treatments"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-09-12",
+    "categoryId": "CAT-09",
+    "name": {
+      "bs": "Konsultacije",
+      "en": "Consultation"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-10-01",
+    "categoryId": "CAT-10",
+    "name": {
+      "bs": "Tetoviranje",
+      "en": "Tattooing"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-10-02",
+    "categoryId": "CAT-10",
+    "name": {
+      "bs": "Dizajn tetovaže",
+      "en": "Dizajn tattoo"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-10-03",
+    "categoryId": "CAT-10",
+    "name": {
+      "bs": "Korekcija tetovaže",
+      "en": "Correction tattoo"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-10-04",
+    "categoryId": "CAT-10",
+    "name": {
+      "bs": "Cover-up",
+      "en": "Cover-up"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-10-05",
+    "categoryId": "CAT-10",
+    "name": {
+      "bs": "Uklanjanje tetovaže",
+      "en": "Removal tattoo"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-10-06",
+    "categoryId": "CAT-10",
+    "name": {
+      "bs": "Piercing uha",
+      "en": "Piercing ear"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-10-07",
+    "categoryId": "CAT-10",
+    "name": {
+      "bs": "Piercing lica",
+      "en": "Piercing facial"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-10-08",
+    "categoryId": "CAT-10",
+    "name": {
+      "bs": "Piercing tijela",
+      "en": "Piercing body"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-10-09",
+    "categoryId": "CAT-10",
+    "name": {
+      "bs": "Održavanje piercinga",
+      "en": "Piercing maintenance"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-10-10",
+    "categoryId": "CAT-10",
+    "name": {
+      "bs": "Konsultacije",
+      "en": "Consultation"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-11-01",
+    "categoryId": "CAT-11",
+    "name": {
+      "bs": "Stomatološki pregledi",
+      "en": "Dental examinations"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-11-02",
+    "categoryId": "CAT-11",
+    "name": {
+      "bs": "Dijagnostika",
+      "en": "Diagnostics"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-11-03",
+    "categoryId": "CAT-11",
+    "name": {
+      "bs": "Oralna higijena",
+      "en": "Oral hygiene"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-11-04",
+    "categoryId": "CAT-11",
+    "name": {
+      "bs": "Estetska stomatologija",
+      "en": "Estetska stomatologija"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-11-05",
+    "categoryId": "CAT-11",
+    "name": {
+      "bs": "Konzervativna stomatologija",
+      "en": "Konzervativna stomatologija"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-11-06",
+    "categoryId": "CAT-11",
+    "name": {
+      "bs": "Endodoncija",
+      "en": "Endodontics"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-11-07",
+    "categoryId": "CAT-11",
+    "name": {
+      "bs": "Oralna hirurgija",
+      "en": "Oralna hirurgija"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-11-08",
+    "categoryId": "CAT-11",
+    "name": {
+      "bs": "Implantologija",
+      "en": "Implantologija"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-11-09",
+    "categoryId": "CAT-11",
+    "name": {
+      "bs": "Protetika",
+      "en": "Protetika"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-11-10",
+    "categoryId": "CAT-11",
+    "name": {
+      "bs": "Ortodoncija",
+      "en": "Ortodoncija"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-11-11",
+    "categoryId": "CAT-11",
+    "name": {
+      "bs": "Dječija stomatologija",
+      "en": "Children’s dentistry"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-11-12",
+    "categoryId": "CAT-11",
+    "name": {
+      "bs": "Parodontologija",
+      "en": "Parodontologija"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-11-13",
+    "categoryId": "CAT-11",
+    "name": {
+      "bs": "Hitne intervencije",
+      "en": "Hitne intervencije"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-11-14",
+    "categoryId": "CAT-11",
+    "name": {
+      "bs": "Konsultacije",
+      "en": "Consultation"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-12-01",
+    "categoryId": "CAT-12",
+    "name": {
+      "bs": "Kupanje",
+      "en": "Kupanje"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-12-02",
+    "categoryId": "CAT-12",
+    "name": {
+      "bs": "Šišanje",
+      "en": "Haircut"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-12-03",
+    "categoryId": "CAT-12",
+    "name": {
+      "bs": "Kompletan grooming",
+      "en": "Kompletan grooming"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-12-04",
+    "categoryId": "CAT-12",
+    "name": {
+      "bs": "Njega dlake",
+      "en": "Care dlake"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-12-05",
+    "categoryId": "CAT-12",
+    "name": {
+      "bs": "Njega noktiju",
+      "en": "Care nails"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-12-06",
+    "categoryId": "CAT-12",
+    "name": {
+      "bs": "Higijena",
+      "en": "Higijena"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-12-07",
+    "categoryId": "CAT-12",
+    "name": {
+      "bs": "Specijalni tretmani",
+      "en": "Specijalni treatments"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-12-08",
+    "categoryId": "CAT-12",
+    "name": {
+      "bs": "Prvi grooming",
+      "en": "Prvi grooming"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-12-09",
+    "categoryId": "CAT-12",
+    "name": {
+      "bs": "Dodatne usluge",
+      "en": "Additional services"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-13-01",
+    "categoryId": "CAT-13",
+    "name": {
+      "bs": "Vanjsko pranje",
+      "en": "Vanjsko wash"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-13-02",
+    "categoryId": "CAT-13",
+    "name": {
+      "bs": "Unutrašnje čišćenje",
+      "en": "Interior cleaning"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-13-03",
+    "categoryId": "CAT-13",
+    "name": {
+      "bs": "Kompletno pranje",
+      "en": "Complete wash"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-13-04",
+    "categoryId": "CAT-13",
+    "name": {
+      "bs": "Dubinsko čišćenje",
+      "en": "Deep cleaning"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-13-05",
+    "categoryId": "CAT-13",
+    "name": {
+      "bs": "Poliranje",
+      "en": "Polishing"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-13-06",
+    "categoryId": "CAT-13",
+    "name": {
+      "bs": "Zaštita vozila",
+      "en": "Vehicle protection"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-13-07",
+    "categoryId": "CAT-13",
+    "name": {
+      "bs": "Detailing",
+      "en": "Detailing"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-13-08",
+    "categoryId": "CAT-13",
+    "name": {
+      "bs": "Njega kože",
+      "en": "Care skin"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-13-09",
+    "categoryId": "CAT-13",
+    "name": {
+      "bs": "Dezinfekcija",
+      "en": "Dezinfekcija"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-13-10",
+    "categoryId": "CAT-13",
+    "name": {
+      "bs": "Dodatne usluge",
+      "en": "Additional services"
+    },
+    "active": true
+  }
+]

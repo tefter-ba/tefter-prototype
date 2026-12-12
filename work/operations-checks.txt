@@ -1,0 +1,32 @@
+PASS Active demo businesses in all five cities
+PASS Expanded business types and service offerings
+PASS New businesses have service promotions
+PASS Additive demo migration is idempotent
+PASS Online multi-service visit requests business and each professional approval
+PASS Creation generates one booking change record
+PASS Booking notifications reach all participating roles
+PASS Pending requests reserve staff time
+PASS Another business cannot accept the request
+PASS Business acceptance alone does not confirm all professionals
+PASS First professional acceptance waits for remaining professional
+PASS Repeated acceptance does not replay a decision
+PASS Final professional acceptance confirms visit
+PASS Customer cannot complete own appointment
+PASS Completion updates visits and stamps once
+PASS Client visit counts stay isolated by business
+PASS Pending code booking reserves one code use
+PASS Decline requires a reason
+PASS Decline restores code usage and records reason
+PASS Decline releases reserved time
+PASS Decline cannot restore benefits twice
+PASS Reschedule resets approval and retains pricing snapshots
+PASS Admin can explicitly confirm every participant
+PASS No-show threshold blocks only that business
+PASS No-show block does not spread to another business
+PASS Client directory exposes requested columns
+PASS Saving unchanged data creates no duplicate activity
+PASS Configuration edits automatically record changed fields
+PASS Entity removals appear in the activity log
+PASS Unassigned professionals do not see another booking notifications
+PASS Notification read state persists per recipient
+PASS Professional reading does not clear customer unread state

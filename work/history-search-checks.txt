@@ -1,0 +1,28 @@
+PASS Every existing shop receives sparse sample history
+PASS History stays in the past three months and does not create pending requests
+PASS Seeded appointment IDs are unique
+PASS Sample history uses selected dates rather than every day
+PASS Each shop has older and recent report records
+PASS Historical lines reference real demo services and professionals
+PASS Sample feedback links to its own historical appointment
+PASS Repeating history migration adds nothing or overwrites nothing
+PASS Original appointment remains unchanged
+PASS Initial history seeding does not flood notifications or activity
+PASS Saved-record reports have income for every shop without changing data mode
+PASS Seeded reports include promotion usage
+PASS All-shops search returns every active shop in the chosen town
+PASS Category dropdown narrows Tuzla to hairdressers
+PASS Hair group includes women hairdressers and barbers
+PASS Typed English category equals the dropdown category
+PASS Typed Bosnian category is case insensitive
+PASS Typed service alias resolves with the chosen town
+PASS Choosing a specific service narrows by master ID
+PASS All-shops option clears restrictions while preserving the town
+PASS All-shops browse includes a published shop without bookable services
+PASS Service/category search still requires a relevant bookable offering
+PASS Invalid picker options cannot change the active filter
+PASS Dropdown service suggestions use existing aliases
+PASS Dropdown suggestions match category translations
+PASS Customer search renders typing, category choices and exact service dropdown
+PASS Picker preserves category state in form submission and exposes its controls
+History and discovery checks: 27

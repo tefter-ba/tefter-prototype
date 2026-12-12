@@ -1,0 +1,29 @@
+PASS Customer defaults to any available professional
+PASS Auto assignment skips the busy first professional
+PASS Slot preview does not replace the customer preference
+PASS No slot when every eligible professional is busy
+PASS Another time remains bookable with any free professional
+PASS Explicit professional choice never silently falls back
+PASS Unavailable professionals are not auto-selected
+PASS Auto allocation still respects required resource capacity
+PASS Multi-service auto allocation checks each sequential segment
+PASS Whole visit is available with different free professionals
+PASS Booking stores actual professional IDs
+PASS Approval request targets the automatically assigned professionals
+PASS Approval rechecks the saved staff instead of silently reassigning
+PASS Calendar card shows client and participating professionals
+PASS Day calendar has all-professional columns and reset control
+PASS Arrival ratio counts visits once and includes legacy completed visits
+PASS Daily totals distinguish app, phone, walk-in and other sources
+PASS Daily overview is scoped by business and date
+PASS Daily overview displays the requested arrival ratio
+PASS Returning from professional view resets the business calendar to all staff
+PASS Dedicated walk-in entry sets its source
+PASS Today walk-in records arrival without becoming a platform booking
+PASS Today walk-in immediately updates arrived counter
+PASS Walk-in retains required professional approval
+PASS Walk-in professional can accept the assigned session
+PASS Completion does not double count an arrived walk-in
+PASS Phone booking stays separate and does not imply arrival
+PASS Shared today overview shows arrived out of planned visits
+Walk-in and automatic team checks: 28

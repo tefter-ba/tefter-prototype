@@ -3,7 +3,8 @@ Updated 12 December 2026
 
 OPEN
 Open index.html in Chrome, Edge or another modern browser. Keep styles.css,
-app.js, features.js and people-gallery.js beside it. No build or installation is required.
+catalog-seed.js, app.js, features.js, people-gallery.js master-platform.js, business-reports.js, marketplace-search.js, marketplace-promotions.js and operations.js
+beside it. Keep data/ for editable JSON seed files. No build or installation is required.
 Alternatively, open the single-file Tefer-interactive-mockup.html delivered
 beside this folder. It includes the same HTML, CSS and vanilla JavaScript.
 
@@ -13,7 +14,7 @@ its own professionals, services, calendar, reviews, loyalty and promotions.
 
 TRY THESE FLOWS
 1. Customer: search "Kratka kosa sisanje" or "Male haircut". Open Atelier
-   Studio. Its canonical service is CAT-001, Muško šišanje.
+   Studio. Its master service is SVC-00001, Muško šišanje (legacy CAT-001 maps to it).
 2. Book that service. Only assigned professionals from that business appear.
    Choose an open date and time. Compare the automatic service offer with
    the ZIMA10 business code or TEFER5 platform code on the review step.
@@ -119,3 +120,77 @@ source to GitHub does not upload those photos or migrate real user accounts.
 For online source updates, keep index.html, app.js, features.js, people-gallery.js
 and styles.css together. Rebuild exports using python ../tools/build.py from
 this folder, or python tools/build.py from the project root.
+
+
+MASTER CATALOGUE AND MULTI-SERVICE REVIEW
+- Admin → Businesses → Manage: use Podaci / Usluge / Tim / Fotografije / Resursi
+  and the remaining business tabs. Photos no longer have a separate admin menu.
+- Customer → Atelier Studio → Odaberite usluge: select haircut plus colouring,
+  order the services, select a professional for each, then a time for the whole
+  visit. Review each line and the combined total before confirming a demo visit.
+- Admin → Master katalog: explore 13 categories, 124 subcategories, 344 services,
+  23 attributes, aliases, requests, duplicates/merges, history and JSON exchange.
+- Business → Services → Add from catalogue: search categories and configure a
+  commercial name, price, duration, buffers, staff, resources, variants and add-ons.
+- Admin → Analitika usluga: reports group by permanent master ID across businesses,
+  even when commercial names/prices differ. Filters and JSON export are functional.
+- A promo code applies once to the basket; loyalty discounts one selected line.
+  One completed visit earns at most one stamp and supports one professional review.
+- Catalogue modifications live in this browser. Export JSON to keep a copy.
+  Changing seed JSON affects fresh/reset demos; build.py regenerates catalog-seed.js.
+- See ../docs/MASTER_SERVICE_CATALOG.md for architecture, rules and future migration.
+  English catalogue labels need editorial review; older interface copy is partly EN.
+
+
+COLLABORATOR UPDATE — CLIENTS, CALENDARS AND APPROVALS
+Design is agreed for this phase. Read README.md in this folder and add an entry
+in CHANGELOG.md for every source change. Focus on functions and production planning.
+- Clients: phone, business-specific visits/no-shows/stamps/status, profile and export.
+- Calendar: Dan / Sedmica / Mjesec; previous/next/today, staff filter and session options.
+- Notifications: bell for all four roles; read/unread state is separate per recipient.
+- A new online appointment is Pending until the business and each assigned
+  professional accepts. Manual bookings pre-accept the business part. Declining
+  requires a reason, releases the time and restores reserved benefits once.
+- Rescheduling or replacing a professional requires renewed acceptance.
+- Click sessions to view/accept/decline/reschedule/cancel, record arrival, complete,
+  mark no-show or queue a demo reminder where appropriate for your role.
+- Dnevnik promjena automatically logs saved data edits with actor/time/fields;
+  export JSON if needed. Source code changes are recorded separately in CHANGELOG.md.
+- Sixteen fictional businesses cover Sarajevo, Tuzla, Mostar, Zenica and Banja Luka.
+New sample businesses are added to existing browser records without resetting them.
+Google Calendar, Viber, WhatsApp and Gmail integrations are future backend work.
+
+
+WALK-IN / AVAILABLE TEAM UPDATE
+- Calendar → + Bez najave records a walk-in; + Telefon records a phone booking.
+- Today's walk-in marks arrival automatically. Future-dated entries do not.
+- Došli X / Y and source totals count visits, not individual service lines.
+- Day view has professional columns; Svi profesionalci resets the filter.
+- Client and professional names appear on calendar session buttons.
+- Customers default to Bilo ko slobodan; free assigned professionals are selected
+  for their chosen time. Specific employee choices are still respected.
+- Existing professional confirmation rules remain. No production API calls occur.
+
+
+PENDING REQUEST VISIBILITY
+Business → Appointments has a count badge and a highlighted Pending section on top.
+Your required responses appear first with accept/decline buttons. Requests waiting
+on professionals remain labelled; the badge clears once no requests are pending.
+
+
+DETAILED BUSINESS REPORTS
+Reports now include date ranges (past 3 calendar months), 7/30-day presets, income,
+sessions, new app clients, no-shows, rating/review count, daily income, source and
+weekday breakdowns, services, team income/capacity, promo codes, discounts and
+weekday/hour heatmap. CSV export includes all sections; money is in cents.
+Default mode uses saved browser records. Apply "Primjer za 3 mjeseca" for populated
+illustrative reports without adding records to the calendar. EUR and BAM/KM are
+not converted. Income means completed visits after discounts; capacity is estimated.
+Keep business-reports.js with the other source files. See docs/BUSINESS_REPORTS.md.
+
+LATEST REVIEW
+Customer search: choose town, type service or choose a category/master dropdown.
+All shops have sparse fictional three-month report history in saved records.
+Admin > Promocije po gradovima: town lists, alternative partners, BAM prices and plan.
+Admin > Businesses > Manage > Javni profil: edit the expanded shop profile.
+Read BUSINESS-PLAN.md for editable example packages and financing assumptions.

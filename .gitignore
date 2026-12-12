@@ -13,3 +13,7 @@ exports/Tefer-mockup-source.zip
 README.md
 tests/check-tefer.cjs
 tools/build.py
+
+# Share the collaborator instructions and source change log with the mockup.
+!tefer-mockup/README.md
+!tefer-mockup/CHANGELOG.md

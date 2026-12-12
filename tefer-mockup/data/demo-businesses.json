@@ -1,0 +1,263 @@
+[
+  {
+    "id": "v201",
+    "name": "Sol Beauty Tuzla",
+    "city": "Tuzla",
+    "category": "Hair",
+    "area": "Slatina",
+    "owner": "Amila Demo",
+    "services": [
+      {
+        "id": "demo-v201-s1",
+        "masterServiceId": "SVC-00023",
+        "displayName": "Žensko šišanje",
+        "price": 20,
+        "duration": 30
+      },
+      {
+        "id": "demo-v201-s2",
+        "masterServiceId": "SVC-00341",
+        "displayName": "Feniranje",
+        "price": 30,
+        "duration": 60
+      },
+      {
+        "id": "demo-v201-s3",
+        "masterServiceId": "SVC-00029",
+        "displayName": "Farbanje kose",
+        "price": 40,
+        "duration": 60
+      }
+    ]
+  },
+  {
+    "id": "v202",
+    "name": "Mir Massage Tuzla",
+    "city": "Tuzla",
+    "category": "Massage",
+    "area": "Centar",
+    "owner": "Dino Demo",
+    "services": [
+      {
+        "id": "demo-v202-s1",
+        "masterServiceId": "SVC-00096",
+        "displayName": "Relaksacijska masaža",
+        "price": 25,
+        "duration": 30
+      },
+      {
+        "id": "demo-v202-s2",
+        "masterServiceId": "SVC-00098",
+        "displayName": "Sportska masaža",
+        "price": 35,
+        "duration": 60
+      }
+    ]
+  },
+  {
+    "id": "v203",
+    "name": "Neretva Nails",
+    "city": "Mostar",
+    "category": "Nails",
+    "area": "Centar",
+    "owner": "Ena Demo",
+    "services": [
+      {
+        "id": "demo-v203-s1",
+        "masterServiceId": "SVC-00062",
+        "displayName": "Klasični manikir",
+        "price": 30,
+        "duration": 30
+      },
+      {
+        "id": "demo-v203-s2",
+        "masterServiceId": "SVC-00342",
+        "displayName": "Gel manikir",
+        "price": 40,
+        "duration": 60
+      },
+      {
+        "id": "demo-v203-s3",
+        "masterServiceId": "SVC-00084",
+        "displayName": "Klasični pedikir",
+        "price": 50,
+        "duration": 60
+      }
+    ]
+  },
+  {
+    "id": "v204",
+    "name": "Herceg Pet Studio",
+    "city": "Mostar",
+    "category": "Pet grooming",
+    "area": "Bijeli Brijeg",
+    "owner": "Ivan Demo",
+    "services": [
+      {
+        "id": "demo-v204-s1",
+        "masterServiceId": "SVC-00286",
+        "displayName": "Kupanje kućnog ljubimca",
+        "price": 35,
+        "duration": 30
+      },
+      {
+        "id": "demo-v204-s2",
+        "masterServiceId": "SVC-00287",
+        "displayName": "Šišanje ljubimca mašinicom",
+        "price": 45,
+        "duration": 60
+      }
+    ]
+  },
+  {
+    "id": "v205",
+    "name": "Čelik Auto Care",
+    "city": "Zenica",
+    "category": "Car care",
+    "area": "Centar",
+    "owner": "Adnan Demo",
+    "services": [
+      {
+        "id": "demo-v205-s1",
+        "masterServiceId": "SVC-00306",
+        "displayName": "Ručno vanjsko pranje",
+        "price": 40,
+        "duration": 30
+      },
+      {
+        "id": "demo-v205-s2",
+        "masterServiceId": "SVC-00320",
+        "displayName": "Poliranje vozila",
+        "price": 50,
+        "duration": 60
+      },
+      {
+        "id": "demo-v205-s3",
+        "masterServiceId": "SVC-00328",
+        "displayName": "Full Detailing",
+        "price": 60,
+        "duration": 60
+      }
+    ]
+  },
+  {
+    "id": "v206",
+    "name": "Studio Zen Skin",
+    "city": "Zenica",
+    "category": "Skincare",
+    "area": "Mokušnice",
+    "owner": "Hana Demo",
+    "services": [
+      {
+        "id": "demo-v206-s1",
+        "masterServiceId": "SVC-00155",
+        "displayName": "Hidratantni tretman lica",
+        "price": 45,
+        "duration": 30
+      },
+      {
+        "id": "demo-v206-s2",
+        "masterServiceId": "SVC-00153",
+        "displayName": "Dubinsko čišćenje lica",
+        "price": 55,
+        "duration": 60
+      }
+    ]
+  },
+  {
+    "id": "v207",
+    "name": "Vrbas Dental Demo",
+    "city": "Banja Luka",
+    "category": "Dentistry",
+    "area": "Borik",
+    "owner": "Neda Demo",
+    "services": [
+      {
+        "id": "demo-v207-s1",
+        "masterServiceId": "SVC-00243",
+        "displayName": "Prvi stomatološki pregled",
+        "price": 50,
+        "duration": 30
+      },
+      {
+        "id": "demo-v207-s2",
+        "masterServiceId": "SVC-00252",
+        "displayName": "Poliranje zuba",
+        "price": 60,
+        "duration": 60
+      }
+    ]
+  },
+  {
+    "id": "v208",
+    "name": "Linija Tattoo Demo",
+    "city": "Banja Luka",
+    "category": "Tattoo",
+    "area": "Centar",
+    "owner": "Marko Demo",
+    "services": [
+      {
+        "id": "demo-v208-s1",
+        "masterServiceId": "SVC-00241",
+        "displayName": "Konsultacije za tetovažu",
+        "price": 55,
+        "duration": 30
+      },
+      {
+        "id": "demo-v208-s2",
+        "masterServiceId": "SVC-00230",
+        "displayName": "Tetoviranje",
+        "price": 65,
+        "duration": 60
+      }
+    ]
+  },
+  {
+    "id": "v209",
+    "name": "Sarajevo Makeup Lab",
+    "city": "Sarajevo",
+    "category": "Makeup",
+    "area": "Centar",
+    "owner": "Aida Demo",
+    "services": [
+      {
+        "id": "demo-v209-s1",
+        "masterServiceId": "SVC-00179",
+        "displayName": "Dnevna šminka",
+        "price": 60,
+        "duration": 30
+      },
+      {
+        "id": "demo-v209-s2",
+        "masterServiceId": "SVC-00186",
+        "displayName": "Šminka za mladu",
+        "price": 70,
+        "duration": 60
+      }
+    ]
+  },
+  {
+    "id": "v210",
+    "name": "Baščaršija Barber Demo",
+    "city": "Sarajevo",
+    "category": "Barber",
+    "area": "Stari Grad",
+    "owner": "Tarik Demo",
+    "services": [
+      {
+        "id": "demo-v210-s1",
+        "masterServiceId": "SVC-00001",
+        "displayName": "Muško šišanje",
+        "price": 65,
+        "duration": 30
+      },
+      {
+        "id": "demo-v210-s2",
+        "masterServiceId": "SVC-00009",
+        "displayName": "Oblikovanje brade",
+        "price": 75,
+        "duration": 60
+      }
+    ]
+  }
+]

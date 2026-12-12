@@ -1,0 +1,106 @@
+[
+  {
+    "id": "CAT-01",
+    "name": {
+      "bs": "Muški frizer",
+      "en": "Men’s hair"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-02",
+    "name": {
+      "bs": "Ženski frizer",
+      "en": "Women’s hair"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-03",
+    "name": {
+      "bs": "Manikir i pedikir",
+      "en": "Manicure & pedicure"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-04",
+    "name": {
+      "bs": "Masaže",
+      "en": "Massage"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-05",
+    "name": {
+      "bs": "Obrve i trepavice",
+      "en": "Brows & lashes"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-06",
+    "name": {
+      "bs": "Njega kože i lica",
+      "en": "Skin & facial care"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-07",
+    "name": {
+      "bs": "Šminkanje",
+      "en": "Makeup"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-08",
+    "name": {
+      "bs": "Solarij i kvarcanje",
+      "en": "Tanning"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-09",
+    "name": {
+      "bs": "Tjelesni tretmani",
+      "en": "Body treatments"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-10",
+    "name": {
+      "bs": "Tattoo i piercing",
+      "en": "Tattoo & piercing"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-11",
+    "name": {
+      "bs": "Stomatologija",
+      "en": "Dentistry"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-12",
+    "name": {
+      "bs": "Njega kućnih ljubimaca (Pet Grooming)",
+      "en": "Pet grooming"
+    },
+    "active": true
+  },
+  {
+    "id": "CAT-13",
+    "name": {
+      "bs": "Auto praona i detailing",
+      "en": "Car wash & detailing"
+    },
+    "active": true
+  }
+]

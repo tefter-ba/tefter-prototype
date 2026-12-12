@@ -1,0 +1,329 @@
+Za Tefter.ba potrebno je napraviti Master Service Catalog (Centralni katalog usluga), kojim će upravljati isključivo administrator platforme.
+
+Cilj je da svi poslovni korisnici koriste standardizirane nazive usluga, kako bi mogao imati preciznu analitiku, filtriranje, pretragu, poređenje cijena i izvještavanje na nivou cijele platforme.
+
+Naprimjer, ne želiš da četiri različita frizerska salona imaju četiri različite usluge u sistemu koje predstavljaju istu stvar:
+Naziv koji koristi salon	Standardizirani naziv	Service ID
+Muško šišanje	Muško šišanje	SVC-00001
+Klasično šišanje	Muško šišanje	SVC-00001
+Men's Haircut	Muško šišanje	SVC-00001
+Šišanje muškaraca	Muško šišanje	SVC-00001
+
+
+Na kraju mjeseca možeš tačno vidjeti koliko je puta rezervisana usluga SVC-00001, nezavisno od naziva koji salon koristi.
+1. Hijerarhija kategorija i usluga
+Predlažem tri nivoa:
+- Level 1 – Category: Glavna kategorija
+- Level 2 – Subcategory: Potkategorija
+- Level 3 – Service: Standardizirana usluga
+Varijacije poput dužine kose, veličine vozila ili trajanja masaže ne trebaju biti nove standardizirane usluge, nego atributi postojeće usluge.
+2. Master Service Catalog
+CAT-01 | Muški frizer
+ID potkategorije	Potkategorija	Standardizirane usluge
+CAT-01-01	Šišanje	Muško šišanje, šišanje mašinicom, šišanje makazama, Fade šišanje, Skin Fade šišanje, Taper Fade šišanje, šišanje na nulu
+CAT-01-02	Brada i brijanje	Skraćivanje brade, oblikovanje brade, brijanje britvom, brijanje toplim peškirom
+CAT-01-03	Kombinovane usluge	Šišanje i uređivanje brade, šišanje i pranje kose
+CAT-01-04	Stilizovanje kose	Pranje kose, stilizovanje kose
+CAT-01-05	Farbanje	Farbanje muške kose, farbanje brade
+CAT-01-06	Njega kose i brade	Tretman vlasišta, tretman njege kose, tretman njege brade
+CAT-01-07	Dječije šišanje	Šišanje dječaka
+CAT-01-08	Dodatne usluge	Iscrtavanje linija na kosi
+
+
+CAT-02 | Ženski frizer
+ID potkategorije	Potkategorija	Standardizirane usluge
+CAT-02-01	Šišanje	Žensko šišanje, šišanje šiški, šišanje vrhova
+CAT-02-02	Feniranje	Ravno feniranje, feniranje na volumen, feniranje na lokne
+CAT-02-03	Farbanje	Farbanje kose, farbanje izrasta, toniranje kose, korekcija boje, blajhanje kose
+CAT-02-04	Pramenovi	Klasični pramenovi, Balayage, Ombre, Sombre, Babylights, AirTouch, Lowlights
+CAT-02-05	Frizure	Svečana frizura, svadbena frizura, probna svadbena frizura, punđa, pletenice, lokne, talasi
+CAT-02-06	Tretmani kose	Keratinski tretman, botoks za kosu, Olaplex tretman, hidratacija kose, regeneracija kose, dubinska njega kose
+CAT-02-07	Ekstenzije	Ugradnja ekstenzija, korekcija ekstenzija, uklanjanje ekstenzija
+CAT-02-08	Trajno oblikovanje	Minival, trajno ravnanje kose
+CAT-02-09	Dječije frizure	Šišanje djevojčica, dječija frizura
+CAT-02-10	Konsultacije	Frizerske konsultacije
+
+
+CAT-03 | Manikir i pedikir
+ID potkategorije	Potkategorija	Standardizirane usluge
+CAT-03-01	Manikir	Klasični manikir, ruski manikir, kombinovani manikir, spa manikir
+CAT-03-02	Lakiranje noktiju	Klasično lakiranje, trajni lak, French manikir, Baby Boomer manikir
+CAT-03-03	Nadogradnja noktiju	Gel nadogradnja, akrilna nadogradnja, polygel nadogradnja
+CAT-03-04	Korekcija noktiju	Korekcija gel noktiju, korekcija akrilnih noktiju, korekcija polygel noktiju, popravka nokta
+CAT-03-05	Nail Art	Ukrašavanje noktiju, ručno crtanje na noktima, 3D Nail Art
+CAT-03-06	Uklanjanje materijala	Uklanjanje trajnog laka, uklanjanje gela, uklanjanje akrila, uklanjanje polygela
+CAT-03-07	Pedikir	Klasični pedikir, estetski pedikir, medicinski pedikir, spa pedikir
+CAT-03-08	Njega stopala	Uklanjanje zadebljale kože, njega peta, piling stopala
+CAT-03-09	Lakiranje noktiju na nogama	Klasično lakiranje noktiju na nogama, trajni lak na nogama, French pedikir
+CAT-03-10	Njega ruku	Parafinski tretman ruku, piling ruku
+
+
+CAT-04 | Masaže
+ID potkategorije	Potkategorija	Standardizirane usluge
+CAT-04-01	Relaksacijske masaže	Relaksacijska masaža, antistres masaža
+CAT-04-02	Sportske masaže	Sportska masaža
+CAT-04-03	Terapeutske masaže	Terapeutska masaža, dubinska masaža, Trigger Point masaža, miofascijalna masaža
+CAT-04-04	Parcijalne masaže	Masaža leđa, masaža vrata, masaža ramena, masaža nogu, masaža stopala, masaža glave, masaža ruku
+CAT-04-05	Tradicionalne masaže	Tajlandska masaža, švedska masaža, balinežanska masaža, Shiatsu, Lomi Lomi
+CAT-04-06	Spa masaže	Masaža toplim kamenjem, aromaterapijska masaža, masaža svijećama, masaža toplim uljem
+CAT-04-07	Limfna drenaža	Manualna limfna drenaža
+CAT-04-08	Anticelulitne masaže	Ručna anticelulitna masaža, maderoterapija
+CAT-04-09	Specijalne masaže	Masaža za trudnice, masaža za parove, refleksologija, masaža lica
+
+
+CAT-05 | Obrve i trepavice
+ID potkategorije	Potkategorija	Standardizirane usluge
+CAT-05-01	Oblikovanje obrva	Oblikovanje obrva pincetom, oblikovanje obrva koncem, oblikovanje obrva voskom
+CAT-05-02	Farbanje obrva	Farbanje obrva, Henna Brows, hibridno farbanje obrva
+CAT-05-03	Laminacija obrva	Laminacija obrva
+CAT-05-04	Trajna šminka obrva	Microblading, puder obrve, Ombre Brows, kombinovane obrve
+CAT-05-05	Korekcija trajne šminke	Korekcija trajne šminke obrva, osvježavanje pigmenta obrva
+CAT-05-06	Nadogradnja trepavica	Klasična nadogradnja 1:1, 2D nadogradnja, 3D nadogradnja, 4D nadogradnja, Russian Volume, Mega Volume, Hybrid, Wet Look
+CAT-05-07	Korekcija trepavica	Korekcija ekstenzija trepavica
+CAT-05-08	Njega prirodnih trepavica	Lash Lift, farbanje trepavica, Lash Botox
+CAT-05-09	Uklanjanje trepavica	Uklanjanje ekstenzija trepavica
+
+
+CAT-06 | Njega kože i lica
+ID potkategorije	Potkategorija	Standardizirane usluge
+CAT-06-01	Čišćenje lica	Klasično čišćenje lica, dubinsko čišćenje lica, ultrazvučno čišćenje lica
+CAT-06-02	Hidratacija kože	Hidratantni tretman lica, hranjivi tretman lica, HydraFacial
+CAT-06-03	Anti-age tretmani	Anti-age tretman lica, lifting lica, kolagenski tretman
+CAT-06-04	Problematična koža	Tretman akni, tretman masne kože, tretman proširenih pora, tretman mitesera
+CAT-06-05	Piling lica	Mehanički piling, enzimski piling, hemijski piling
+CAT-06-06	Aparativni tretmani	Mikrodermoabrazija, microneedling, LED terapija lica, radiofrekvencija lica, oksigenacija lica
+CAT-06-07	Pigmentacija	Tretman hiperpigmentacije, tretman ožiljaka na licu
+CAT-06-08	Njega lica	Gua Sha tretman, maska za lice
+CAT-06-09	Konsultacije	Analiza kože, konsultacije za njegu kože
+
+
+CAT-07 | Šminkanje
+ID potkategorije	Potkategorija	Standardizirane usluge
+CAT-07-01	Dnevna šminka	Dnevna šminka, poslovna šminka
+CAT-07-02	Večernja šminka	Večernja šminka, Soft Glam, Glam Makeup
+CAT-07-03	Svečana šminka	Svečana šminka, maturska šminka
+CAT-07-04	Svadbena šminka	Šminka za mladu, probna svadbena šminka
+CAT-07-05	Profesionalna šminka	Šminka za fotografisanje, šminka za video snimanje, šminka za modne revije
+CAT-07-06	Kreativna šminka	Tematska šminka, scenska šminka, SFX šminka
+CAT-07-07	Trajna šminka	Trajna šminka usana, trajni eyeliner
+CAT-07-08	Edukacija	Individualni čas šminkanja, kurs šminkanja
+CAT-07-09	Dodatne usluge	Postavljanje umjetnih trepavica
+
+
+CAT-08 | Solarij i kvarcanje
+ID potkategorije	Potkategorija	Standardizirane usluge
+CAT-08-01	Horizontalni solarij	Horizontalni solarij
+CAT-08-02	Vertikalni solarij	Vertikalni solarij
+CAT-08-03	Spray Tan	Spray Tan cijelog tijela, parcijalni Spray Tan
+CAT-08-04	Samopotamnjivanje	Tretman samopotamnjivanja
+CAT-08-05	Konsultacije	Konsultacije za solarij
+
+
+CAT-09 | Tjelesni tretmani
+ID potkategorije	Potkategorija	Standardizirane usluge
+CAT-09-01	Depilacija voskom	Depilacija voskom
+CAT-09-02	Šećerna depilacija	Depilacija šećernom pastom
+CAT-09-03	Laserska epilacija	Laserska epilacija
+CAT-09-04	IPL epilacija	IPL epilacija
+CAT-09-05	Oblikovanje tijela	Kavitacija, radiofrekvencija tijela, kriolipoliza, EMS tretman, vakuumski tretman
+CAT-09-06	Anticelulitni tretmani	Endermologie, vakuumski anticelulitni tretman
+CAT-09-07	Aparativna limfna drenaža	Presoterapija
+CAT-09-08	Njega tijela	Piling tijela, hidratacija tijela, Body Wrap
+CAT-09-09	Njega leđa	Dubinsko čišćenje leđa, piling leđa
+CAT-09-10	Spa i wellness	Sauna, infracrvena sauna, parno kupatilo, spa ritual
+CAT-09-11	Estetski tretmani	Tretman strija, tretman ožiljaka na tijelu, tretman zatezanja kože
+CAT-09-12	Konsultacije	Konsultacije za tjelesne tretmane
+
+
+CAT-10 | Tattoo i piercing
+ID potkategorije	Potkategorija	Standardizirane usluge
+CAT-10-01	Tetoviranje	Tetoviranje
+CAT-10-02	Dizajn tetovaže	Izrada dizajna tetovaže
+CAT-10-03	Korekcija tetovaže	Korekcija tetovaže, osvježavanje tetovaže
+CAT-10-04	Cover-up	Prekrivanje postojeće tetovaže
+CAT-10-05	Uklanjanje tetovaže	Lasersko uklanjanje tetovaže
+CAT-10-06	Piercing uha	Piercing uha
+CAT-10-07	Piercing lica	Piercing lica
+CAT-10-08	Piercing tijela	Piercing tijela
+CAT-10-09	Održavanje piercinga	Zamjena piercing nakita, kontrola zarastanja piercinga
+CAT-10-10	Konsultacije	Konsultacije za tetovažu, konsultacije za piercing
+
+
+CAT-11 | Stomatologija
+ID potkategorije	Potkategorija	Standardizirane usluge
+CAT-11-01	Stomatološki pregledi	Prvi stomatološki pregled, redovni stomatološki pregled, kontrolni pregled
+CAT-11-02	Dijagnostika	RTG zuba, ortopan, CBCT snimanje, digitalno skeniranje zuba
+CAT-11-03	Oralna higijena	Uklanjanje kamenca, pjeskarenje zuba, poliranje zuba
+CAT-11-04	Estetska stomatologija	Izbjeljivanje zuba, kompozitne fasete, keramičke fasete
+CAT-11-05	Konzervativna stomatologija	Popravka zuba, zamjena plombe
+CAT-11-06	Endodoncija	Liječenje korijenskog kanala, revizija liječenja korijenskog kanala
+CAT-11-07	Oralna hirurgija	Vađenje zuba, hirurško vađenje zuba, vađenje umnjaka, apikotomija
+CAT-11-08	Implantologija	Ugradnja implantata, kontrola implantata
+CAT-11-09	Protetika	Zubna krunica, zubni most, totalna proteza, parcijalna proteza, popravka proteze
+CAT-11-10	Ortodoncija	Ortodontski pregled, ugradnja fiksnog aparatića, mobilni aparatić, prozirni aligneri, kontrola aparatića
+CAT-11-11	Dječija stomatologija	Dječiji stomatološki pregled, popravka mliječnog zuba, vađenje mliječnog zuba, fluoridacija, zalijevanje fisura
+CAT-11-12	Parodontologija	Parodontološki pregled, liječenje desni, dubinsko čišćenje desni
+CAT-11-13	Hitne intervencije	Hitni stomatološki pregled
+CAT-11-14	Konsultacije	Stomatološke konsultacije
+
+
+CAT-12 | Njega kućnih ljubimaca (Pet Grooming)
+ID potkategorije	Potkategorija	Standardizirane usluge
+CAT-12-01	Kupanje	Kupanje kućnog ljubimca
+CAT-12-02	Šišanje	Šišanje mašinicom, šišanje makazama, šišanje prema standardu pasmine, higijensko šišanje
+CAT-12-03	Kompletan grooming	Kompletan grooming kućnog ljubimca
+CAT-12-04	Njega dlake	Češljanje dlake, raščešljavanje dlake, uklanjanje poddlake, Hand Stripping
+CAT-12-05	Njega noktiju	Skraćivanje noktiju, turpijanje noktiju
+CAT-12-06	Higijena	Čišćenje ušiju, čišćenje područja oko očiju, higijenska njega šapa
+CAT-12-07	Specijalni tretmani	Hidratacija dlake, spa tretman za kućne ljubimce
+CAT-12-08	Prvi grooming	Privikavanje na grooming
+CAT-12-09	Dodatne usluge	Njega jastučića šapa, parfemisanje kućnog ljubimca
+
+
+CAT-13 | Auto praona i detailing
+ID potkategorije	Potkategorija	Standardizirane usluge
+CAT-13-01	Vanjsko pranje	Ručno vanjsko pranje, beskontaktno pranje, automatsko pranje, pranje felgi
+CAT-13-02	Unutrašnje čišćenje	Usisavanje vozila, čišćenje plastike, čišćenje stakala, čišćenje patosnica
+CAT-13-03	Kompletno pranje	Unutrašnje i vanjsko pranje vozila
+CAT-13-04	Dubinsko čišćenje	Dubinsko čišćenje sjedišta, dubinsko čišćenje tepiha, dubinsko čišćenje krova, dubinsko čišćenje gepeka, kompletno dubinsko čišćenje
+CAT-13-05	Poliranje	Poliranje vozila, poliranje farova
+CAT-13-06	Zaštita vozila	Voskiranje vozila, keramička zaštita, nano zaštita, zaštitna folija PPF
+CAT-13-07	Detailing	Interior Detailing, Exterior Detailing, Full Detailing, dekontaminacija laka
+CAT-13-08	Njega kože	Čišćenje kožnih sjedišta, hidratacija kože, zaštita kože
+CAT-13-09	Dezinfekcija	Ozonizacija vozila, dezinfekcija enterijera, uklanjanje neugodnih mirisa
+CAT-13-10	Dodatne usluge	Pranje motora, pranje podvozja, uklanjanje životinjskih dlaka, uklanjanje smole, uklanjanje katrana
+
+
+3. Standardizirane varijacije usluga (Service Attributes)
+Ovo je veoma bitan dio arhitekture Tefter.ba. Ne treba nepotrebno kreirati stotine usluga koje predstavljaju istu uslugu s različitim parametrima.
+Attribute ID	Atribut	Dozvoljene vrijednosti
+ATTR-001	Dužina kose	Kratka, srednja, duga, ekstra duga
+ATTR-002	Gustoća kose	Rijetka, normalna, gusta
+ATTR-003	Trajanje	Broj minuta
+ATTR-004	Dobna grupa	Dijete, odrasla osoba, senior
+ATTR-005	Regija tijela	Lice, vrat, pazuh, ruke, noge, leđa, prsa, stomak, bikini, cijelo tijelo
+ATTR-006	Dužina noktiju	Kratki, srednji, dugi, ekstra dugi
+ATTR-007	Kompleksnost	Jednostavna, srednja, kompleksna
+ATTR-008	Broj sedmica od prethodnog tretmana	Broj sedmica
+ATTR-009	Veličina tetovaže	Mala, srednja, velika
+ATTR-010	Stil tetovaže	Fine Line, Realism, Traditional, Minimalist, Black & Grey, Geometric, Dotwork, Watercolor, Tribal, Lettering
+ATTR-011	Vrsta ljubimca	Pas, mačka, ostalo
+ATTR-012	Veličina ljubimca	Mali, srednji, veliki, ekstra veliki
+ATTR-013	Težina ljubimca	Broj kilograma
+ATTR-014	Dužina dlake	Kratka, srednja, duga
+ATTR-015	Pasmina	Standardizirani katalog pasmina
+ATTR-016	Tip vozila	Malo gradsko vozilo, limuzina, hatchback, karavan, SUV, kombi, motocikl, kamper
+ATTR-017	Stanje vozila	Standardno, zaprljano, izrazito zaprljano
+ATTR-018	Broj faza poliranja	Jednostepeno, dvostepeno, višestepeno
+ATTR-019	Lokacija usluge	Poslovni objekat, adresa klijenta, online
+ATTR-020	Tip termina	Individualni, grupni
+ATTR-021	Pozicija piercinga	Lobe, Helix, Tragus, Daith, Rook, Industrial, Conch, nos, Septum, obrva, usna, jezik, pupak
+ATTR-022	Način naplate	Po terminu, po minuti, po satu, po jedinici
+ATTR-023	Veličina regije tijela	Parcijalna, kompletna
+
+
+4. Pravila centralnog kataloga
+Funkcionalnost	Administrator platforme	Vlasnik poslovnog objekta
+Kreiranje glavne kategorije	Da	Ne
+Kreiranje potkategorije	Da	Ne
+Kreiranje standardizirane usluge	Da	Ne
+Promjena standardiziranog naziva	Da	Ne
+Odabir usluge iz kataloga	Da	Da
+Definisanje komercijalnog naziva	Da	Da
+Definisanje cijene	—	Da
+Definisanje trajanja	—	Da
+Dodavanje opisa	Da	Da
+Dodavanje fotografija	Da	Da
+Dodavanje varijacija	Da	Da
+Dodjeljivanje zaposlenika	—	Da
+Aktiviranje usluge	Da	Da
+Zahtjev za novu uslugu	—	Da
+Odobravanje nove usluge	Da	Ne
+Spajanje duplikata	Da	Ne
+
+
+5. Struktura podataka za Codex
+Pošto trenutno radite samo funkcionalni mockup Tefter.ba u HTML-u, Vanilla CSS-u i JavaScriptu, katalog može biti smješten u JSON datoteke, bez baze podataka i backenda.
+TEFTER.ba/
+│
+├── data/
+│   ├── categories.json
+│   ├── subcategories.json
+│   ├── services.json
+│   ├── service-attributes.json
+│   ├── service-aliases.json
+│   ├── business-services.json
+│   └── service-requests.json
+│
+├── js/
+│   ├── service-catalog.js
+│   ├── service-management.js
+│   ├── service-search.js
+│   └── service-analytics.js
+│
+└── docs/
+    └── MASTER_SERVICE_CATALOG.md
+
+Primjer standardizirane usluge
+{
+  "id": "SVC-00001",
+  "code": "MENS_HAIRCUT",
+  "categoryId": "CAT-01",
+  "subcategoryId": "CAT-01-01",
+  "name": {
+    "bs": "Muško šišanje",
+    "en": "Men's Haircut"
+  },
+  "aliases": [
+    "Klasično šišanje",
+    "Šišanje muškaraca",
+    "Men's Haircut",
+    "Musko sisanje"
+  ],
+  "attributes": [
+    "ATTR-001",
+    "ATTR-004"
+  ],
+  "status": "active"
+}
+
+Primjer usluge koju nudi poslovni objekat
+{
+  "id": "BSVC-00001",
+  "businessId": "BUS-00001",
+  "masterServiceId": "SVC-00001",
+  "displayName": "Premium muško šišanje",
+  "price": 20.00,
+  "currency": "BAM",
+  "duration": 30,
+  "onlineBooking": true,
+  "status": "active"
+}
+
+Primjer rezervacije
+{
+  "id": "BKG-00001",
+  "businessId": "BUS-00001",
+  "businessServiceId": "BSVC-00001",
+  "masterServiceId": "SVC-00001",
+  "categoryId": "CAT-01",
+  "subcategoryId": "CAT-01-01",
+  "price": 20.00,
+  "currency": "BAM",
+  "status": "completed"
+}
+
+Na ovaj način svaki salon može imati svoj komercijalni naziv usluge, ali sistem uvijek zna koja je standardizirana usluga rezervisana.
+6. Analitika platforme
+Kada imaš ovako strukturirane podatke, možeš generisati izvještaje za sve poslovne objekte na platformi.
+
+Primjer s ilustrativnim podacima:
+Standardizirana usluga	Rezervacije	Završene	Otkazane	Promet završenih usluga
+Muško šišanje	5.420	5.100	320	76.500 KM
+Skin Fade šišanje	2.850	2.700	150	54.000 KM
+Balayage	890	840	50	100.800 KM
+Trajni lak	3.250	3.100	150	93.000 KM
+Relaksacijska masaža	1.450	1.400	50	70.000 KM
+
+
+Možeš filtrirati prema kategoriji, potkategoriji, usluzi, gradu, poslovnom objektu, zaposleniku, periodu, cijeni, trajanju i statusu rezervacije.

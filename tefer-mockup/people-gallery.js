@@ -35,7 +35,7 @@ function ensurePeopleMedia(){
 }
 function professionalReviews(id){return state.reviews.filter(r=>r.staff===id&&!r.hidden);}
 function professionalRating(id){const rs=professionalReviews(id);return rs.length?(rs.reduce((n,r)=>n+r.rating,0)/rs.length).toFixed(1):'New';}
-function professionalServices(id){const p=staff(id);if(!p)return [];return state.services.filter(s=>s.venue===p.venue&&s.staffIds?.includes(id));}
+function professionalServices(id){const p=staff(id);if(!p)return [];return state.services.filter(s=>s.venue===p.venue&&s.staffIds?.includes(id)&&serviceBookable(s));}
 function searchableProfessionals(q='',catalogId='',city='All cities'){
  const needle=normalise(q);
  return state.team.filter(p=>{
@@ -179,4 +179,4 @@ document.addEventListener('submit',async e=>{
   try{const prepared=[];for(let i=0;i<files.length;i++)prepared.push({id:uid(),kind:data.kind,caption:data.caption.trim()+(files.length>1?' · '+(i+1):''),src:await prepareGalleryUpload(files[i]),placeholder:false});const result=persistGallery(v.id,[...v.gallery,...prepared]);if(!result.ok)throw new Error(result.error);audit('Gallery photos added',v.name+' · '+files.length+' images');save();render();toast(files.length+' photos added to this business gallery.');}catch(error){submit.disabled=false;submit.textContent='Add selected photos';toast(error.message||'Photos could not be added.');}return;
  }
 },true);
-ensurePeopleMedia();window.addEventListener('hashchange',route);route();
+ensurePeopleMedia();

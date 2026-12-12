@@ -1,0 +1,216 @@
+PASS Teams belong to their business
+PASS Service booking excludes another business team
+PASS Aliases find canonical service without creating a duplicate
+PASS One canonical identity for male haircut
+PASS Every business service has a catalogue identity
+PASS 20 percent service offer lowers EUR20 to EUR16
+PASS Code replaces service offer instead of stacking
+PASS Unknown promo code is rejected
+PASS Usage limit is enforced
+PASS Business loyalty reward applies to full base price
+PASS Loyalty balances are isolated between businesses
+PASS Repeated completion cannot award a second stamp
+PASS Cancelled reward is restored only once
+PASS Foreign-business professional is rejected
+PASS Overlapping appointment is rejected
+PASS Adjacent appointment is allowed
+PASS Hidden reviews are excluded from ratings
+PASS Top placement capacity is enforced per city and category
+PASS Each existing business starts with six gallery placeholders
+PASS Reload migration does not duplicate gallery images
+PASS A business can save a ten-image gallery
+PASS An eleventh image is rejected without changing the gallery
+PASS Business gallery edits cannot target a different business
+PASS Storage failure rolls back the previous gallery
+PASS Placeholder galleries require no external images
+PASS A professional without unresolved appointments can be transferred
+PASS Business preview cannot execute admin transfers
+PASS Admin can execute a validated professional transfer
+PASS Transfer keeps the permanent account ID and updates current business
+PASS Professional career rating survives transfer
+PASS A transferred professional review keeps its original business
+PASS Historical appointments remain at the original business
+PASS Transfer detaches source-business service assignments
+PASS Transfer assigns selected compatible destination services
+PASS Name search finds the professional at their new workplace
+PASS Professional search supports canonical service filters
+PASS Name search does not accidentally match the city Sarajevo
+PASS Professional account retains previous and current memberships
+PASS Unresolved confirmed appointments block a default transfer
+PASS Invalid reassignment leaves appointments unchanged
+PASS Transfer rejects destination services outside the professional catalogue skills
+PASS Admin can explicitly cancel unresolved demo visits during transfer
+PASS Transfer cancellation restores the reserved business loyalty reward
+PASS Replaying an already completed transfer cannot restore a reward twice
+PASS Admin can transfer after validating source-business reassignment
+PASS Reassigned appointment stays at its original studio
+PASS Gallery upload and placeholder fields have unique accessible labels
+PASS Direct professional workspace links retain the selected account identity
+PASS Renders business/overview
+PASS Renders business/calendar
+PASS Renders business/appointments
+PASS Renders business/clients
+PASS Renders business/services
+PASS Renders business/resources
+PASS Renders business/team
+PASS Renders business/gallery
+PASS Renders business/promotions
+PASS Renders business/loyalty
+PASS Renders business/reviews
+PASS Renders business/checkin
+PASS Renders business/payments
+PASS Renders business/marketing
+PASS Renders business/reports
+PASS Renders business/reminders
+PASS Renders business/settings
+PASS Renders business/notifications
+PASS Renders business/change-log
+PASS Renders admin/overview
+PASS Renders admin/businesses
+PASS Renders admin/professionals
+PASS Renders admin/catalog
+PASS Renders admin/service-analytics
+PASS Renders admin/promotions
+PASS Renders admin/codes
+PASS Renders admin/taxonomy
+PASS Renders admin/users
+PASS Renders admin/appointments
+PASS Renders admin/moderation
+PASS Renders admin/finance
+PASS Renders admin/audit
+PASS Renders admin/settings
+PASS Renders admin/notifications
+PASS Renders admin/change-log
+PASS Renders customer/explore
+PASS Renders customer/salon
+PASS Renders customer/bookings
+PASS Renders customer/favorites
+PASS Renders customer/profile
+PASS Renders customer/loyalty
+PASS Renders customer/professionals
+PASS Renders customer/professional
+PASS Renders professional/overview
+PASS Renders professional/reviews
+PASS Renders professional/profile
+PASS Complete seeded taxonomy
+PASS Export passes import validation
+PASS Import retains existing permanent IDs
+PASS Cyclic redirects rejected
+PASS Duplicate canonical names rejected
+PASS Diacritic-insensitive alias search
+PASS Sequential visit includes preparation and cleanup
+PASS Basket sums both business prices
+PASS Full basket fits empty business schedule
+PASS Second service conflict blocks entire visit
+PASS Visit cannot extend beyond closing
+PASS Empty staff selection is rejected
+PASS Basket discount allocation preserves every cent
+PASS Fixed promo discount applied once to basket
+PASS Loyalty reward discounts one selected line
+PASS Variants, attributes and add-ons snapshot together
+PASS Sequential resource users do not exceed capacity
+PASS Concurrent resource capacity enforced
+PASS Confirmation stores both priced service lines
+PASS Repricing and renaming preserve historical snapshots
+PASS Admin can merge duplicate master identities
+PASS Merge redirects reporting without changing booking history
+PASS Commercial offerings and retired IDs aggregate canonically
+PASS Unified business Manage renders details
+PASS Unified business Manage renders services
+PASS Unified business Manage renders team
+PASS Unified business Manage renders gallery
+PASS Unified business Manage renders resources
+PASS Unified business Manage renders appointments
+PASS Unified business Manage renders reviews
+PASS Unified business Manage renders promotions
+PASS Unified business Manage renders loyalty
+PASS Merged catalogue export remains valid
+PASS Import cannot erase historical merge mapping
+PASS Two businesses with different prices and names aggregate under one master
+PASS Rescheduling retains original item snapshots
+PASS Non-primary professional appointment blocks default transfer
+PASS Transfer reassigns non-primary service without changing visit business
+PASS Owner can prepare manual booking while online booking disabled
+PASS Offline manual visit can be confirmed with a client
+Master catalogue and basket checks: 40
+PASS Active demo businesses in all five cities
+PASS Expanded business types and service offerings
+PASS New businesses have service promotions
+PASS Additive demo migration is idempotent
+PASS Online multi-service visit requests business and each professional approval
+PASS Creation generates one booking change record
+PASS Booking notifications reach all participating roles
+PASS Pending requests reserve staff time
+PASS Another business cannot accept the request
+PASS Business acceptance alone does not confirm all professionals
+PASS First professional acceptance waits for remaining professional
+PASS Repeated acceptance does not replay a decision
+PASS Final professional acceptance confirms visit
+PASS Customer cannot complete own appointment
+PASS Completion updates visits and stamps once
+PASS Client visit counts stay isolated by business
+PASS Pending code booking reserves one code use
+PASS Decline requires a reason
+PASS Decline restores code usage and records reason
+PASS Decline releases reserved time
+PASS Decline cannot restore benefits twice
+PASS Reschedule resets approval and retains pricing snapshots
+PASS Admin can explicitly confirm every participant
+PASS No-show threshold blocks only that business
+PASS No-show block does not spread to another business
+PASS Client directory exposes requested columns
+PASS Saving unchanged data creates no duplicate activity
+PASS Configuration edits automatically record changed fields
+PASS Entity removals appear in the activity log
+PASS Unassigned professionals do not see another booking notifications
+PASS Notification read state persists per recipient
+PASS Professional reading does not clear customer unread state
+PASS Calendar renders day with correct range
+PASS Calendar renders week with correct range
+PASS Calendar renders month with correct range
+PASS Month navigation crosses the year boundary
+PASS Every session button targets its own booking options
+PASS Notification and activity screens render
+PASS Pending requests do not appear in past appointments
+PASS Notifications serialize with browser state
+PASS Reset recreates complete unique demo businesses
+PASS Explicit demo reset clears local activity and notifications
+PASS Pending queue scopes by business and prioritizes its required response
+PASS Business appointments menu displays its pending count
+PASS Pending requests stay pinned above ordinary filters
+PASS Pending section shows each request once and distinguishes professional approval
+PASS Switching business updates badge and queue without exposing another business request
+PASS Confirmed appointment leaves the pending count
+PASS Badge and pending section disappear when the business has no pending requests
+Operations checks: 49
+PASS Customer defaults to any available professional
+PASS Auto assignment skips the busy first professional
+PASS Slot preview does not replace the customer preference
+PASS No slot when every eligible professional is busy
+PASS Another time remains bookable with any free professional
+PASS Explicit professional choice never silently falls back
+PASS Unavailable professionals are not auto-selected
+PASS Auto allocation still respects required resource capacity
+PASS Multi-service auto allocation checks each sequential segment
+PASS Whole visit is available with different free professionals
+PASS Booking stores actual professional IDs
+PASS Approval request targets the automatically assigned professionals
+PASS Approval rechecks the saved staff instead of silently reassigning
+PASS Calendar card shows client and participating professionals
+PASS Day calendar has all-professional columns and reset control
+PASS Arrival ratio counts visits once and includes legacy completed visits
+PASS Daily totals distinguish app, phone, walk-in and other sources
+PASS Daily overview is scoped by business and date
+PASS Daily overview displays the requested arrival ratio
+PASS Returning from professional view resets the business calendar to all staff
+PASS Dedicated walk-in entry sets its source
+PASS Today walk-in records arrival without becoming a platform booking
+PASS Today walk-in immediately updates arrived counter
+PASS Walk-in retains required professional approval
+PASS Walk-in professional can accept the assigned session
+PASS Completion does not double count an arrived walk-in
+PASS Phone booking stays separate and does not imply arrival
+PASS Shared today overview shows arrived out of planned visits
+Walk-in and automatic team checks: 28
+Created: D:\Claude Code Sandbox\TEFTER.ba\exports\Tefer-interactive-mockup.html
+Created: D:\Claude Code Sandbox\TEFTER.ba\exports\Tefer-mockup-source.zip
