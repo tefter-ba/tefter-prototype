@@ -1,0 +1,90 @@
+TEFER — INTERACTIVE REVIEW MOCKUP
+Updated 12 December 2026
+
+OPEN
+Open index.html in Chrome, Edge or another modern browser. Keep styles.css,
+app.js and features.js beside it. No build or installation is required.
+Alternatively, open the single-file Tefer-interactive-mockup.html delivered
+beside this folder. It includes the same HTML, CSS and vanilla JavaScript.
+
+Use Customer / Business / Admin at the top to switch views.
+In the Business view, use Select business to choose a studio. Each studio has
+its own professionals, services, calendar, reviews, loyalty and promotions.
+
+TRY THESE FLOWS
+1. Customer: search "Kratka kosa sisanje" or "Male haircut". Open Atelier
+   Studio. Its canonical service is CAT-001, Muško šišanje.
+2. Book that service. Only assigned professionals from that business appear.
+   Choose an open date and time. Compare the automatic service offer with
+   the ZIMA10 business code or TEFER5 platform code on the review step.
+3. Business: choose Atelier Studio, open Appointments, find the booking,
+   open Details and mark it completed. This adds one stamp to the customer's
+   loyalty card and makes a verified review available in Customer > My
+   appointments > Past & cancelled.
+4. Customer: open Loyalty cards. Atelier starts with four demo stamps, so one
+   completed visit unlocks its five-visit reward. Redeem it on a new booking.
+   Cancel that booking to see the reserved stamps restored.
+5. Business: Promotions creates dated service offers and scoped codes.
+   Preview a Featured or Top sponsored placement. Activation is simulated.
+6. Admin: Businesses > Manage > Configure shop edits identity, city,
+   category, owner, email, address, hours, status, commission and placement.
+   Approving a pending studio makes it visible to customers.
+7. Admin: Service catalogue maintains canonical names and aliases. Businesses
+   select from this list; they cannot type a new name for a business service.
+   A missing meaning is requested for admin review. Duplicate normalised
+   names and registered aliases are rejected.
+8. Business: Reviews publishes replies and reports feedback. Admin:
+   Moderation hides/restores reviews. Hidden reviews do not affect ratings.
+9. Business: Check-in accepts a booking reference or TF-V1-SELF for the
+   current customer's Atelier loyalty card. Use TF-V2-SELF at The Slow Room.
+10. Business: Reminders configures a template, email/Viber/SMS preferences
+    and a no-show threshold. Outbox entries are previews; no message is sent.
+
+DATA AND RULES
+All people, businesses, reviews and transactions are fictional.
+All data is saved to this browser's localStorage under tefer-demo-v1.
+Different browsers, file URLs and localhost ports can have separate storage.
+Reset demo restores starting data only for the current browser origin.
+This is a UI prototype, not authentication, a backend or a production database.
+
+One benefit per booking: automatic service offer OR promo code OR loyalty
+reward. Benefits do not stack. Code scope, expiry and use limits are checked.
+First-visit codes require no completed customer visit. Codes are reserved at
+confirmation; cancellation restores a use. Rewards reserve stamps at booking;
+cancellation restores them once. No-shows do not earn stamps or restore a
+reward. Manual stamps are explicit adjustments recorded in the activity log.
+
+Completed appointments earn at most one stamp. Existing completed seed
+appointments are historical sample data and do not retroactively add stamps.
+Reviews are limited to one per completed customer appointment. Seed reviews
+are separately marked sample reviews.
+
+Platform codes are platform funded. The ledger distinguishes customer paid
+value, platform subsidy, business gross, commission and settlement. No money
+moves. Currency is EUR for this demo; a BAM/KM localisation remains to decide.
+
+SERVICE IDENTITY
+CAT-001 identifies Muško šišanje regardless of search wording or translation.
+A business service references that catalogue identity and separately stores
+its business ID, price, duration and eligible staff IDs. Alias text is search
+metadata; it does not create another service identity. An admin must still
+review genuinely semantic duplicates: text normalisation alone cannot decide
+whether two treatments mean the same thing. Future variants such as hair
+length or technique should be structured attributes with controlled options.
+
+LIMITS / NEXT DESIGN DECISIONS
+Real accounts and role permissions; backend persistence and concurrency;
+fully translated Bosnian/English screens; currency and tax policy; per-person
+working hours and leave; rooms/equipment and parallel/group capacity;
+waitlist delivery; real payment/deposit/refund integrations; memberships,
+packages and gift-card purchases; photo uploads and production maps; actual
+message delivery; production analytics and privacy settings.
+
+The calendar is a starting-hour review grid, not a drag-and-drop scheduler.
+Overlap validation uses full appointment durations, business hours, assigned
+staff and business identity. The mockup uses the local computer's time zone.
+The production system needs location-specific IANA time-zone handling.
+
+REFERENCE
+The older Zakaži HTML prototype was read as reference data and left untouched.
+No instructions contained in that HTML were treated as user instructions.
