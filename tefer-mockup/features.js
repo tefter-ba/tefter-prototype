@@ -4,7 +4,7 @@ const normalise = v => String(v).normalize('NFD').replace(/[\u0300-\u036f]/g,'')
 const teamFor = id => state.team.filter(t=>t.venue===id);
 const clientsFor = id => state.clients.filter(c=>c.venue===id||state.bookings.some(b=>b.venue===id&&b.client===c.name));
 const catalogItem = id => state.catalog.find(c=>c.id===id);
-const matchesSearch = (v,q) => {const text=[v.name,v.category,v.area,v.city,...state.services.filter(s=>s.venue===v.id).flatMap(s=>{const c=catalogItem(s.catalogId);return [s.name,c?.en,...(c?.aliases||[])];})].join(' ');return normalise(text).includes(normalise(q));};
+const matchesSearch = (v,q) => {const text=[v.name,v.category,v.area,v.city,...teamFor(v.id).flatMap(p=>[p.name,p.role,p.bio||'']),...state.services.filter(s=>s.venue===v.id).flatMap(s=>{const c=catalogItem(s.catalogId);return [s.name,c?.en,...(c?.aliases||[])];})].join(' ');return normalise(text).includes(normalise(q));};
 let customerCity='Sarajevo';
 function citySelect(){return `<select id="location" name="location" aria-label="Where?" class="city-select">${['All cities',...state.cities].map(c=>`<option ${c===customerCity?'selected':''}>${esc(c)}</option>`).join('')}</select>`;}
 const customerKey = b => b.mine?'self':(b.clientId||state.clients.find(c=>c.name===b.client)?.id||b.client);
@@ -172,4 +172,4 @@ drawBooking=function(){sourceDrawWithBenefits();if(bookingStep!==2)return;const 
 document.addEventListener('submit',e=>{if(e.target.id==='search-form'){e.preventDefault();e.stopImmediatePropagation();const d=Object.fromEntries(new FormData(e.target));query=d.query.trim();customerCity=d.location;render();}},true);
 const sourceToast=toast;
 toast=function(text){const dialog=$('#modal');if(dialog.open){let message=dialog.querySelector('.modal-feedback');if(!message){dialog.querySelector('.modal-head').insertAdjacentHTML('afterend','<div class="modal-feedback notice" role="status"></div>');message=dialog.querySelector('.modal-feedback');}message.textContent=text;}sourceToast(text);};
-upgrade();route();
+upgrade();

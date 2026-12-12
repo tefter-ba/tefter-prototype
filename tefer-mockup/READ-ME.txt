@@ -3,11 +3,11 @@ Updated 12 December 2026
 
 OPEN
 Open index.html in Chrome, Edge or another modern browser. Keep styles.css,
-app.js and features.js beside it. No build or installation is required.
+app.js, features.js and people-gallery.js beside it. No build or installation is required.
 Alternatively, open the single-file Tefer-interactive-mockup.html delivered
 beside this folder. It includes the same HTML, CSS and vanilla JavaScript.
 
-Use Customer / Business / Admin at the top to switch views.
+Use Customer / Professional / Business / Admin at the top to switch views.
 In the Business view, use Select business to choose a studio. Each studio has
 its own professionals, services, calendar, reviews, loyalty and promotions.
 
@@ -77,7 +77,7 @@ Real accounts and role permissions; backend persistence and concurrency;
 fully translated Bosnian/English screens; currency and tax policy; per-person
 working hours and leave; rooms/equipment and parallel/group capacity;
 waitlist delivery; real payment/deposit/refund integrations; memberships,
-packages and gift-card purchases; photo uploads and production maps; actual
+packages and gift-card purchases; server media storage and production maps; actual
 message delivery; production analytics and privacy settings.
 
 The calendar is a starting-hour review grid, not a drag-and-drop scheduler.
@@ -88,3 +88,34 @@ The production system needs location-specific IANA time-zone handling.
 REFERENCE
 The older Zakaži HTML prototype was read as reference data and left untouched.
 No instructions contained in that HTML were treated as user instructions.
+
+
+BUSINESS GALLERIES AND PROFESSIONAL ACCOUNTS
+11. Customer: open a studio to browse its gallery and use View all photos.
+    Business > Photo gallery and Admin > Business galleries can add, caption,
+    reorder, select a cover and remove up to ten images per studio. Existing
+    studios start with six original illustrative placeholders. JPEG/PNG/WebP
+    originals up to 5 MB are resized for this browser-only demo. The previous
+    gallery is retained if browser storage is full; no server upload occurs.
+12. Customer > Professionals searches a name, service or studio with separate
+    canonical-service and city filters. Meet & book opens the person's profile,
+    current workplace, assigned services and career feedback. Direct bookings
+    select that professional at their current studio.
+13. Professional role > My feedback shows that person's career rating and
+    reviews, including reviews from previous workplaces. The account chooser
+    is a demo preview, not authentication. My profile edits personal details.
+14. Admin > Professionals > Transfer business selects the new studio and its
+    compatible catalogue services. Profile ID, reviews and membership history
+    are preserved. Business galleries, loyalty, old visits and business review
+    attribution stay at their original studio. Upcoming confirmed appointments
+    block transfer unless admin explicitly reassigns them to an eligible free
+    professional at the old studio or cancels them on the review screen.
+15. Example: transfer Sara Petrović (ID t3, Stylist) from Atelier Studio to
+    Sunday Barber and assign Muško šišanje. Her previous-studio feedback stays
+    visible while customer search and new bookings use Sunday Barber.
+
+All gallery/professional changes are browser-local prototype state. Pushing
+source to GitHub does not upload those photos or migrate real user accounts.
+For online source updates, keep index.html, app.js, features.js, people-gallery.js
+and styles.css together. Rebuild exports using python ../tools/build.py from
+this folder, or python tools/build.py from the project root.

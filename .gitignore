@@ -1,0 +1,15 @@
+AGENTS.md
+CHANGELOG.md
+docs/migration-source-manifest.json
+docs/PROJECT-STATE.md
+docs/reference/README-before-project-setup.md
+docs/reference/Zakazi-original-prototype.html
+docs/research/Booksy-research.html
+docs/research/LM-Studio-Fresha-research-prompt.txt
+docs/research/research-evidence-summary.json
+docs/research/Tefter-competitor-research.html
+exports/Tefer-interactive-mockup.html
+exports/Tefer-mockup-source.zip
+README.md
+tests/check-tefer.cjs
+tools/build.py
