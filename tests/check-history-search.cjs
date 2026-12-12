@@ -14,7 +14,7 @@ check(state.reviews.filter(r=>r.demoHistory).every(r=>history.some(b=>b.id===r.b
 const before=JSON.stringify(state);seedBusinessReportHistory();check(JSON.stringify(state)===before,'Repeating history migration adds nothing or overwrites nothing');
 const original=state.bookings.find(b=>b.id==='TF-2041');check(original&&original.price===38&&!original.demoHistory,'Original appointment remains unchanged');
 check(state.notifications.length===0&&state.changeLog.length===0,'Initial history seeding does not flood notifications or activity');
-const range={from:min,to:localDate(),source:'all',currency:'EUR',mode:'records'};check(state.venues.every(v=>computeBusinessReport(v.id,range).totals.revenue>0),'Saved-record reports have income for every shop without changing data mode');
+const range={from:min,to:localDate(),source:'all',currency:'BAM',mode:'records'};check(state.venues.every(v=>computeBusinessReport(v.id,range).totals.revenue>0),'Saved-record reports have income for every shop without changing data mode');
 check(state.venues.every(v=>computeBusinessReport(v.id,range).promos.length>0),'Seeded reports include promotion usage');
 role='customer';customerCity='Tuzla';chooseTreatment('all');check(filterMarketplace().map(v=>v.id).sort().join(',')==='v201,v202','All-shops search returns every active shop in the chosen town');
 chooseTreatment('group','hair');check(filterMarketplace().map(v=>v.id).join(',')==='v201','Category dropdown narrows Tuzla to hairdressers');

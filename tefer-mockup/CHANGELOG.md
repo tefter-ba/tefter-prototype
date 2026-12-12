@@ -12,6 +12,78 @@ Validation: Automated checks and actual manual walkthroughs.
 Limits: Remaining gaps or migration notes.
 ```
 
+## 2026-12-12 — Visual business and platform reports with CSV export
+Author: Claude, at the project owner's request
+Changed: Business → Izvještaji is redesigned as a visual report: a headline sentence (revenue and change
+vs the previous period, best day), Period / Izvor / Podaci selects that apply instantly (custom date
+range kept in a fold-out), nine KPI cards with ▲▼ change vs the previous period (no-shows,
+cancellations and discounts count as worse when they rise), a stacked revenue-by-day chart by
+booking source with a KM axis and bold weekends, a weekday × hour heatmap with the busiest slot
+called out, booking sources and a status split bar, revenue by category, top 10 services, team
+table with mini bars, unique/returning clients with a star-rating distribution, promo codes and
+discounts, and a fold-out daily table. New Admin → Finansije → Izvještaji platforme report
+(#admin/reports) with Period / Grad / Kategorija objekta filters: GMV, platform commission (each
+business's rate), simulated promotion sales, completed appointments, average visit, active
+businesses, share of bookings via the app, new app clients, no-shows and rating, each with change
+vs the previous period; value-by-day chart stacked by city, platform heatmap, booking sources and
+platform revenue split, cities, service categories, a business table (link to Manage, change vs
+previous, commission), top 10 services and losses/discounts. CSV downloads: business "po danima"
+and "cijeli izvještaj"; admin "po danima", "objekti" and "cijeli izvještaj". Files use semicolons,
+decimal commas and a UTF-8 BOM so they open directly in Excel with BiH regional settings; cells
+starting with =, +, - or @ are neutralised. Numbers still come from computeBusinessReport();
+the platform report sums the same per-business results. New file tefer-mockup/reports-studio.js
+and tests/check-reports-studio.cjs; edited styles.css, index.html, ui-shell.js (admin Finansije
+group), i18n-dictionary.js (EN pairs), tools/build.py, tests/check-tefer.cjs (loader list).
+Reason: Owner asked for nicer, export-ready reports for shops and for the admin side, in the
+style of his Ognjište restaurant mockup report.
+Validation: build.py: 358 checks in nine suites (336 existing + 22 new: sections render without
+NaN/undefined, daily CSV totals equal the report total, platform total equals the sum of all
+business reports, commission uses each business rate, city filter, 3-month view without a
+previous period, CSV formula protection). Browser QA (Chromium 1440px and 390px, BS and EN):
+both reports, period/source/city selects and all five CSV downloads; no console errors.
+Limits: Reports cover the demo history window (3 months). Promotion sales are simulated placement
+prices, not real invoices. Capacity remains a model based on opening hours. Charts are
+CSS-only (no zoom or export as image).
+
+## 2026-12-12 — Grouped navigation, badges, Bosnian interface and KM
+Author: Claude, at the project owner's request
+Changed: Business and Admin sidebars are grouped into collapsible sections (Termini, Klijenti,
+Ponuda, Marketing, Finansije, Postavke / Marketplace, Katalog, Promocije, Operacije,
+Finansije, Sistem). The group holding the open page expands automatically; open/closed
+state is remembered per browser. Notifications left the sidebar: the bell opens a panel
+with the latest six items, mark-as-read and a link to the full page. Action-only badges:
+pending appointments and new unreplied reviews (last 14 days) for businesses; businesses
+awaiting approval, open moderation reports and pending service requests for admin;
+assignments awaiting the professional's confirmation on the Professional calendar.
+Collapsed groups show the summed badge. Simple stroke SVG icons replace Unicode glyphs
+in navigation and on the bell. Bosnian is the default interface language for every
+role, with a BS/EN switch in each workspace header (customer keeps its own toggle).
+A ~600-pair dictionary (i18n-dictionary.js) translates whole labels, number patterns
+and "·"-separated segments after each render; names, catalogue data and form field
+contents are left untouched. Dates use Bosnian day/month names (Sub 12. dec). Money is
+KM only: 1.158,10 KM formatting without browser locale data, EUR labels removed, the
+report currency selector removed and older EUR browser records migrated to BAM.
+New files: tefer-mockup/i18n-dictionary.js, tefer-mockup/ui-shell.js,
+tests/check-ui-shell.cjs. Edited: app.js, features.js, master-platform.js,
+business-reports.js, operations.js, marketplace-promotions.js, styles.css, index.html,
+data/business-services.json, tools/build.py and three existing tests.
+Reason: Owner review — sidebars had 18–20 flat items with hidden entries, mixed
+English/Bosnian labels, EUR currency and no actionable badges. Owner decided:
+Bosnian main language with optional English, BAM/KM only.
+Validation: build.py passes: 335 checks in eight suites (311 existing + 24 new UI shell
+checks) and all script syntax checks. Two report assertions about EUR/BAM separation
+were replaced by a single-currency check; check-business-reports.cjs had a pre-existing
+`empty` name clash with app.js, renamed to emptyData. Browser QA (Chromium, desktop
+1440px and mobile 390px): all four roles in BS and EN, bell panel, group toggling,
+badges and reports; no console errors. A full-page text sweep in BS mode found only
+names and editable form text left in English.
+Limits: Prices kept their numbers and are now read as KM (no conversion from EUR). Native
+date inputs follow the browser/OS locale. Report percentages still use a decimal point.
+English catalogue names come from the master catalogue, where some auto-generated EN
+names are poor (e.g. "appfacialtion"). New screens must add their strings to
+i18n-dictionary.js. Mobile still uses the flattened horizontal tab row (planned: bottom
+navigation).
+
 ## 2026-12-12 — Town promotions, public profiles and populated reports
 Author: Codex, at the project owner's request
 Changed: Added sparse fictional three-month history for every shop (620 visits,

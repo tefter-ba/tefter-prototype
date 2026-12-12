@@ -4,7 +4,7 @@ let promotionCity='Sarajevo',promotionTab='collections',placementEditor=null,alt
 const promotionKinds={new:'Novi objekti',recommended:'Preporučeno',trending:'U trendu',nearby:'Objekti u blizini'};
 const promotionPackageDefaults={new:{name:'Novi — naslovna',price:29,quantity:5},recommended:{name:'Preporučeno — naslovna',price:79,quantity:10},trending:{name:'U trendu — naslovna',price:99,quantity:5},nearby:{name:'Profil — objekti u blizini',price:39,quantity:5},alternatives:{name:'Partner za nedostupne termine',price:49,quantity:8}};
 const demoTownCenters={Sarajevo:[43.86,18.41],Tuzla:[44.54,18.67],Mostar:[43.34,17.81],Zenica:[44.20,17.91],'Banja Luka':[44.77,17.19]};
-const promotionMoney=value=>new Intl.NumberFormat('bs-BA',{style:'currency',currency:'BAM'}).format(value);
+const promotionMoney=value=>money(value);
 function ensureMarketplaceExperience(){
  if(!state.marketplaceConfig)state.marketplaceConfig={version:1,cities:{},packages:deepCopy(promotionPackageDefaults),fixedMonthly:2000,variablePercent:10};
  for(const city of state.cities){if(!state.marketplaceConfig.cities[city]){const shops=state.venues.filter(v=>v.city===city&&v.status==='Active');state.marketplaceConfig.cities[city]={collections:Object.fromEntries(Object.keys(promotionKinds).map((kind,i)=>[kind,shops.length?[{id:'demo-placement-'+normalise(city).replaceAll(' ','-')+'-'+kind,venueId:shops[i%shops.length].id,start:localDate(-1),end:localDate(30),enabled:true,paid:kind!=='new',price:promotionPackageDefaults[kind].price,currency:'BAM',sample:true}]:[]])),alternatives:{useCurated:false,partners:[],maxResults:3}};}}
