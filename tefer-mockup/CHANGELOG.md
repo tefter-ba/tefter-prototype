@@ -1,4 +1,4 @@
-# Tefer change log
+# Tefter change log
 
 Every source change must add an entry here, committed with the implementation.
 Use this template (newest entries first):
@@ -11,6 +11,25 @@ Reason: The problem or requirement addressed.
 Validation: Automated checks and actual manual walkthroughs.
 Limits: Remaining gaps or migration notes.
 ```
+
+## 2026-12-14 — Rename brand "Tefer" to "Tefter"
+Author: Claude, at Sanjin's request
+Changed: All user-visible brand text now reads "Tefter" (Tefter, Teftera, Tefteru, TEFTER): logo and
+footer ("tefter"), demo bar, modal eyebrow, aria labels, Bosnian/English i18n strings, feature
+comparison page, index.html title, styles.css comments, README/READ-ME/BUSINESS-PLAN and docs/*.md.
+The demo platform promo code TEFER5 is now TEFTER5. Download file names now start with "tefter-"
+(tefter-report-, tefter-platforma-, tefter-clients-, tefter-demo-, tefter-master-catalog.json,
+tefter-activity-log.json). 22 files, 79 lines.
+Reason: Brand decision by the project owner (legal documents and product use "Tefter").
+Validation: node --check passes for all 12 JS files in tefer-mockup. No remaining "Tefer"/"TEFER"
+outside the exceptions below. The test suites in tests/ could not run on this checkout because
+tests/check-tefer.cjs is missing (gitignored, kept on the Windows machine); run them there.
+Limits: Technical identifiers are unchanged on purpose so paths, saved demo data and the Windows
+build keep working: folder tefer-mockup/, LocalStorage keys tefer-demo-v1 and tefer-nav-groups,
+tests/check-tefer.cjs, the test Instagram handle tefer.demo, and the build output names
+Tefer-interactive-mockup.html / Tefer-mockup-source.zip (.gitignore, READ-ME.txt). Browsers with
+existing demo data keep the old TEFER5 code until "Reset demo". work/ logs and earlier changelog
+entries are historical and were not edited.
 
 ## 2026-12-12 — Visual business and platform reports with CSV export
 Author: Claude, at the project owner's request

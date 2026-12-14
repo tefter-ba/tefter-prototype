@@ -1,7 +1,7 @@
 # Town discovery, promotions and public profiles
 
 Updated 12 December 2026. Source: marketplace-search.js and
-marketplace-promotions.js. Original Tefer UI; supplied competitor HTML was used
+marketplace-promotions.js. Original Tefter UI; supplied competitor HTML was used
 only as a bounded section reference. Its scripts, wording and assets were not copied.
 
 ## Review paths

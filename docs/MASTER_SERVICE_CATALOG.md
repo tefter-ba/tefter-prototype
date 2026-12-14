@@ -1,4 +1,4 @@
-# Tefer Master Service Catalog
+# Tefter Master Service Catalog
 
 Updated 12 December 2026. This is an interactive browser-local prototype using
 HTML, CSS, vanilla JavaScript, SVG, JSON and LocalStorage. No backend, framework

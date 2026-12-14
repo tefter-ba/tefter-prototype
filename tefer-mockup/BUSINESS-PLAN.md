@@ -1,4 +1,4 @@
-# Tefer — promotion-funded pilot plan
+# Tefter — promotion-funded pilot plan
 
 Working draft, 12 December 2026. Currency: **BAM / KM**. Every price, sales volume
 and cost below is an editable planning assumption, not a market quote, forecast
@@ -6,7 +6,7 @@ or actual sale. The prototype makes no charges and issues no invoices.
 
 ## Offer and customers
 
-Tefer helps customers discover local services and professionals and book a visit.
+Tefter helps customers discover local services and professionals and book a visit.
 Businesses get a public profile, service catalogue, team, appointments, clients,
 loyalty, promotions and reports. The pilot tests whether businesses will pay for
 clearly labelled local visibility while organic discovery remains useful.

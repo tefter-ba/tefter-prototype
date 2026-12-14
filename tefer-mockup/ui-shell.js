@@ -1,4 +1,4 @@
-// Tefer UI shell: grouped navigation, action badges, notification panel,
+// Tefter UI shell: grouped navigation, action badges, notification panel,
 // Bosnian-first interface with an English switch, and KM-only money.
 // Loaded last so it can wrap the shells defined by the earlier modules.
 

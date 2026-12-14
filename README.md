@@ -4,7 +4,7 @@ Interactive product prototype for Tefter.ba, designed to define and validate the
 ## Working folder
 
 `D:\Claude Code Sandbox\TEFTER.ba` is the canonical source of truth for this project.
-The public-facing mockup brand is **Tefer**; earlier research uses **Tefter**.
+The public-facing mockup brand is **Tefter**; earlier research uses **Tefter**.
 
 - Open [the editable mockup](tefer-mockup/index.html).
 - Read [current project state](docs/PROJECT-STATE.md), [agent instructions](AGENTS.md)

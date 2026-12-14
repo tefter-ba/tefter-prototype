@@ -1,4 +1,4 @@
-// Tefer UI dictionary. One pair per line: English|Bosanski. "#" stands for a number.
+// Tefter UI dictionary. One pair per line: English|Bosanski. "#" stands for a number.
 // Bosnian is the default interface language; English is optional via the BS/EN switch.
 // Exact-text matches only: labels, headings, buttons, statuses and helper text.
 // Catalogue names are not here; they use the bilingual master catalogue fields.
@@ -205,7 +205,7 @@ A separate loyalty programme for Atelier Studio.|Poseban program vjernosti za At
 A thoughtful little something.|Mala pažnja.
 A thoughtful reminder.|Pažljiv podsjetnik.
 A warm welcome, in one code.|Toplo dobrodošlica, u jednom kodu.
-A welcome from Tefer.|Dobrodošlica od Tefera.
+A welcome from Tefter.|Dobrodošlica od Teftera.
 ACTIVE|AKTIVAN
 BLOCKED|BLOKIRAN
 Accept online bookings|Primaj online rezervacije
@@ -380,7 +380,7 @@ Enable loyalty cards|Uključi kartice vjernosti
 End date|Datum završetka
 English|English
 Every appointment is a chance to make someone’s day.|Svaki termin je prilika da nekome uljepšate dan.
-Every moment on Tefer.|Svaki trenutak na Teferu.
+Every moment on Tefter.|Svaki trenutak na Tefteru.
 Existing service IDs mapped to permanent master IDs; historical booking snapshots retained.|Postojeći ID-evi usluga povezani su s trajnim master ID-evima; historijski zapisi rezervacija su zadržani.
 Expires|Ističe
 Explore gifts|Pogledaj poklone
@@ -487,7 +487,7 @@ Location|Lokacija
 Look up a booking reference or loyalty card for this business.|Potražite referencu rezervacije ili karticu vjernosti za ovaj objekat.
 Look up code|Potraži kod
 Made for your peace of mind|Napravljeno za vaš mir
-Make Tefer feel like your business.|Neka Tefer izgleda kao vaš objekat.
+Make Tefter feel like your business.|Neka Tefter izgleda kao vaš objekat.
 Make a little room for yourself|Napravite malo prostora za sebe
 Make space for yourself|Odvojite prostor za sebe
 Make their next visit feel personal.|Neka sljedeća posjeta bude lična.
@@ -831,22 +831,22 @@ Daily amounts table|Tabela dnevnih iznosa
 Darker = more appointment starts. A multi-service visit counts once in its starting hour; this is not a map of every service’s duration.|Tamnije = više početaka termina. Višestruka posjeta se broji jednom u svom početnom satu; ovo nije mapa trajanja svih usluga.
 Tattoo|Tetovaže
 Tattoo professional|Tattoo majstor
-Tefer administration|Tefer administracija
-Tefer home|Tefer početna
-Tefer interactive mockup|Tefer interaktivni mockup
-Tefer for business|Tefer za poslovne korisnike
+Tefter administration|Tefter administracija
+Tefter home|Tefter početna
+Tefter interactive mockup|Tefter interaktivni mockup
+Tefter for business|Tefter za poslovne korisnike
 Phone|Telefon
 No phone entered|Telefon nije unesen
 Business phone|Telefon objekta
 Appointment|Termin
 Appointments #|Termini #
-Appointments are confirmed in the Tefer demo browser. No real charge.|Termini se potvrđuju u Tefer demo pregledniku. Nema stvarne naplate.
+Appointments are confirmed in the Tefter demo browser. No real charge.|Termini se potvrđuju u Tefter demo pregledniku. Nema stvarne naplate.
 The Slow Room photo gallery|Galerija: The Slow Room
 The day, beautifully organised|Dan, lijepo organizovan
 The people behind the craft|Ljudi iza zanata
 The people behind the good days.|Ljudi iza dobrih dana.
 The people who make it happen.|Ljudi koji to omogućavaju.
-The people, places and moments making Tefer grow.|Ljudi, mjesta i trenuci s kojima Tefer raste.
+The people, places and moments making Tefter grow.|Ljudi, mjesta i trenuci s kojima Tefter raste.
 The space where good days begin|Prostor gdje počinju dobri dani
 The whole value, clearly shown.|Cijela vrijednost, jasno prikazana.
 Their identity. Their whole journey.|Njihov identitet. Cijeli njihov put.
@@ -922,7 +922,7 @@ WORKSPACE|RADNI PROSTOR
 Welcome a new business.|Dočekajte novi objekat.
 Welcome a new client|Dočekajte novog klijenta
 Welcome someone new|Dočekajte nekog novog
-Welcome, review and support the businesses behind Tefer.|Dočekajte, pregledajte i podržite objekte iza Tefera.
+Welcome, review and support the businesses behind Tefter.|Dočekajte, pregledajte i podržite objekte iza Teftera.
 Wellness|Wellness
 Wellness professional|Wellness terapeut
 What needs your attention|Šta traži vašu pažnju
@@ -936,7 +936,7 @@ Your latest feedback|Vaše najnovije recenzije
 Your little black book.|Vaš mali imenik.
 Your next good hair day|Vaš sljedeći dobar dan za kosu
 Your next moments|Vaši sljedeći trenuci
-Your own corner of Tefer. A little clarity for your day.|Vaš kutak Tefera. Malo jasnoće za vaš dan.
+Your own corner of Tefter. A little clarity for your day.|Vaš kutak Teftera. Malo jasnoće za vaš dan.
 Your permanent identity is independent of your current business.|Vaš trajni identitet ne zavisi od trenutnog objekta.
 Your profile|Vaš profil
 Your rhythm, Monday through Sunday|Vaš ritam, od ponedjeljka do nedjelje
@@ -975,7 +975,7 @@ demo #|demo #
 demo coordinates. For a real map open Google Maps.|demo koordinate. Za stvarnu kartu otvorite Google Maps.
 fixed|fiksno
 dashed: awaiting confirmation|isprekidano: čeka potvrdu
-joined Tefer|se pridružio Teferu
+joined Tefter|se pridružio Tefteru
 customer data|podaci za kupce
 showing up to #. Narrow your search for more precision.|prikaz do #. Suzite pretragu za više preciznosti.
 professional|profesionalac
@@ -1066,7 +1066,7 @@ Service name or master ID|Naziv usluge ili master ID
 Name, alias or master ID|Naziv, alias ili master ID
 Name, translation, alias or ID|Naziv, prijevod, alias ili ID
 Stamps, visits, no-shows and blocking belong to the business. Automatic block: # no-shows. A platform block can only be changed in the admin user overview.|Pečati, posjete, nedolasci i blokada su vezani za poslovni objekt. Automatska blokada: # nedolaska. Platformska blokada može se promijeniti samo u admin pregledu korisnika.
-An independent space for personal care and services, with a team that makes time for every client. This is a fictional Tefer profile for feature review.|Samostalan prostor za ličnu njegu i usluge, s timom koji odvaja vrijeme za svakog klijenta. Ovo je izmišljeni Tefer profil za pregled funkcija.
+An independent space for personal care and services, with a team that makes time for every client. This is a fictional Tefter profile for feature review.|Samostalan prostor za ličnu njegu i usluge, s timom koji odvaja vrijeme za svakog klijenta. Ovo je izmišljeni Tefter profil za pregled funkcija.
 business funded|finansira objekat
 Skin specialist|Specijalista za kožu
 Platform reports|Izvještaji platforme

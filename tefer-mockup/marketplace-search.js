@@ -1,5 +1,5 @@
 'use strict';
-// Original Tefer treatment picker: all places, broad categories, or master services.
+// Original Tefter treatment picker: all places, broad categories, or master services.
 let treatmentPickerOpen=false;
 const treatmentGroups=[
  {id:'hair',bs:'Frizeri i barberi',en:'Hairdressers & barbers',icon:'✂',categories:['CAT-01','CAT-02'],aliases:['hair','hairdresser','hairdressers','hair salon','hair salons','barber','barbers','frizer','frizeri','frizerski salon','frizerski saloni']},

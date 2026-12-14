@@ -1,6 +1,6 @@
 # Detailed business reports
 
-Updated 12 December 2026. Open Business → Reports. The existing Tefer design is
+Updated 12 December 2026. Open Business → Reports. The existing Tefter design is
 retained; the restaurant screenshots informed the reporting groups and charts.
 No restaurant orders, delivery charges or invented payment/tax totals are used.
 

@@ -1,4 +1,4 @@
-# Tefer — functional prototype
+# Tefter — functional prototype
 
 **The visual design is agreed for this phase.** Collaborator work should focus on
 testing and refining functions, business rules and connected user journeys, then

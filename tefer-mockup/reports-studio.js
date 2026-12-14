@@ -108,7 +108,7 @@ reports=function(){
 };
 function businessDailyCsv(m){const {r}=m;return rsCsv([['Datum','Dan','Termini',...Object.values(reportChannels).map(n=>n+' KM'),'Popusti KM','Prihod KM'],...m.days.map(d=>[d.date,rsDayName(d.date),d.count,...d.values.map(rsCsvKM),rsCsvKM(d.discount),rsCsvKM(d.revenue)]),['Ukupno','',r.totals.sessions,...Object.keys(reportChannels).map(k=>rsCsvKM(r.channels.find(c=>c.id===k).revenue)),rsCsvKM(r.totals.discount),rsCsvKM(r.totals.revenue)]]);}
 function businessFullCsv(m,f){const {r,t,p}=m,v=venue(r.venue),pc=(a,b)=>{const x=b==null?null:reportChange(a,b);return x===null?'':rsNum(x)};
-  return rsCsv([['Tefer · izvještaj poslovnog objekta'],['Objekat',v?.name||r.venue],['Period',f.from+' – '+f.to],['Izvor',f.source==='all'?'Svi izvori':reportChannels[f.source]],['Podaci',r.example?'Izmišljeni primjer':'Sačuvani demo zapisi'],[],
+  return rsCsv([['Tefter · izvještaj poslovnog objekta'],['Objekat',v?.name||r.venue],['Period',f.from+' – '+f.to],['Izvor',f.source==='all'?'Svi izvori':reportChannels[f.source]],['Podaci',r.example?'Izmišljeni primjer':'Sačuvani demo zapisi'],[],
   ['Pokazatelj','Vrijednost','Prethodni period','Promjena %'],['Prihod KM',rsCsvKM(t.revenue),p?rsCsvKM(p.revenue):'',pc(t.revenue,p?.revenue)],['Završene posjete',t.completed,p?.completed??'',pc(t.completed,p?.completed)],['Svi termini',t.sessions,p?.sessions??'',pc(t.sessions,p?.sessions)],['Prosječna posjeta KM',rsCsvKM(t.averageValue),p?rsCsvKM(p.averageValue):'',pc(t.averageValue,p?.averageValue)],['Novi klijenti (aplikacija)',t.newClients,p?.newClients??'',pc(t.newClients,p?.newClients)],['Nedolasci',t.noShows,p?.noShows??'',pc(t.noShows,p?.noShows)],['Otkazani',t.cancelled,p?.cancelled??'',''],['Odbijeni',t.declined,p?.declined??'',''],['Popusti KM',rsCsvKM(t.discount),p?rsCsvKM(p.discount):'',pc(t.discount,p?.discount)],['Prosječna ocjena',t.rating===null?'':rsNum(t.rating,2),'',''],['Popunjenost tima %',t.capacity?rsNum(reportPercent(t.occupied,t.capacity)):'','',''],[],
   ['Izvor termina','Termini','Završene','Prihod KM'],...r.channels.map(c=>[c.name,c.sessions,c.completed,rsCsvKM(c.revenue)]),[],
   ['Kategorija','Prihod KM'],...m.categories.map(c=>[c.name,rsCsvKM(c.revenue)]),[],
@@ -194,7 +194,7 @@ function adminReportsPage(){
 function adminDailyCsv(R){const c=R.cur;return rsCsv([['Datum','Dan','Termini',...c.cities.map(x=>x+' KM'),'Ukupno KM','Provizija KM'],...c.days.map(d=>[d.date,rsDayName(d.date),d.count,...d.values.map(rsCsvKM),rsCsvKM(d.revenue),rsCsvKM(d.commission)])]);}
 function adminVenuesCsv(R){return rsCsv([['Objekat','ID','Grad','Kategorija','Status','Termini','Završeni','Vrijednost KM','Prethodni period KM','Prosjek KM','Nedolasci %','Ocjena','Recenzije','Novi klijenti','Provizija KM'],...R.cur.venues.map(v=>[v.name,v.id,v.city,v.category,v.status,v.sessions,v.completed,rsCsvKM(v.revenue),v.prevRevenue==null?'':rsCsvKM(v.prevRevenue),rsCsvKM(v.average),rsNum(v.noShowRate),v.rating===null?'':rsNum(v.rating,2),v.reviewCount,v.newClients,rsCsvKM(v.commission)])]);}
 function adminFullCsv(R){const c=R.cur,t=c.totals,p=R.prev?.totals,f=R.filters,pc=(a,b)=>{const x=b==null?null:reportChange(a,b);return x===null?'':rsNum(x)};
-  return rsCsv([['Tefer · izvještaj platforme'],['Period',R.from+' – '+R.to],['Grad',f.city==='all'?'Svi gradovi':f.city],['Kategorija',f.category==='all'?'Sve kategorije':f.category],[],
+  return rsCsv([['Tefter · izvještaj platforme'],['Period',R.from+' – '+R.to],['Grad',f.city==='all'?'Svi gradovi':f.city],['Kategorija',f.category==='all'?'Sve kategorije':f.category],[],
   ['Pokazatelj','Vrijednost','Prethodni period','Promjena %'],['Vrijednost termina KM',rsCsvKM(t.revenue),p?rsCsvKM(p.revenue):'',pc(t.revenue,p?.revenue)],['Provizija KM',rsCsvKM(t.commission),p?rsCsvKM(p.commission):'',pc(t.commission,p?.commission)],['Prodaja promocija KM',rsCsvKM(t.promotions),'',''],['Završeni termini',t.completed,p?.completed??'',pc(t.completed,p?.completed)],['Svi termini',t.sessions,p?.sessions??'',pc(t.sessions,p?.sessions)],['Prosječna posjeta KM',rsCsvKM(t.average),p?rsCsvKM(p.average):'',pc(t.average,p?.average)],['Aktivni objekti',t.activeVenues,p?.activeVenues??'',''],['Novi klijenti (aplikacija)',t.newClients,p?.newClients??'',''],['Nedolasci',t.noShows,p?.noShows??'',''],['Otkazani',t.cancelled,'',''],['Odbijeni',t.declined,'',''],['Popusti KM',rsCsvKM(t.discount),'',''],['Popusti platforme KM',rsCsvKM(t.platformDiscount),'',''],['Prosječna ocjena',t.rating===null?'':rsNum(t.rating,2),'',''],[],
   ['Izvor termina','Termini','Završeni','Vrijednost KM'],...c.channels.map(x=>[x.name,x.sessions,x.completed,rsCsvKM(x.revenue)]),[],
   ['Kategorija usluga','Vrijednost KM'],...c.categories.map(x=>[x.name,rsCsvKM(x.revenue)]),[],
@@ -205,7 +205,7 @@ function adminFullCsv(R){const c=R.cur,t=c.totals,p=R.prev?.totals,f=R.filters,p
 /* ---------- wiring ---------- */
 navs.admin.splice(navs.admin.findIndex(n=>n[0]==='finance')+1,0,['reports','▥','Platform reports']);
 const renderBeforeReportsStudio=render;
-render=function(){if(role==='admin'&&page==='reports'){$('#app').innerHTML=workspaceShell(adminReportsPage());document.title='Tefer · Izvještaji platforme';return;}renderBeforeReportsStudio();};
+render=function(){if(role==='admin'&&page==='reports'){$('#app').innerHTML=workspaceShell(adminReportsPage());document.title='Tefter · Izvještaji platforme';return;}renderBeforeReportsStudio();};
 const actionBeforeReportsStudio=handleAction;
 handleAction=function(action,el){
   if(action!=='rs-csv')return actionBeforeReportsStudio(action,el);
@@ -213,7 +213,7 @@ handleAction=function(action,el){
   if(kind.startsWith('business')){const f=businessReportFilters||defaultBusinessReportFilters(),m=businessReportModel(businessId,f),name=rsSlug(venue(businessId)?.name||businessId);
     rsDownload(`tefer-${name}-${kind==='business-daily'?'po-danima':'izvjestaj'}-${f.from}-${f.to}.csv`,kind==='business-daily'?businessDailyCsv(m):businessFullCsv(m,f));return;}
   const R=computeAdminReport(),suffix={'admin-daily':'po-danima','admin-venues':'objekti','admin-full':'izvjestaj'}[kind]||'izvjestaj';
-  rsDownload(`tefer-platforma-${suffix}-${R.from}-${R.to}.csv`,kind==='admin-daily'?adminDailyCsv(R):kind==='admin-venues'?adminVenuesCsv(R):adminFullCsv(R));
+  rsDownload(`tefter-platforma-${suffix}-${R.from}-${R.to}.csv`,kind==='admin-daily'?adminDailyCsv(R):kind==='admin-venues'?adminVenuesCsv(R):adminFullCsv(R));
 };
 if(typeof document!=='undefined'&&document.addEventListener)document.addEventListener('change',e=>{
   const id=e.target?.id;if(!id||!/^r[sa]-/.test(id))return;

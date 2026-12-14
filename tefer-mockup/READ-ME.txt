@@ -1,4 +1,4 @@
-TEFER — INTERACTIVE REVIEW MOCKUP
+TEFTER — INTERACTIVE REVIEW MOCKUP
 Updated 12 December 2026
 
 OPEN
@@ -17,7 +17,7 @@ TRY THESE FLOWS
    Studio. Its master service is SVC-00001, Muško šišanje (legacy CAT-001 maps to it).
 2. Book that service. Only assigned professionals from that business appear.
    Choose an open date and time. Compare the automatic service offer with
-   the ZIMA10 business code or TEFER5 platform code on the review step.
+   the ZIMA10 business code or TEFTER5 platform code on the review step.
 3. Business: choose Atelier Studio, open Appointments, find the booking,
    open Details and mark it completed. This adds one stamp to the customer's
    loyalty card and makes a verified review available in Customer > My
